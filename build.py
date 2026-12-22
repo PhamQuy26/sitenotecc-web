@@ -82,7 +82,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=1">
+<link rel="stylesheet" href="/static/style.css?v=2">
 {ld}{extra_head}
 </head>
 <body>
@@ -462,7 +462,7 @@ def build_static_pages(P, arts):
     body = f'''<section class="hero"><div class="wrap">
 <div><p class="kick">Hành trang cho tân kỹ sư xây dựng</p>
 <h1>Ra công trường không bỡ ngỡ</h1>
-<p class="lead">Ghi chép thực tế từ người làm thi công: hồ sơ nghiệm thu, khối lượng, tiến độ, an toàn, biện pháp thi công. Học bằng video ngắn, ebook có sơ đồ và biểu mẫu Excel dùng được ngay.</p>
+<p class="lead">Ghi chép thực tế từ các quản lý dự án xây dựng nhiều năm kinh nghiệm: hồ sơ nghiệm thu, khối lượng, tiến độ, an toàn, biện pháp thi công. Học bằng video ngắn, ebook có sơ đồ và biểu mẫu Excel dùng được ngay.</p>
 <div class="choices">
 <a href="/bai-viet/"><b>Học miễn phí</b><span>Bài viết và video trong lộ trình 60 bài</span></a>
 <a href="/cong-cu/"><b>Công cụ tính</b><span>Thép, bê tông, gạch, sơn, tiến độ</span></a>
@@ -500,12 +500,13 @@ def build_static_pages(P, arts):
 {gift_box("bai-viet")}</section>''')
 
     page('/ve-site-note-cc/', 'Về Site Note CC',
-         'Site Note CC là sổ tay công trường cho sinh viên xây dựng và kỹ sư mới ra trường, do người đang làm thi công biên soạn.',
+         'Site Note CC là sổ tay công trường cho sinh viên xây dựng và kỹ sư mới ra trường, do các quản lý dự án xây dựng dân dụng và công nghiệp nhiều năm kinh nghiệm biên soạn.',
          f'''<section class="wrap narrow post">
 <h1>Về Site Note CC</h1>
 <p class="lead">“Site note” là cuốn sổ ghi chép ở công trường. Site Note CC gom những ghi chép đó thành bài học ngắn cho người mới vào nghề.</p>
 <h2>Chúng tôi là ai</h2>
-<p>Site Note CC do những người đang làm thi công nhà cao tầng và công trình công nghiệp biên soạn. Nội dung lấy từ việc thật: biện pháp thi công, hồ sơ nghiệm thu, cách tính khối lượng, cách chạy tiến độ, những lỗi hay gặp và cách tránh.</p>
+<p>Site Note CC do một nhóm quản lý dự án xây dựng dân dụng và công nghiệp biên soạn. Chúng tôi có hàng chục năm kinh nghiệm và đang làm việc tại những doanh nghiệp xây dựng thuộc nhóm đầu của Việt Nam, đi qua nhà cao tầng, tầng hầm sâu và nhà máy công nghiệp quy mô lớn.</p>
+<p>Nội dung lấy từ việc thật: biện pháp thi công, hồ sơ nghiệm thu, cách tính khối lượng, cách chạy tiến độ, những lỗi hay gặp và cách tránh. Đó là những điều chúng tôi ước mình được ai đó chỉ cho từ năm đầu đi làm.</p>
 <p>Chúng tôi không nêu tên dự án, công ty hay con người cụ thể. Số liệu được làm tròn hoặc đưa dạng khoảng tham khảo, để bảo vệ thông tin của các bên và để em tập trung vào cách làm.</p>
 <h2>Dành cho ai</h2>
 <ul class="check"><li>Sinh viên năm cuối ngành xây dựng, sắp đi thực tập hoặc đi làm</li><li>Kỹ sư mới ra trường dưới 3 năm, đang làm giám sát hiện trường</li><li>Người muốn chuyển sang QS, QA/QC, shop drawing, tiến độ</li></ul>
