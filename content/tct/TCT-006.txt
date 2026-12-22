@@ -1,0 +1,69 @@
+@id TCT-006
+@title Độ sụt bê tông bơm bao nhiêu là đạt?
+
+## title
+kicker: Tin công trường · Hỏi nhanh – đáp gọn
+title: Độ sụt bê tông bơm<br>bao nhiêu là đạt?
+sub: Đọc đúng con số trên phiếu giao hàng
+> Chào em. Câu hỏi nhanh hôm nay: độ sụt bê tông bơm bao nhiêu là đạt? Câu trả lời ngắn là: đạt khi nằm trong giá trị và dung sai đã duyệt cho dự án em. Nhưng mình đi kỹ hơn một chút.
+
+## cards
+heading: Độ sụt là gì
+- gauge 70 | Đo độ dẻo của bê tông tươi
+- drop 60 | Cao quá: dễ phân tầng, tách nước
+- cross 70 | Thấp quá: khó bơm, khó đầm
+> Độ sụt đo độ dẻo của bê tông tươi, bằng côn đo độ sụt ngay tại hiện trường.
+> Độ sụt cao quá thì bê tông dễ phân tầng, tách nước, cường độ có thể giảm.
+> Thấp quá thì khó bơm, dễ tắc ống, khó đầm, dễ rỗ.
+
+## list
+heading: Con số lấy ở đâu
+icon: doc 60
+caption: Không có con số chung cho mọi dự án
+- Chỉ dẫn kỹ thuật của dự án
+- Cấp phối được duyệt của trạm trộn
+- Dung sai ghi trong cấp phối hoặc chỉ dẫn
+- Ghi trên phiếu giao hàng từng xe
+> Con số lấy ở đâu? Không có một con số chung cho mọi dự án.
+> Nó nằm trong chỉ dẫn kỹ thuật, và trong cấp phối đã được duyệt của trạm trộn.
+> Kèm theo là dung sai cho phép, ví dụ cộng trừ hai xăng ti mét.
+> Bê tông bơm cho sàn, dầm ở nhà dân dụng thường dùng độ sụt khoảng mười hai đến mười bốn xăng ti mét, nhưng đó chỉ là tham khảo. Em kiểm theo con số được duyệt của dự án mình.
+
+## steps
+heading: Kiểm từng xe tại hiện trường
+- truck 70 | Đối chiếu phiếu giao hàng
+- clock 70 | Xem giờ xuất trạm
+- gauge 70 | Đo độ sụt đúng cách
+- notebook 70 | Ghi biên bản, lấy mẫu
+> Kiểm từng xe tại hiện trường gồm bốn bước.
+> Đối chiếu phiếu giao hàng: mác bê tông, cấp phối, độ sụt yêu cầu, hạng mục.
+> Xem giờ xuất trạm, xe để quá lâu thì độ sụt giảm.
+> Đo độ sụt đúng cách: lấy mẫu sau khi đã xả một ít đầu xe, đổ côn ba lớp, mỗi lớp chọc đều, rút côn thẳng đứng.
+> Ghi kết quả vào biên bản, và lấy mẫu nén theo đúng tần suất quy định.
+
+## dodont
+heading: Khi độ sụt không đạt
+okTitle: Nên
+badTitle: Không nên
++ Báo trạm và tư vấn, quyết định theo quy trình đã thống nhất @0
++ Ghi lại số xe, giờ, kết quả đo @1
++ Trả xe nếu vượt dung sai theo quy định dự án @2
+x Tự ý thêm nước vào xe cho dễ bơm @3
+x Bỏ qua vì đang gấp @4
+x Đo một xe rồi suy ra cả đợt @5
+> Khi độ sụt không đạt, nên báo trạm và tư vấn giám sát, xử lý theo quy trình đã thống nhất từ trước.
+> Ghi lại số xe, giờ đến và kết quả đo.
+> Nếu vượt dung sai thì trả xe theo quy định của dự án.
+> Tuyệt đối không tự ý thêm nước vào xe cho dễ bơm. Thêm nước là tăng tỷ lệ nước trên xi măng, cường độ giảm.
+> Không bỏ qua vì đang gấp.
+> Và không đo một xe rồi suy ra cả đợt.
+## summary
+heading: Đáp gọn
+icon: check 60
+- Đạt khi nằm trong giá trị và dung sai đã duyệt
+- Kiểm phiếu, giờ xuất trạm và đo từng xe
+- Không bao giờ thêm nước vào xe
+> Đáp gọn. Độ sụt đạt khi nằm trong giá trị và dung sai đã duyệt của dự án. Kiểm phiếu, giờ xuất trạm và đo theo từng xe. Và không bao giờ thêm nước vào xe.
+
+## outro
+> Lập hồ sơ lấy mẫu, thí nghiệm và xử lý khi kết quả không đạt, chị nói kỹ trong Gói 1 về hồ sơ chất lượng. Bài miễn phí liên quan là HP07-B03. Hẹn gặp lại em.

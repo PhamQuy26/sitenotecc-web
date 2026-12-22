@@ -1,0 +1,64 @@
+@id TCT-002
+@title Bê tông bao lâu thì được tháo cốp pha đáy dầm?
+
+## title
+kicker: Tin công trường · Hỏi nhanh – đáp gọn
+title: Bao lâu thì được<br>tháo cốp pha đáy dầm?
+sub: Câu hỏi nhỏ, hậu quả lớn
+> Chào em. Hôm nay là một câu hỏi nhanh mà gần như kỹ sư trẻ nào cũng từng bị hỏi trên công trường: bê tông bao lâu thì được tháo cốp pha đáy dầm?
+
+## cards
+heading: Hai loại cốp pha, hai cách nghĩ
+- check 60 | Cốp pha thành: không chịu lực
+- shield 70 | Cốp pha đáy: đang đỡ cả cấu kiện
+> Trước hết phải tách hai loại.
+> Cốp pha thành dầm, thành cột không chịu tải trọng. Tháo khi bê tông đủ cứng để không sứt cạnh, không vỡ mặt.
+> Cốp pha đáy dầm, đáy sàn thì khác hẳn. Nó đang đỡ toàn bộ cấu kiện. Tháo sớm là dầm phải tự gánh trọng lượng của chính nó, cộng tải thi công tầng trên, khi chưa đủ cường độ.
+
+## table
+heading: Cường độ tối thiểu để tháo cốp pha đáy
+caption: Tham khảo TCVN 4453:1995 · luôn theo biện pháp và chỉ định thiết kế của dự án
+wide: 1
+- Bản, dầm nhịp dưới 2 m | khoảng 50% cường độ thiết kế
+- Bản, dầm nhịp 2 đến 8 m | khoảng 70% cường độ thiết kế
+- Bản, dầm nhịp trên 8 m | khoảng 90% cường độ thiết kế
+> Tiêu chuẩn không trả lời bằng số ngày, mà bằng cường độ.
+> Theo TCVN bốn bốn năm ba, với bản và dầm nhịp dưới hai mét, cần khoảng năm mươi phần trăm cường độ thiết kế.
+> Nhịp từ hai đến tám mét, khoảng bảy mươi phần trăm.
+> Nhịp trên tám mét, khoảng chín mươi phần trăm.
+> Số ngày mà mọi người hay nói chỉ là quy đổi gần đúng trong điều kiện nhiệt độ bình thường. Trời lạnh, hoặc đổi xi măng, phụ gia, thì số ngày đó thay đổi.
+
+## list
+heading: Ba điều hay bị quên
+icon: bulb 60
+caption: Đúng cường độ vẫn có thể sai
+- Tải thi công tầng trên đang đè xuống
+- Phải chống lại sau khi tháo, theo biện pháp
+- Dầm chuyển, công xôn: hỏi thiết kế
+> Có ba điều hay bị quên, kể cả khi đã đúng cường độ.
+> Một, nếu tầng trên đang thi công, tải của nó dồn xuống sàn dưới. Biện pháp phải tính số tầng giữ chống.
+> Hai, tháo cốp pha đáy xong phải chống lại theo đúng bản vẽ biện pháp, không để trống cả ô sàn.
+> Ba, với dầm chuyển, sàn công xôn vươn dài, hay sàn dự ứng lực, phải hỏi ý kiến thiết kế. Không áp bảng chung.
+
+## steps
+heading: Cách làm có căn cứ
+- doc 60 | Đọc biện pháp được duyệt
+- magnifier 70 | Nén mẫu hiện trường
+- check 60 | Báo tư vấn, ghi biên bản
+- crane 70 | Tháo theo trình tự, chống lại
+> Cách làm có căn cứ gồm bốn bước.
+> Đọc biện pháp đã duyệt để biết yêu cầu cường độ và số tầng chống.
+> Nén tổ mẫu dưỡng hộ cùng điều kiện hiện trường.
+> Báo tư vấn giám sát, ghi kết quả vào biên bản.
+> Rồi tháo theo trình tự trong biện pháp, và chống lại ngay.
+
+## summary
+heading: Đáp gọn
+icon: check 60
+- Thành: tháo khi không sứt cạnh
+- Đáy: theo cường độ, không theo ngày
+- Luôn có mẫu hiện trường và biên bản
+> Đáp gọn. Cốp pha thành tháo khi bê tông không còn sứt cạnh. Cốp pha đáy tháo theo cường độ, không theo số ngày. Và luôn có kết quả mẫu hiện trường, có biên bản.
+
+## outro
+> Lên lịch tháo và chống lại sao cho tiến độ tầng không bị vỡ, chị nói kỹ trong Gói 3 về tiến độ. Bài miễn phí liên quan là HP07-B02. Hẹn gặp lại em.

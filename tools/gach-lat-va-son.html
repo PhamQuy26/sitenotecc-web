@@ -1,0 +1,19 @@
+<div class="calc" data-tool="latson">
+<h3>Gạch lát nền</h3>
+<div class="grid2">
+<label>Diện tích cần lát (m²)<input type="number" name="dt" value="20" step="0.1" min="0"></label>
+<label>Cỡ gạch<select name="co"><option value="30x30">30 × 30 cm</option><option value="40x40">40 × 40 cm</option><option value="60x60" selected>60 × 60 cm</option><option value="80x80">80 × 80 cm</option><option value="30x60">30 × 60 cm</option><option value="60x120">60 × 120 cm</option></select></label>
+<label>Số viên mỗi hộp<input type="number" name="hop" value="4" min="1"></label>
+<label>Hao hụt (%)<input type="number" name="hh" value="5" step="1" min="0"></label>
+</div>
+<div class="result r1"></div>
+<h3>Sơn tường</h3>
+<div class="grid2">
+<label>Diện tích sơn (m²)<input type="number" name="ds" value="80" step="1" min="0"></label>
+<label>Số lớp sơn phủ<input type="number" name="lop" value="2" min="1"></label>
+<label>Độ phủ sơn phủ (m²/lít/lớp)<input type="number" name="phu" value="10" step="0.5" min="1"></label>
+<label>Độ phủ sơn lót (m²/lít, 1 lớp)<input type="number" name="lot" value="9" step="0.5" min="0"></label>
+</div>
+<div class="result r2"></div>
+<details><summary>Cách tính</summary><p>Số viên = diện tích × (1 + hao hụt) ÷ diện tích 1 viên, làm tròn lên; số hộp = số viên ÷ số viên mỗi hộp, làm tròn lên. Lát chéo hoặc phòng nhiều góc nên để hao hụt 8–10%. Sơn: số lít = diện tích × số lớp ÷ độ phủ. Độ phủ in trên thùng sơn của từng hãng, tường thô hoặc bả chưa kỹ sẽ hao hơn.</p></details>
+</div>

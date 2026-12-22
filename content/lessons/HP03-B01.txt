@@ -1,0 +1,151 @@
+@id HP03-B01
+@title Trách nhiệm an toàn của giám sát: đánh giá rủi ro và giấy phép làm việc
+@next Làm việc trên cao, lỗ mở, mép sàn và giàn giáo
+
+## title
+kicker: Học phần 3 · An toàn và tổng mặt bằng
+title: Trách nhiệm an toàn<br>của người giám sát
+sub: Đánh giá rủi ro và giấy phép làm việc
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần ba: an toàn và tổng mặt bằng.
+> Bài đầu tiên trả lời một câu hỏi mà nhiều bạn mới hay hiểu sai: an toàn trên công trường là trách nhiệm của ai?
+
+## quote
+icon: shield 100
+text: An toàn là việc của người giao việc
+sub: Không chỉ là việc của cán bộ an toàn
+> Có một lần, một công nhân bị ngã từ sàn công tác cao hơn ba mét, gãy chân. Khi điều tra, câu hỏi đầu tiên là: ai giao việc cho anh ấy sáng hôm đó?
+> Bạn giám sát trẻ trả lời: em giao việc, còn an toàn là việc của anh cán bộ an toàn.
+> Câu trả lời đó sai. Người giao việc là người đầu tiên phải đảm bảo việc đó làm được một cách an toàn.
+> Giám sát khu vực nào, chịu trách nhiệm an toàn khu vực đó. Cán bộ an toàn hỗ trợ, kiểm tra, nhưng không thay được em.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: HSSE · Mức 2
+- Nhận diện mối nguy theo công việc
+- Phân tích an toàn công việc: JSA
+- Giấy phép làm việc, huấn luyện, quyền dừng
+> Bài hôm nay có ba phần.
+> Phần một, nhận diện mối nguy theo từng công việc.
+> Phần hai, phân tích an toàn công việc, gọi tắt là JSA.
+> Phần ba, giấy phép làm việc, huấn luyện, và quyền dừng việc của người giám sát.
+
+## title
+kicker: Phần 1
+title: Nhận diện mối nguy<br>theo công việc
+sub: Bảy mối nguy chính trên công trường
+> Phần một. Nhận diện mối nguy theo công việc.
+
+## cards
+heading: Bảy mối nguy chính
+- ladder 60 | Ngã cao
+- warning 90 | Vật rơi
+- excavator 140 | Sập hố đào
+- gear 80 | Điện giật
+- crane 150 | Nâng hạ
+- firstaid 90 | Cháy nổ
+- drop 50 | Không gian hạn chế
+> Hầu hết tai nạn nghiêm trọng trên công trường đến từ bảy mối nguy chính.
+> Ngã từ trên cao, và vật rơi từ trên cao xuống người bên dưới.
+> Sập thành hố đào.
+> Điện giật, từ tủ điện tạm, dây điện, dụng cụ cầm tay.
+> Sự cố nâng hạ: cẩu tháp, vận thăng, cẩu tự hành.
+> Cháy nổ, nhất là khi hàn cắt.
+> Và không gian hạn chế như bể nước, hố ga, tầng hầm kín, nơi có thể thiếu ô xy hoặc có khí độc. Mỗi sáng, khi giao việc, em tự hỏi: việc hôm nay dính tới mối nguy nào trong bảy mối nguy này?
+
+## title
+kicker: Phần 2
+title: Phân tích an toàn<br>công việc: JSA
+sub: Chia bước, tìm nguy, đặt biện pháp
+> Phần hai. Phân tích an toàn công việc.
+
+## steps
+heading: Bốn cột của một bảng JSA
+- notebook 70 | Các bước công việc
+- warning 90 | Mối nguy từng bước
+- shield 80 | Biện pháp kiểm soát
+- worker 50 | Người chịu trách nhiệm
+> Phân tích an toàn công việc, tiếng Anh là Job Safety Analysis, gọi tắt là JSA. Nghe thì to tát, nhưng thực chất là một bảng bốn cột.
+> Cột một, chia công việc thành các bước. Ví dụ lắp cốp pha dầm biên: đưa vật tư lên, lắp giáo chống, lắp đáy dầm, lắp thành dầm.
+> Cột hai, mối nguy của từng bước. Lắp thành dầm biên thì có nguy cơ ngã ra ngoài mép sàn.
+> Cột ba, biện pháp kiểm soát: lan can mép sàn lắp trước, dây an toàn móc vào dây cứu sinh.
+> Cột bốn, ai chịu trách nhiệm kiểm tra biện pháp đó.
+
+## list
+heading: Đánh giá mức rủi ro
+icon: gauge 150
+caption: Khả năng × mức độ
+- Khả năng xảy ra: hiếm, có thể, thường xuyên
+- Mức độ hậu quả: nhẹ, nặng, chết người
+- Rủi ro cao: phải giảm trước khi làm
+- Sau biện pháp: đánh giá lại
+> Trong bảng JSA, mỗi mối nguy được đánh giá mức rủi ro bằng hai yếu tố.
+> Khả năng xảy ra: hiếm khi, có thể xảy ra, hay thường xuyên.
+> Mức độ hậu quả nếu xảy ra: bị thương nhẹ, bị thương nặng, hay có thể chết người.
+> Nhân hai yếu tố lại, em ra mức rủi ro. Rủi ro cao thì chưa được làm, phải có thêm biện pháp để giảm xuống.
+> Và sau khi có biện pháp, em đánh giá lại xem mức rủi ro còn lại đã chấp nhận được chưa. Làm JSA cùng tổ đội, không làm một mình trong văn phòng, vì chính thợ là người biết rõ nhất chỗ nguy hiểm.
+
+## title
+kicker: Phần 3
+title: Giấy phép làm việc<br>và quyền dừng việc
+sub: Ký là phải ra hiện trường
+> Phần ba. Giấy phép làm việc và quyền dừng việc.
+
+## cards
+heading: Việc nào cần giấy phép làm việc?
+- firstaid 90 | Hàn cắt, sinh lửa
+- ladder 60 | Làm việc trên cao
+- crane 150 | Nâng hạ đặc biệt
+- excavator 140 | Đào sâu
+- drop 50 | Không gian hạn chế
+- gear 80 | Đấu nối điện
+> Có những công việc rủi ro cao, ngoài JSA còn phải có giấy phép làm việc, tiếng Anh là Permit to Work.
+> Thường gồm: hàn cắt và các việc sinh lửa,
+> làm việc trên cao ở những vị trí đặc biệt,
+> nâng hạ đặc biệt như cẩu hai máy, cẩu vật nặng,
+> đào sâu,
+> vào không gian hạn chế,
+> và đấu nối điện. Danh mục cụ thể em xem theo quy trình của công ty và dự án.
+
+## dodont
+heading: Trước khi ký giấy phép
+okTitle: Nên
+badTitle: Không nên
++ Ra tận nơi kiểm tra điều kiện
++ Kiểm người có huấn luyện, có thẻ
++ Ghi rõ thời hạn, khu vực
+x Ký tại bàn cho nhanh
+x Để thợ chưa huấn luyện làm việc nguy hiểm
+x Một giấy phép dùng cả tuần
+> Giấy phép làm việc chỉ có ý nghĩa khi người ký thật sự ra hiện trường kiểm tra.
+> Trước khi ký, em ra tận nơi xem điều kiện an toàn đã đủ chưa. Kiểm tra công nhân làm việc đó đã được huấn luyện an toàn lao động chưa, công việc có yêu cầu nghiêm ngặt thì phải có thẻ an toàn. Ghi rõ thời hạn và khu vực của giấy phép.
+> Đừng bao giờ ký tại bàn cho nhanh. Đừng để thợ chưa được huấn luyện làm việc nguy hiểm, vì nếu có tai nạn, công trường có thể bị đình chỉ. Và đừng dùng một giấy phép cho cả tuần khi điều kiện đã thay đổi.
+
+## quote
+icon: warning 110
+text: Thấy nguy hiểm: dừng trước, báo sau
+sub: Quyền và cũng là nghĩa vụ của người giám sát
+> Điều cuối cùng chị muốn em nhớ: người giám sát có quyền, và có nghĩa vụ, dừng công việc khi thấy nguy hiểm.
+> Thấy công nhân đứng trên mép sàn không móc dây, thấy cẩu hàng qua đầu người, em dừng ngay, rồi mới báo cáo.
+> Không ai trách em vì đã dừng một công việc nguy hiểm. Nhưng nếu em thấy mà im lặng, em sẽ mang theo điều đó rất lâu.
+
+## summary
+heading: Ba điều mang theo
+icon: shield 110
+- Giao việc nào, chịu an toàn việc đó
+- Làm JSA cùng tổ đội cho việc rủi ro
+- Ký giấy phép phải ra hiện trường
+> Ba điều chị mong em mang theo.
+> Một, em giao việc nào thì chịu trách nhiệm an toàn của việc đó.
+> Hai, với việc có rủi ro, làm phân tích an toàn công việc cùng tổ đội.
+> Ba, ký giấy phép làm việc thì phải ra hiện trường kiểm tra. Và thấy nguy hiểm thì dừng trước, báo sau.
+
+## quote
+icon: notebook 100
+text: Bài tập: làm một bảng JSA cùng tổ đội
+sub: Nhờ cán bộ an toàn góp ý
+> Bài tập của em: chọn một công việc có rủi ro trong tuần này, ngồi với tổ trưởng mười lăm phút để làm bảng JSA bốn cột.
+> Sau đó nhờ cán bộ an toàn của dự án góp ý. Làm vài lần, em sẽ thấy mắt mình nhìn công trường khác hẳn.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về làm việc trên cao, lỗ mở, mép sàn và giàn giáo. Hẹn gặp lại em.

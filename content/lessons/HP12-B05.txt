@@ -1,0 +1,152 @@
+@id HP12-B05
+@title Lộ trình lên Giám sát chính: tự đánh giá và kế hoạch 12 tháng
+@next Hẹn gặp em ở các chuyên đề nâng cao của Site Note CC
+
+## title
+kicker: Học phần 12 · Phối hợp và phát triển bản thân
+title: Lộ trình lên<br>Giám sát chính
+sub: Tự đánh giá và kế hoạch 12 tháng
+> Chào em, chào các bạn kỹ sư trẻ.
+> Đây là bài cuối cùng của lộ trình sáu mươi bài. Sau tất cả, câu hỏi quan trọng nhất là: em đang ở đâu, và cần làm gì trong mười hai tháng tới để lên giám sát chính?
+
+## quote
+icon: ladder 70
+text: Chờ được đề bạt, nhiều năm đứng yên
+sub: Giỏi kỹ thuật, nhưng chưa chuẩn bị
+> Chị từng biết một kỹ sư rất giỏi kỹ thuật, làm giám sát năm, sáu năm.
+> Anh ấy chờ được đề bạt, nhưng chưa từng làm khối lượng, chưa từng kèm ai, chưa từng đứng ra báo cáo với chủ đầu tư.
+> Mỗi lần xét, hồ sơ đều thiếu một vài tiêu chí.
+> Thăng tiến không tự đến theo thời gian. Nó đến khi em chủ động chuẩn bị đủ điều kiện.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Phát triển bản thân · Mức 4 đến 5
+- Bậc thang nghề và điều kiện lên giám sát chính
+- Tự đánh giá 25 công tác theo 5 mức
+- Kế hoạch 12 tháng và thái độ nghề
+> Bài hôm nay có ba phần.
+> Phần một, bậc thang nghề, và điều kiện để lên giám sát chính.
+> Phần hai, tự đánh giá hai mươi lăm công tác theo năm mức.
+> Phần ba, kế hoạch mười hai tháng, và thái độ nghề.
+
+## title
+kicker: Phần 1
+title: Bậc thang nghề
+sub: Điều kiện lên giám sát chính
+> Phần một. Bậc thang nghề.
+
+## steps
+heading: Bậc thang nghề công trường
+- helmet 70 | Giám sát tập sự
+- helmet 70 | Giám sát cấp 2
+- helmet 70 | Giám sát cấp 1
+- target 70 | Giám sát chính
+- team 70 | Chỉ huy phó
+- building 60 | Chỉ huy trưởng
+- ladder 70 | Giám đốc dự án
+> Đây là một ví dụ về bậc thang nghề ở khối công trường.
+> Giám sát tập sự, thường dưới một năm rưỡi.
+> Giám sát cấp hai.
+> Giám sát cấp một, từ khoảng hai năm rưỡi.
+> Giám sát chính, từ khoảng ba năm rưỡi.
+> Rồi chỉ huy phó, chỉ huy trưởng.
+> Và giám đốc dự án. Mỗi công ty có quy định riêng, em hỏi phòng nhân sự để biết chính xác.
+
+## cards
+heading: Điều kiện lên giám sát chính
+- calendar 70 | Trên 3 năm
+- building 60 | 2 dự án
+- gear 70 | 1 trong 3 vị trí
+- notebook 70 | 25 chuyên đề
+- team 70 | 2 kế cận mỗi năm
+> Ví dụ một bộ điều kiện để lên giám sát chính.
+> Trên ba năm kinh nghiệm.
+> Đã tham gia ít nhất hai dự án.
+> Đã qua một trong ba vị trí: khối lượng QS, chất lượng QA QC, hoặc bản vẽ shop.
+> Hoàn thành hai mươi lăm chuyên đề đào tạo.
+> Và đào tạo được hai người kế cận mỗi năm.
+
+## title
+kicker: Phần 2
+title: Tự đánh giá<br>25 công tác theo 5 mức
+sub: Biết, theo hướng dẫn, chủ động, bao quát, hoạch định
+> Phần hai. Tự đánh giá hai mươi lăm công tác theo năm mức.
+
+## steps
+heading: Năm mức thành thạo
+- bulb 70 | 1. Biết
+- chat 70 | 2. Theo hướng dẫn
+- check 60 | 3. Chủ động
+- team 70 | 4. Bao quát
+- target 70 | 5. Hoạch định
+> Với mỗi công tác, em tự chấm theo năm mức.
+> Mức một, biết: em hiểu công tác đó là gì.
+> Mức hai, theo hướng dẫn: em làm được khi có người chỉ.
+> Mức ba, chủ động: em tự làm đúng, không cần ai nhắc.
+> Mức bốn, bao quát: em quản lý được cả khu vực, nhiều tổ đội, và dạy được người khác.
+> Mức năm, hoạch định: em lập được kế hoạch, biện pháp cho cả dự án.
+
+## list
+heading: Chọn ưu tiên
+icon: target 70
+caption: Đừng cố cải thiện tất cả cùng lúc
+- Chấm thật, không chấm cho đẹp
+- Chọn 3 đến 5 công tác yếu nhất
+- Ưu tiên công tác vị trí mới bắt buộc
+- Nhờ quản lý chấm lại để so
+> Khi tự chấm, hãy chấm thật, không chấm cho đẹp.
+> Rồi chọn ba đến năm công tác yếu nhất.
+> Ưu tiên những công tác mà vị trí giám sát chính bắt buộc phải đạt, như khối lượng, tiến độ, kèm cặp.
+> Và nhờ quản lý trực tiếp chấm lại, để so với cách em tự nhìn mình.
+
+## title
+kicker: Phần 3
+title: Kế hoạch 12 tháng<br>và thái độ nghề
+sub: Học gì, làm gì, ai kèm, khi nào đánh giá
+> Phần ba. Kế hoạch mười hai tháng, và thái độ nghề.
+
+## steps
+heading: Kế hoạch 12 tháng
+- notebook 70 | Học gì
+- gear 70 | Xin làm việc gì
+- team 70 | Ai kèm
+- calendar 70 | Khi nào đánh giá lại
+> Kế hoạch mười hai tháng chỉ cần trả lời bốn câu hỏi.
+> Học gì: chuyên đề nào, tài liệu nào.
+> Xin làm việc gì: chủ động xin phụ trách khối lượng một hạng mục, hay xin đứng báo cáo giao ban.
+> Ai kèm em.
+> Và khi nào đánh giá lại, ví dụ mỗi quý một lần.
+
+## cards
+heading: Thái độ nghề
+- shield 90 | Trách nhiệm
+- check 60 | Tuân thủ
+- money 70 | Minh bạch
+- team 70 | Phối hợp
+> Và cuối cùng, kỹ thuật giỏi đến mấy cũng cần một thái độ nghề đúng.
+> Trách nhiệm với việc mình ký.
+> Tuân thủ quy trình, an toàn.
+> Minh bạch thông tin, và minh bạch tài chính.
+> Và phối hợp với mọi người. Những điều này không có trong bản vẽ, nhưng là thứ người ta nhớ về em.
+
+## summary
+heading: Ba điều mang theo
+icon: ladder 70
+- Biết điều kiện của bậc tiếp theo
+- Tự chấm thật, chọn 3 đến 5 ưu tiên
+- Kế hoạch 12 tháng, đánh giá lại mỗi quý
+> Ba điều chị mong em mang theo, từ bài cuối này.
+> Một, biết rõ điều kiện của bậc tiếp theo.
+> Hai, tự chấm năng lực thật, chọn ba đến năm ưu tiên.
+> Ba, viết kế hoạch mười hai tháng, và đánh giá lại mỗi quý.
+
+## quote
+icon: target 70
+text: Bài tập cuối: kế hoạch 12 tháng của em
+sub: Nhờ quản lý trực tiếp góp ý
+> Bài tập cuối cùng của lộ trình: tự chấm hai mươi lăm công tác theo năm mức, chọn ba ưu tiên, và viết kế hoạch mười hai tháng.
+> Nhờ quản lý trực tiếp góp ý. Chị tin rằng, nếu em đi hết sáu mươi bài này và làm đủ các bài tập, em đã sẵn sàng cho vị trí giám sát chính. Chúc em vững bước.
+
+## outro
+> Cảm ơn em đã đồng hành cùng Site Note CC suốt lộ trình sáu mươi bài. Hẹn gặp lại em ở các chuyên đề nâng cao.

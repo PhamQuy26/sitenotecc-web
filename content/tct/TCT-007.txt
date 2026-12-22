@@ -1,0 +1,62 @@
+@id TCT-007
+@title Lỗi nối thép sai vị trí ở dầm
+
+## title
+kicker: Tin công trường · Soi lỗi công trường
+title: Nối thép<br>sai vị trí ở dầm
+sub: Đủ chiều dài nối vẫn có thể sai
+> Chào em. Tập Soi lỗi hôm nay: nối thép sai vị trí ở dầm. Đây là lỗi mà nhiều khi chiều dài nối đủ, số lượng đủ, nhưng vẫn sai, vì sai chỗ.
+
+## quote
+icon: cross 70
+text: Nối cả bốn thanh tại giữa nhịp
+sub: Ngay vùng mô men lớn nhất
+> Ở một công trình phía Nam, khi nghiệm thu thép dầm, tư vấn phát hiện cả bốn thanh thép chịu lực lớp dưới được nối tại cùng một mặt cắt, ngay giữa nhịp.
+> Lý do rất đời thường: cây thép mười một mét bảy, nhịp dầm dài hơn, tổ thép cắt nối ở chỗ tiện nhất. Phải tháo ra làm lại, mất gần hai ngày của cả tổ.
+
+## cards
+heading: Nguyên tắc nối thép dầm
+- gauge 70 | Tránh vùng nội lực lớn
+- marker 60 | Không nối quá tỷ lệ trên một mặt cắt
+- tape 70 | Đủ chiều dài nối theo bản vẽ
+> Ba nguyên tắc.
+> Một, tránh nối ở vùng nội lực lớn. Với dầm liên tục thông thường, thép lớp dưới nên tránh nối ở giữa nhịp, thép lớp trên nên tránh nối ở gần gối. Vị trí cụ thể theo ghi chú của bản vẽ kết cấu.
+> Hai, không nối quá tỷ lệ cho phép trên cùng một mặt cắt. Các mối nối phải so le.
+> Ba, chiều dài nối đủ theo bản vẽ, thường ghi theo bội số đường kính thanh thép.
+
+## list
+heading: Đọc ở đâu trên bản vẽ
+icon: blueprint 70
+caption: Nếu bản vẽ không ghi, hỏi thiết kế trước khi gia công
+- Ghi chú chung: chiều dài nối, neo
+- Chi tiết điển hình: vùng được phép nối
+- Tỷ lệ nối tối đa tại một mặt cắt
+- Yêu cầu nối cơ khí nếu có
+> Em đọc những thông tin này ở đâu trên bản vẽ?
+> Trong ghi chú chung: chiều dài nối và chiều dài neo.
+> Trong chi tiết điển hình dầm: vùng được phép nối cho thép trên và thép dưới.
+> Tỷ lệ nối tối đa tại một mặt cắt.
+> Và yêu cầu nối cơ khí bằng ống ren nếu có. Bản vẽ không ghi rõ thì hỏi thiết kế trước khi gia công, không để tổ thép tự quyết.
+
+## steps
+heading: Phòng lỗi từ khâu gia công
+- doc 60 | Bảng thống kê cắt thép có vị trí nối
+- check 60 | Duyệt trước khi cắt
+- magnifier 70 | Kiểm vị trí nối khi nghiệm thu
+- camera 60 | Chụp ảnh có thước
+> Phòng lỗi từ khâu gia công.
+> Bảng thống kê cắt thép phải thể hiện vị trí nối, không chỉ chiều dài thanh.
+> Duyệt bảng thống kê trước khi cắt.
+> Khi nghiệm thu, kiểm vị trí nối so với chi tiết điển hình.
+> Chụp ảnh mối nối có thước trong khung hình để lưu hồ sơ.
+
+## summary
+heading: Ba điều mang theo
+icon: check 60
+- Nối đúng vùng, không chỉ đủ chiều dài
+- Mối nối so le, không dồn một mặt cắt
+- Kiểm từ bảng thống kê cắt thép
+> Ba điều mang theo. Nối đúng vùng, không chỉ đủ chiều dài. Mối nối phải so le, không dồn vào một mặt cắt. Và kiểm từ bảng thống kê cắt thép, trước khi tổ thép cắt.
+
+## outro
+> Lập ITP và checklist nghiệm thu cốt thép đầy đủ, chị nói kỹ trong Gói 1 về hồ sơ chất lượng và nghiệm thu. Bài miễn phí liên quan là HP07-B01. Hẹn gặp lại em.

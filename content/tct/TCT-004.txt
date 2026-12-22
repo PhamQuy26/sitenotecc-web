@@ -1,0 +1,55 @@
+@id TCT-004
+@title Thưởng Tết kỹ sư công trường: thị trường hiện nay ra sao
+
+## title
+kicker: Tin công trường · Nghề và đường đi
+title: Thưởng Tết<br>kỹ sư công trường
+sub: Thị trường hiện nay ra sao, và mình nên làm gì
+> Chào em. Cuối năm rồi, câu hỏi được hỏi nhiều nhất trong các nhóm kỹ sư là: năm nay thưởng Tết bao nhiêu? Hôm nay mình nói chuyện đó, nhưng theo cách của người làm nghề.
+
+## cards
+heading: Thưởng Tết phụ thuộc vào đâu
+- house 60 | Loại công ty
+- chart 60 | Kết quả dự án, dòng tiền
+- worker 70 | Vị trí và đóng góp của em
+> Thưởng Tết phụ thuộc vào ba thứ.
+> Loại công ty: tổng thầu lớn, nhà thầu vừa, công ty tư vấn, hay chủ đầu tư, mỗi nơi một chính sách.
+> Kết quả dự án và dòng tiền năm đó: dự án lỗ, thu hồi vốn chậm, thì thưởng khó cao.
+> Và vị trí, đóng góp của chính em.
+
+## list
+heading: Tham khảo thị trường hiện nay
+icon: chart 60
+caption: Chỉ là khoảng tham khảo, mỗi công ty mỗi khác
+- Phổ biến: tháng lương thứ 13
+- Nhiều nơi: thêm thưởng theo đánh giá năm
+- Dự án về đích tốt: có thể thêm thưởng dự án
+- Năm khó khăn: có nơi chỉ thưởng tượng trưng
+> Tham khảo thị trường hiện nay, và em nhớ đây chỉ là khoảng tham khảo.
+> Phổ biến nhất là tháng lương thứ mười ba.
+> Nhiều nơi thêm thưởng theo kết quả đánh giá năm, có thể từ nửa tháng đến vài tháng lương.
+> Dự án về đích tốt, có nơi thêm thưởng dự án cho ban chỉ huy.
+> Còn năm khó khăn, có nơi chỉ thưởng tượng trưng. Đừng so con số của mình với một bài đăng trên mạng.
+
+## steps
+heading: Năm đầu đi làm, nên làm gì
+- notebook 70 | Tự tổng kết năm
+- doc 60 | Gom hồ sơ năng lực
+- chat 60 | Nói chuyện với cấp trên
+- target 60 | Đặt mục tiêu năm sau
+> Với kỹ sư năm đầu, thưởng Tết quan trọng, nhưng có bốn việc quan trọng hơn.
+> Một, tự tổng kết năm: em đã làm những hạng mục nào, ký những biên bản nào, xử lý được sự cố gì.
+> Hai, gom hồ sơ năng lực: ảnh hiện trường, biên bản, bảng khối lượng em đã làm. Đây là tài sản khi em xin việc hay xin tăng lương.
+> Ba, chủ động nói chuyện với chỉ huy trưởng về đánh giá của em, và em cần học gì thêm.
+> Bốn, đặt mục tiêu năm sau bằng con số: lên giám sát chính một hạng mục, tự làm được hồ sơ nghiệm thu, hay đọc được tiến độ.
+
+## summary
+heading: Ba điều mang theo
+icon: check 60
+- Thưởng phụ thuộc công ty, dự án và chính em
+- Đừng so con số trên mạng
+- Tổng kết, gom hồ sơ, đặt mục tiêu năm sau
+> Ba điều mang theo. Thưởng phụ thuộc vào công ty, dự án và chính em. Đừng so con số trên mạng. Và dành một buổi cuối năm để tổng kết, gom hồ sơ năng lực, đặt mục tiêu cho năm sau.
+
+## outro
+> Lộ trình từ giám sát tập sự lên giám sát chính, em xem bài miễn phí HP01-B01 và HP12-B05 trên kênh. Hẹn gặp lại em ở tập Tin công trường tiếp theo.

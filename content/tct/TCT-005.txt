@@ -1,0 +1,62 @@
+@id TCT-005
+@title Sự cố sập cốp pha cuối năm: vì sao hay xảy ra khi chạy tiến độ
+
+## title
+kicker: Tin công trường · Tin tuần
+title: Sập cốp pha<br>mùa chạy tiến độ
+sub: Vì sao cuối năm hay xảy ra
+> Chào em. Cuối năm, công trường nào cũng chạy tiến độ cho kịp mốc. Và năm nào cũng có những tin sập cốp pha, sập hệ chống ở đâu đó. Hôm nay mình không nói về một vụ cụ thể, mà nói vì sao áp lực tiến độ làm rủi ro này tăng lên.
+
+## cards
+heading: Áp lực cuối năm
+- clock 70 | Rút ngắn chu kỳ tầng
+- team 60 | Tổ đội mới, tăng ca đêm
+- truck 70 | Thiếu vật tư, dùng đồ thay thế
+> Có ba áp lực cuối năm.
+> Một, chu kỳ tầng bị rút ngắn để kịp mốc, nên thời gian dành cho kiểm tra cũng bị rút theo.
+> Hai, tăng người, tổ đội mới chưa quen biện pháp của dự án, làm cả ca đêm khi ánh sáng kém, người mệt.
+> Ba, thiếu cây chống, thiếu giáo vì cả công trường cùng cần, nên dùng đồ thay thế khác chủng loại.
+
+## list
+heading: Những lối tắt nguy hiểm
+icon: cross 70
+caption: Mỗi lối tắt đều tiết kiệm được vài giờ
+- Tháo chống tầng dưới sớm để luân chuyển lên trên
+- Giảm số tầng giữ chống so với biện pháp
+- Thay cây chống bằng loại nhẹ hơn, không ai tính lại
+- Bỏ bớt giằng ngang vì vướng đi lại
+> Đây là những lối tắt nguy hiểm. Mỗi cái tiết kiệm được vài giờ.
+> Tháo chống tầng dưới sớm để mang lên tầng trên dùng.
+> Giảm số tầng giữ chống so với biện pháp.
+> Thay cây chống bằng loại nhẹ hơn mà không ai tính lại.
+> Bỏ bớt giằng ngang vì vướng đi lại, vướng kéo vật tư.
+
+## steps
+heading: Giữ an toàn khi vẫn phải chạy
+- doc 60 | Lập lại kế hoạch luân chuyển
+- truck 70 | Tính đủ vật tư chống theo tầng
+- magnifier 70 | Không bỏ điểm dừng trước khi đổ
+- helmet 70 | Ca đêm: đủ đèn, có người kiểm
+> Vẫn phải chạy tiến độ, nhưng giữ an toàn bằng bốn việc.
+> Lập lại kế hoạch luân chuyển cốp pha và cây chống theo chu kỳ tầng mới, có tính số tầng giữ chống.
+> Tính đủ số lượng vật tư chống cho số tầng đó. Thiếu thì đặt thêm, không cắt bớt.
+> Không bỏ điểm dừng nghiệm thu hệ chống trước khi đổ, dù gấp đến đâu.
+> Ca đêm phải đủ đèn chiếu sáng, và có người kiểm tra trực tiếp, không nghiệm thu qua điện thoại.
+
+## quote
+icon: chat 60
+text: Chậm một ngày còn bù được
+sub: Sự cố thì không bù được
+> Có một câu chị muốn em nhớ khi bị ép tiến độ: chậm một ngày còn bù được, sự cố thì không bù được.
+> Khi em là người ký phiếu cho đổ, em có quyền và có trách nhiệm nói chưa.
+
+## summary
+heading: Ba điều mang theo
+icon: check 60
+- Áp lực tiến độ làm rủi ro hệ chống tăng
+- Không đi lối tắt về số tầng chống và chủng loại
+- Điểm dừng trước khi đổ không bao giờ được bỏ
+> Ba điều mang theo. Áp lực tiến độ làm rủi ro hệ chống tăng lên. Không đi lối tắt về số tầng chống và chủng loại cây chống. Và điểm dừng trước khi đổ không bao giờ được bỏ.
+
+## outro
+> Rút ngắn chu kỳ tầng mà vẫn an toàn, chị nói kỹ trong Gói 3 về tiến độ. Bài miễn phí liên quan là HP08-B01. Hẹn gặp lại em.

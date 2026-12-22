@@ -1,0 +1,185 @@
+@id HP01-B02
+@title Một ngày làm việc của giám sát hiện trường
+@next Chuẩn mực nghề: trách nhiệm, minh bạch, tác phong
+
+## title
+kicker: Học phần 1 · Người giám sát trên công trường
+title: Một ngày làm việc<br>của giám sát hiện trường
+sub: Từ 6 giờ 30 sáng đến lúc ra về
+> Chào em, chào các bạn kỹ sư trẻ.
+> Hôm nay chị sẽ dẫn em đi qua một ngày làm việc của người giám sát hiện trường, từ sáu giờ rưỡi sáng cho đến lúc ra về. Việc gì làm trước, việc gì làm sau, và vì sao lại theo thứ tự đó.
+
+## quote
+icon: clock 120
+text: Bận rộn cả ngày, cuối ngày không nhớ đã làm gì
+sub: Ngày làm việc cần có mốc, không chỉ chạy theo việc
+> Tuần đầu ra công trường, chị nhớ mình chạy suốt từ sáng đến tối. Tổ cốt thép gọi, tổ cốp pha gọi, xe bê tông đến, tư vấn hỏi.
+> Đến tối anh chỉ huy phó hỏi: hôm nay tầng năm làm được bao nhiêu, mai cần gì? Chị không trả lời được. Chị bận cả ngày, nhưng không kiểm soát được gì cả.
+> Anh ấy đưa cho chị một tờ giấy chia ngày làm sáu mốc. Từ hôm đó, chị vẫn bận, nhưng biết mình đang ở đâu trong ngày.
+> Hôm nay chị chia sẻ lại sáu mốc đó với em.
+
+## steps
+heading: Sáu mốc trong một ngày
+- clock 90 | Trước giờ làm
+- team 120 | Họp đầu ca
+- magnifier 90 | Đi vòng kiểm tra
+- doc 80 | Nghiệm thu
+- chat 100 | Giao ban chiều
+- notebook 70 | Ghi chép cuối ngày
+> Sáu mốc đó là:
+> Trước giờ làm. Họp đầu ca với tổ đội. Đi vòng kiểm tra hiện trường.
+> Nghiệm thu nội bộ và mời nghiệm thu.
+> Giao ban chiều với ban chỉ huy.
+> Và cuối cùng, ghi chép cuối ngày.
+> Mình đi lần lượt từng mốc nhé.
+
+## title
+kicker: Phần 1
+title: Buổi sáng:<br>chuẩn bị và họp đầu ca
+sub: Hai mốc quyết định cả ngày
+> Phần một. Buổi sáng: chuẩn bị và họp đầu ca.
+
+## list
+heading: Trước giờ làm 15 phút
+icon: calendar 140
+caption: Mốc 1
+- Xem kế hoạch ngày của khu vực mình
+- Mở bản vẽ khu vực sẽ kiểm tra hôm nay
+- Xem thời tiết: mưa, gió, nắng nóng
+- Kiểm đồ nghề: thước, điện thoại, sổ, bản vẽ in
+> Mốc một, trước giờ làm khoảng mười lăm phút.
+> Em xem kế hoạch ngày của khu vực mình: hôm nay tổ nào làm gì, ở đâu, có đợt đổ bê tông hay nghiệm thu nào không.
+> Em mở bản vẽ của khu vực sẽ kiểm tra. Nhớ xem đúng bản mới nhất, nhìn số phát hành ở khung tên.
+> Em xem thời tiết. Mưa thì phải tính che chắn, gió mạnh thì cẩu tháp có thể phải dừng, nắng nóng thì phải nhắc nước uống và giờ nghỉ.
+> Và em kiểm lại đồ nghề: thước thép, điện thoại có pin để chụp ảnh, sổ tay, bản vẽ in. Thiếu một thứ là ra hiện trường đo bằng mắt.
+
+## cards
+heading: Họp đầu ca 10 phút
+- worker 60 | Giao việc theo khu vực
+- warning 100 | Nhắc rủi ro an toàn hôm nay
+- team 140 | Điểm danh nhân lực
+- chat 100 | Hỏi tổ đội đang vướng gì
+> Mốc hai là họp đầu ca với tổ đội. Chỉ cần mười phút, nhưng rất quan trọng.
+> Em giao việc theo khu vực: tổ nào làm ở trục nào, tầng nào, xong đến đâu thì báo.
+> Em nhắc rủi ro an toàn của chính việc hôm nay, không nói chung chung. Ví dụ hôm nay tháo cốp pha mép sàn, thì nhắc móc dây an toàn và rào lỗ mở. Phần này mình hay gọi là toolbox talk.
+> Em điểm danh nhân lực có mặt. Số người này sau đó dùng để xác nhận công cho đội, và để biết hôm nay có đủ người làm theo kế hoạch hay không.
+> Và em hỏi tổ đội đang vướng gì: thiếu vật tư, thiếu bản vẽ, hay chờ mặt bằng. Vướng mắc nghe được lúc bảy giờ sáng còn kịp xử lý trong ngày.
+
+## dodont
+heading: Họp đầu ca hiệu quả
+okTitle: Nên
+badTitle: Không nên
++ Ngắn, đứng tại khu vực làm việc
++ Rủi ro cụ thể của việc hôm nay
++ Có biên bản và chữ ký
+x Đọc lại nội quy chung chung
+x Họp dài nửa tiếng
+x Chỉ nói miệng, không lưu lại
+> Một buổi họp đầu ca tốt thì ngắn, đứng ngay tại khu vực làm việc, nói rủi ro cụ thể của việc hôm nay, và có biên bản kèm chữ ký của người tham dự.
+> Còn đọc lại nội quy chung chung, họp kéo dài nửa tiếng, hay chỉ nói miệng mà không lưu lại, thì công nhân sẽ không nhớ, và khi có sự cố, em cũng không có gì chứng minh mình đã nhắc.
+
+## title
+kicker: Phần 2
+title: Đi vòng kiểm tra<br>và nghiệm thu
+sub: An toàn trước, rồi tiến độ, rồi chất lượng
+> Phần hai. Đi vòng kiểm tra và nghiệm thu.
+
+## steps
+heading: Mỗi vòng kiểm tra theo thứ tự
+- shield 90 | An toàn
+- calendar 100 | Tiến độ
+- magnifier 90 | Chất lượng
+- camera 100 | Chụp ảnh, ghi việc
+> Mốc ba, em đi vòng kiểm tra hiện trường. Thường một ngày em đi ít nhất hai vòng, buổi sáng và đầu giờ chiều.
+> Mỗi vòng, em nhìn an toàn trước tiên: lan can, lỗ mở, dây an toàn, giàn giáo, điện tạm. Một lỗi an toàn có thể làm dừng cả công trường.
+> Sau đó là tiến độ: tổ đội làm được đến đâu so với kế hoạch sáng nay, có đủ người không.
+> Rồi mới đến chất lượng: đúng bản vẽ chưa, đúng kích thước chưa, có gì cần sửa.
+> Và em chụp ảnh, ghi lại việc cần xử lý. Ảnh phải có vị trí, ví dụ tầng năm, trục ba đến bốn, để sau này còn dùng được.
+
+## list
+heading: Nghiệm thu: tự kiểm trước, mời sau
+icon: doc 120
+caption: Mốc 4
+- Tổ đội tự kiểm, báo hoàn thành
+- Em kiểm nội bộ theo checklist
+- Sửa xong mới mời tư vấn giám sát
+- Có mặt đúng giờ đã hẹn
+> Mốc bốn là nghiệm thu. Có một nguyên tắc chị mong em nhớ suốt nghề: tự kiểm trước, mời sau.
+> Tổ đội làm xong thì tự kiểm và báo hoàn thành.
+> Em kiểm tra nội bộ theo danh mục kiểm tra của công việc đó, thường lấy từ kế hoạch kiểm tra và thử nghiệm của dự án, mình hay gọi là ITP.
+> Chỉ khi các lỗi đã sửa xong, em mới mời tư vấn giám sát nghiệm thu.
+> Và khi đã hẹn giờ với tư vấn, em phải có mặt đúng giờ. Đến muộn hay để tư vấn đứng chờ là cách mất uy tín nhanh nhất.
+
+## quote
+icon: warning 110
+text: Mời nghiệm thu khi chưa tự kiểm
+sub: Bị từ chối một lần, những lần sau tư vấn sẽ soi kỹ hơn
+> Chị từng thấy một bạn hẹn tư vấn nghiệm thu thép dầm, nhưng chưa tự kiểm. Tư vấn lên, thấy thiếu đai ở hai đầu dầm, và từ chối nghiệm thu.
+> Xe bê tông đã đặt phải hủy, tổ đội phải chờ. Nhưng cái mất lớn nhất là từ hôm đó, mỗi lần bạn ấy mời nghiệm thu, tư vấn đều kiểm tra kỹ gấp đôi.
+> Uy tín của người giám sát được xây bằng những lần mời nghiệm thu mà không bị trả về.
+
+## title
+kicker: Phần 3
+title: Buổi chiều:<br>giao ban và ghi chép
+sub: Ngày làm việc kết thúc trên giấy
+> Phần ba. Buổi chiều: giao ban và ghi chép.
+
+## list
+heading: Giao ban chiều với ban chỉ huy
+icon: chat 140
+caption: Mốc 5
+- Hôm nay làm được bao nhiêu, có số
+- Vướng mắc gì, cần ai gỡ
+- Kế hoạch ngày mai: người, vật tư, máy
+> Mốc năm, giao ban chiều với ban chỉ huy. Khi đến lượt em, hãy nói ngắn gọn ba ý.
+> Một, hôm nay làm được bao nhiêu, có con số. Ví dụ: lắp xong cốp pha dầm sàn trục một đến bốn, khoảng sáu mươi phần trăm diện tích.
+> Hai, vướng mắc gì và cần ai gỡ. Ví dụ: thiếu thép phi mười sáu, cần phòng vật tư giao trước chín giờ sáng mai.
+> Ba, kế hoạch ngày mai: cần bao nhiêu người, vật tư gì, máy gì. Nói được ba ý này, em đã hơn rất nhiều người chỉ nói chung chung là đang làm.
+
+## cards
+heading: Ghi chép cuối ngày
+- notebook 80 | Nhật ký thi công
+- doc 80 | Báo cáo ngày
+- laptop 130 | Ảnh lên thư mục dự án
+- team 130 | Xác nhận nhân công
+> Mốc sáu, ghi chép cuối ngày. Việc này chỉ mất khoảng hai mươi phút, nhưng nhiều bạn trẻ hay bỏ qua.
+> Em ghi nhật ký thi công: thời tiết, nhân lực, công việc, sự việc đáng chú ý. Theo các quy định về quản lý chất lượng, nhật ký thi công là hồ sơ bắt buộc của công trình.
+> Em làm báo cáo ngày theo mẫu của dự án.
+> Em chép ảnh hôm nay lên thư mục chung của dự án, đặt tên theo ngày, khu vực và công việc.
+> Và em xác nhận nhân công cho đội, đúng số người thực tế đã điểm danh sáng nay.
+
+## dodont
+heading: Ba lỗi hay gặp trong ngày
+okTitle: Nên
+badTitle: Lỗi
++ Luôn mang bản vẽ và thước
++ Tự kiểm rồi mới hẹn tư vấn
++ Ghi nhật ký mỗi ngày
+x Đo bằng mắt, nhớ bằng đầu
+x Hẹn tư vấn khi chưa kiểm
+x Bỏ nhật ký, đến lúc cần thì không có
+> Tóm lại có ba lỗi chị gặp nhiều nhất ở các bạn mới.
+> Một là ra hiện trường không mang bản vẽ, đo bằng mắt và nhớ bằng đầu.
+> Hai là hẹn tư vấn rồi mới tự kiểm, bị từ chối nghiệm thu.
+> Ba là không ghi nhật ký. Đến khi có tranh chấp về tiến độ hay chất lượng, công ty không có bằng chứng, và em cũng không bảo vệ được chính mình.
+
+## summary
+heading: Ba điều mang theo
+icon: clock
+- Chia ngày thành 6 mốc cố định
+- An toàn trước, tiến độ, rồi chất lượng
+- Ngày làm việc kết thúc trên giấy
+> Ba điều chị mong em mang theo.
+> Một, chia ngày làm việc thành sáu mốc cố định, để bận mà vẫn kiểm soát được.
+> Hai, mỗi vòng kiểm tra nhìn an toàn trước, rồi tiến độ, rồi chất lượng.
+> Ba, ngày làm việc chỉ thật sự kết thúc khi em đã ghi chép xong.
+
+## quote
+icon: notebook 100
+text: Bài tập: ghi lại một ngày thật của em
+sub: Theo 6 mốc, rồi so với bài hôm nay
+> Bài tập của em: chọn một ngày tuần này, ghi lại giờ giấc và việc em làm theo sáu mốc trong bài.
+> Rồi so sánh: mốc nào em đang làm tốt, mốc nào em đang bỏ qua. Chỉ cần sửa một mốc mỗi tuần là đủ.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về chuẩn mực nghề: trách nhiệm, minh bạch và tác phong. Hẹn gặp lại em.

@@ -1,0 +1,143 @@
+@id HP01-B05
+@title Bộ đồ nghề và cách lưu hồ sơ cá nhân
+@next Bộ hồ sơ dự án: hợp đồng, chỉ dẫn kỹ thuật, bản vẽ, biện pháp, ITP
+
+## title
+kicker: Học phần 1 · Người giám sát trên công trường
+title: Bộ đồ nghề và<br>cách lưu hồ sơ cá nhân
+sub: Ba tháng sau vẫn tìm được
+> Chào em, chào các bạn kỹ sư trẻ.
+> Bài cuối của học phần một nghe có vẻ đơn giản: mang gì ra hiện trường, và lưu gì để ba tháng sau vẫn tìm được. Nhưng chị đã thấy nhiều dự án mất tiền chỉ vì hai việc đơn giản này.
+
+## quote
+icon: blueprint 140
+text: Thi công theo bản vẽ cũ: đục bỏ ba vách
+sub: Một tờ bản vẽ hết hiệu lực vẫn nằm trên bàn
+> Có một công trình, tổ cốp pha lắp vách thang máy theo bản vẽ phát hành lần một. Trong khi bản vẽ lần hai đã đổi kích thước lõi thang từ hai tuần trước.
+> Bản mới đã gửi về văn phòng ban chỉ huy, nhưng tờ bản cũ vẫn nằm trên bàn của tổ đội, và không ai thu hồi.
+> Kết quả là phải đục bỏ ba vách bê tông, làm lại. Mất gần mười ngày và vài trăm triệu đồng.
+> Đồ nghề và hồ sơ không phải chuyện nhỏ. Hôm nay mình nói kỹ.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Hồ sơ · Mức 2
+- Đồ nghề và tài liệu mang theo
+- Quy tắc chụp ảnh và ghi sổ
+- Lưu trữ số và quản lý bản vẽ
+> Bài hôm nay có ba phần.
+> Phần một, đồ nghề và tài liệu em mang ra hiện trường.
+> Phần hai, quy tắc chụp ảnh và ghi sổ tay.
+> Phần ba, lưu trữ số và quản lý bản vẽ.
+
+## title
+kicker: Phần 1
+title: Đồ nghề và tài liệu<br>mang theo
+sub: Đo bằng thước, không đo bằng mắt
+> Phần một. Đồ nghề và tài liệu mang theo.
+
+## cards
+heading: Đồ nghề hiện trường
+- tape 100 | Thước thép 5 m
+- gauge 100 | Thước 2 m, ni vô
+- marker 100 | Bút sơn, dây dọi
+- phone 70 | Điện thoại có ngày giờ
+- firstaid 100 | Đèn pin, bảo hộ
+> Đây là bộ đồ nghề tối thiểu chị mong em luôn mang theo.
+> Thước thép năm mét, để đo kích thước, khoảng cách thép, chiều dày.
+> Thước hai mét và ni vô, để kiểm tra độ phẳng, độ thẳng đứng của tường, cột, sàn.
+> Bút sơn để đánh dấu chỗ cần sửa ngay tại chỗ, và dây dọi để kiểm tra độ thẳng đứng khi không có máy.
+> Điện thoại để chụp ảnh, nhớ bật chế độ hiển thị ngày giờ. Và đèn pin cho tầng hầm, hố thang, cùng đồ bảo hộ đầy đủ.
+
+## docs
+heading: Tài liệu mang theo mỗi ngày
+- Bản vẽ shop đã duyệt, bản mới nhất
+- Biện pháp thi công của việc hôm nay
+- Checklist ITP của công việc
+> Ngoài đồ nghề, em mang theo ba loại tài liệu.
+> Bản vẽ shop drawing đã được duyệt, và phải là bản mới nhất. Trước khi in, em kiểm tra số phát hành trong danh mục bản vẽ của dự án.
+> Biện pháp thi công của công việc hôm nay, để biết trình tự và các yêu cầu an toàn đã được duyệt.
+> Và danh mục kiểm tra theo kế hoạch kiểm tra và thử nghiệm, tức là checklist ITP của công việc đó. Có nó, em kiểm theo danh mục, không phải dựa vào trí nhớ.
+
+## title
+kicker: Phần 2
+title: Quy tắc chụp ảnh<br>và ghi sổ tay
+sub: Ảnh không có vị trí là ảnh vô dụng
+> Phần hai. Quy tắc chụp ảnh và ghi sổ tay.
+
+## steps
+heading: Chụp ảnh hiện trường đúng cách
+- camera 100 | Toàn cảnh có trục, tầng
+- magnifier 90 | Cận cảnh chi tiết
+- tape 90 | Có thước trong ảnh
+- laptop 120 | Đặt tên ngày, khu vực, việc
+> Ảnh hiện trường là bằng chứng. Muốn dùng được, em chụp theo bốn bước.
+> Đầu tiên chụp toàn cảnh, thấy được vị trí. Ví dụ có cột trục ba, hoặc biển ghi tầng.
+> Sau đó mới chụp cận cảnh chi tiết cần ghi nhận.
+> Khi chụp kích thước, như khoảng cách thép hay chiều dày lớp bảo vệ, phải có thước trong ảnh.
+> Và cuối ngày, em đặt tên ảnh hoặc thư mục theo quy tắc: ngày, khu vực, công việc. Ví dụ: hai mươi tháng mười hai, tầng năm trục một đến bốn, nghiệm thu thép sàn.
+
+## list
+heading: Sổ tay cá nhân ghi gì?
+icon: notebook 120
+caption: Mỗi ngày một trang
+- Số liệu đo: vị trí, kích thước, cao độ
+- Việc tồn: lỗi gì, ở đâu, ai sửa
+- Người hứa và hạn hứa
+> Ngoài ảnh, em nên có một cuốn sổ tay, giấy hay điện thoại đều được, mỗi ngày một trang.
+> Ghi số liệu đo: vị trí, kích thước, cao độ. Đừng tin vào trí nhớ, nhất là khi một ngày em đo hàng chục chỗ.
+> Ghi việc tồn: lỗi gì, ở đâu, ai chịu trách nhiệm sửa.
+> Và ghi người hứa cùng hạn hứa. Anh cai hứa mai xong chống thấm sàn vệ sinh tầng ba, em ghi lại, mai em kiểm tra. Rất nhiều việc trên công trường bị trễ chỉ vì không ai nhớ ai đã hứa gì.
+
+## title
+kicker: Phần 3
+title: Lưu trữ số và<br>quản lý bản vẽ
+sub: Hồ sơ của dự án, không phải của em
+> Phần ba. Lưu trữ số và quản lý bản vẽ.
+
+## org
+heading: Thư mục dự án gợi ý
+top: Dự án
+topIcon: laptop 90
+- Hạng mục: Móng, cọc; Phần thân; Hoàn thiện; Cơ điện
+- Theo tầng: Tầng 1, tầng 2…; Mái
+- Loại hồ sơ: Ảnh; Biên bản; Nhật ký, báo cáo
+> Hồ sơ phải lưu trên thư mục chung của dự án, không chỉ trong điện thoại hay máy tính cá nhân của em.
+> Một cách sắp xếp dễ dùng là chia theo hạng mục: móng và cọc, phần thân, hoàn thiện, cơ điện.
+> Trong mỗi hạng mục, chia theo tầng hoặc theo khu vực.
+> Và trong mỗi tầng, chia theo loại hồ sơ: ảnh, biên bản, nhật ký và báo cáo. Em nghỉ việc hay chuyển dự án, người sau vẫn tìm được mọi thứ.
+
+## dodont
+heading: Quản lý bản vẽ hết hiệu lực
+okTitle: Nên
+badTitle: Không nên
++ Đối chiếu danh mục bản vẽ hằng tuần
++ Gạch bỏ, đóng dấu hết hiệu lực
++ Thu hồi bản cũ ở tổ đội
+x Để bản cũ lẫn với bản mới
+x Chỉ gửi bản mới qua tin nhắn
+x Tin rằng tổ đội đã tự cập nhật
+> Với bản vẽ, nguyên tắc là: trên hiện trường chỉ có một phiên bản đúng.
+> Mỗi tuần em đối chiếu bản vẽ em đang cầm với danh mục bản vẽ của dự án. Bản nào hết hiệu lực thì gạch bỏ hoặc đóng dấu hết hiệu lực, và thu hồi bản cũ ở tổ đội.
+> Đừng để bản cũ lẫn với bản mới. Đừng chỉ gửi bản mới qua tin nhắn rồi nghĩ là xong. Và đừng bao giờ tin rằng tổ đội đã tự cập nhật. Thi công theo bản vẽ cũ là một trong những lỗi đắt nhất trên công trường.
+
+## summary
+heading: Ba điều mang theo
+icon: tape 130
+- Luôn mang thước, bản vẽ mới, checklist
+- Ảnh có vị trí, có thước, đặt tên rõ
+- Chỉ một phiên bản bản vẽ trên hiện trường
+> Ba điều chị mong em mang theo.
+> Một, ra hiện trường luôn mang thước, bản vẽ mới nhất và danh mục kiểm tra.
+> Hai, ảnh phải có vị trí, có thước khi đo, và đặt tên rõ ràng.
+> Ba, trên hiện trường chỉ có một phiên bản bản vẽ đúng. Bản cũ phải thu hồi.
+
+## quote
+icon: laptop 130
+text: Bài tập: lập thư mục ảnh và hồ sơ của em
+sub: Theo mẫu trong bài, gửi ban chỉ huy góp ý
+> Bài tập của em: lập thư mục ảnh và hồ sơ cá nhân theo mẫu trong bài, chuyển hết ảnh tuần này vào đúng chỗ.
+> Sau đó gửi cho giám sát chính hoặc chỉ huy phó xem và góp ý. Đây cũng là cách để người quản lý thấy em làm việc có hệ thống.
+
+## outro
+> Cảm ơn em đã theo dõi. Mình đã xong học phần một. Học phần hai, chị sẽ dẫn em đọc bộ hồ sơ dự án. Hẹn gặp lại em.

@@ -1,0 +1,86 @@
+@id TCT-001
+@title Đổ bê tông khi trời rét dưới 10°C: rủi ro và cách che phủ
+
+## title
+kicker: Tin công trường · Tin tuần
+title: Đổ bê tông<br>khi trời rét
+sub: Dưới 10°C: rủi ro và cách che phủ
+> Chào em, chào các bạn kỹ sư. Cuối năm, nhiều công trường ở phía Bắc vừa chạy tiến độ vừa gặp những đợt rét. Tuần này mình nói về một việc rất hay bị xem nhẹ: đổ bê tông khi trời rét.
+
+## quote
+icon: clock 70
+text: Ba ngày sau, tháo cốp pha thành
+sub: Mặt bê tông bở, cạnh dầm sứt
+> Một công trường phía Bắc đổ sàn vào chiều tối, đêm đó nhiệt độ xuống dưới mười độ. Không che phủ gì.
+> Ba ngày sau, theo thói quen mùa hè, tổ đội tháo cốp pha thành dầm. Mặt bê tông bở, cạnh dầm sứt, và mẫu thí nghiệm bảy ngày thấp hơn hẳn mọi lần.
+> Bê tông không hỏng. Nó chỉ chưa đủ cứng, vì trời lạnh làm nó đông kết chậm hơn nhiều so với mình quen.
+
+## list
+heading: Tập này có 3 phần
+icon: target
+caption: Liên quan bài HP07-B03 · Tổ chức một đợt đổ bê tông
+- Trời rét làm bê tông chậm lại thế nào
+- Chuẩn bị trước khi đổ
+- Che phủ, theo dõi và quyết định tháo cốp pha
+> Tập này có ba phần. Trời rét làm bê tông chậm lại thế nào. Chuẩn bị gì trước khi đổ. Và che phủ, theo dõi, rồi quyết định ngày tháo cốp pha.
+
+## cards
+heading: Trời rét làm bê tông chậm lại
+- clock 70 | Đông kết và phát triển cường độ chậm
+- drop 60 | Dưới 0°C, nước trong bê tông non có thể đóng băng
+- gauge 70 | Lịch tháo cốp pha mùa hè không còn đúng
+> Xi măng cứng lại nhờ phản ứng với nước, và phản ứng này chậm đi rõ rệt khi nhiệt độ thấp. Trời càng lạnh, bê tông càng lâu đạt cường độ.
+> Nguy hiểm nhất là khi nhiệt độ xuống dưới không độ trong những ngày đầu. Nước trong bê tông non đóng băng, nở ra, làm hỏng cấu trúc từ bên trong. Phần hỏng này không phục hồi được.
+> Và hệ quả mà kỹ sư trẻ hay quên: lịch tháo cốp pha em thuộc từ mùa hè không còn đúng nữa.
+
+## steps
+heading: Chuẩn bị trước khi đổ
+- chart 60 | Xem dự báo 3 ngày
+- doc 60 | Bàn phụ gia với trạm trộn
+- clock 70 | Đổ buổi sáng, tránh đổ đêm
+- shield 70 | Chuẩn bị sẵn vật tư che phủ
+> Trước khi đổ, em làm bốn việc.
+> Một, xem dự báo nhiệt độ ba ngày tới, không chỉ ngày đổ.
+> Hai, bàn với trạm trộn và tư vấn về cấp phối, phụ gia phù hợp thời tiết lạnh. Mọi thay đổi cấp phối phải được duyệt, không tự ý.
+> Ba, ưu tiên đổ vào buổi sáng để bê tông có cả ngày ấm nhất để đông kết, tránh kết thúc đổ lúc tối muộn.
+> Bốn, vật tư che phủ phải có sẵn trên sàn trước giờ đổ, không phải đổ xong mới đi tìm.
+
+## dodont
+heading: Che phủ và bảo dưỡng
+okTitle: Nên
+badTitle: Không nên
++ Phủ ni lông giữ ẩm, thêm bao tải hoặc bạt giữ nhiệt @0
++ Che kín mép sàn, đầu cột nơi gió lùa @1
++ Ghi nhiệt độ sáng, chiều vào nhật ký @2
+x Tưới nước lạnh lên mặt bê tông khi trời rét đậm @3
+x Để mặt sàn trống qua đêm đầu tiên @4
+x Tháo cốp pha theo số ngày quen dùng mùa hè @5
+> Nên phủ một lớp ni lông để giữ ẩm, bên trên thêm bao tải hoặc bạt để giữ nhiệt.
+> Che kín mép sàn và đầu cột, nơi gió lùa mạnh nhất.
+> Ghi nhiệt độ buổi sáng và buổi chiều vào nhật ký thi công.
+> Không nên tưới nước lạnh lên mặt bê tông khi trời rét đậm.
+> Không để mặt sàn trống qua đêm đầu tiên.
+> Và không tháo cốp pha theo số ngày quen dùng mùa hè.
+## list
+heading: Quyết định ngày tháo cốp pha
+icon: magnifier 70
+caption: Căn cứ là cường độ thực tế, không phải số ngày
+- Đúc thêm mẫu dưỡng hộ cùng điều kiện hiện trường
+- Nén mẫu trước ngày định tháo
+- Đạt cường độ yêu cầu trong biện pháp mới tháo
+- Ghi kết quả vào hồ sơ, báo tư vấn
+> Vậy khi nào được tháo? Căn cứ là cường độ thực tế, không phải số ngày.
+> Khi đổ, đúc thêm một tổ mẫu để ngay trên sàn, dưỡng hộ cùng điều kiện với cấu kiện.
+> Trước ngày định tháo, nén tổ mẫu đó. Đạt cường độ yêu cầu ghi trong biện pháp thì mới tháo, chưa đạt thì chờ thêm.
+> Ghi kết quả vào hồ sơ và báo tư vấn giám sát. Đây là cách làm có căn cứ, không ai bắt bẻ được.
+
+## summary
+heading: Ba điều mang theo
+icon: check 60
+- Trời rét, bê tông cứng chậm hơn nhiều
+- Che phủ sẵn trước khi đổ, giữ ẩm và giữ nhiệt
+- Tháo cốp pha theo mẫu hiện trường, không theo thói quen
+> Ba điều mang theo. Trời rét thì bê tông cứng chậm hơn nhiều. Vật tư che phủ phải sẵn sàng trước khi đổ, giữ ẩm và giữ nhiệt. Và tháo cốp pha theo kết quả mẫu hiện trường, không theo thói quen.
+
+## outro
+> Lập kế hoạch đổ bê tông trong mùa rét để không vỡ tiến độ, chị nói kỹ trong Gói 3 về tiến độ. Bài miễn phí liên quan là HP07-B03. Hẹn gặp lại em ở tập Tin công trường tiếp theo.

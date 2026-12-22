@@ -1,0 +1,656 @@
+{
+ "HV": {
+  "name": "Hội viên 60 bài (12 tháng)",
+  "price": 299000,
+  "items": [
+   "HV"
+  ]
+ },
+ "G1": {
+  "name": "Gói 1 – Hồ sơ chất lượng & nghiệm thu",
+  "price": 299000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G1"
+  ],
+  "lessons": [
+   "Hệ thống hồ sơ chất lượng: ITP, điểm dừng và dòng chảy chữ ký",
+   "Nghị định 207/2026: những điều khoản người hiện trường phải thuộc",
+   "Vật liệu đầu vào: trình duyệt, lấy mẫu, đọc phiếu thí nghiệm thép",
+   "Bê tông: lấy mẫu, đánh giá cường độ và khi kết quả không đạt",
+   "Nghiệm thu cốp pha và cốt thép bằng con số",
+   "Đổ bê tông: những gì phải kiểm và ghi lại trong một mẻ đổ",
+   "Nghiệm thu cọc ép và cọc khoan nhồi",
+   "Công việc khuất lấp: chống thấm, cơ điện chôn ngầm, hoàn thiện",
+   "Nhật ký thi công, bản vẽ hoàn công và phiếu không phù hợp",
+   "Nghiệm thu hoàn thành, kiểm tra của nhà nước và bàn giao"
+  ]
+ },
+ "G2": {
+  "name": "Gói 2 – Khối lượng & thanh toán",
+  "price": 299000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G2"
+  ],
+  "lessons": [
+   "Đọc BOQ và quy tắc đo của hợp đồng",
+   "Bóc khối lượng bê tông: giao nhau, lỗ rỗng và ví dụ tính",
+   "Bóc khối lượng cốt thép: trọng lượng, nối chồng và hao hụt cắt",
+   "Bóc cốp pha và công tác hoàn thiện",
+   "Kiểm soát vật tư thực tế và hao hụt",
+   "Bill tổ đội và thầu phụ: tách BOQ, nghiệm thu, tạm ứng",
+   "Hồ sơ thanh toán với chủ đầu tư",
+   "Phát sinh: nhận diện, lập hồ sơ và theo dõi",
+   "Đơn giá: cấu tạo, phân tích và đơn giá mới",
+   "Quyết toán, dòng tiền và vùng lợi nhuận dự án"
+  ]
+ },
+ "G3": {
+  "name": "Gói 3 – Tiến độ",
+  "price": 299000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G3"
+  ],
+  "lessons": [
+   "Đọc tiến độ tổng: WBS, mốc, liên kết và đường găng",
+   "Lập tiến độ chi tiết từ khối lượng và năng suất",
+   "Chu kỳ sàn nhà cao tầng",
+   "Luân chuyển cốp pha và chống tầng",
+   "Nhân lực, cẩu tháp, vận thăng: tính năng lực thiết bị",
+   "Kế hoạch 3 tuần và kế hoạch tuần",
+   "Theo dõi tiến độ: phần trăm hoàn thành, đường cong S và dự báo",
+   "Khi chậm tiến độ: tìm nguyên nhân và rút ngắn",
+   "Giãn tiến độ: ghi nhận sự kiện chậm và hồ sơ gia hạn",
+   "Giai đoạn hoàn thiện, cơ điện và bàn giao"
+  ]
+ },
+ "G4": {
+  "name": "Gói 4 – Cọc & hầm chuyên sâu",
+  "price": 499000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G4"
+  ],
+  "lessons": [
+   "Đọc hồ sơ địa chất trước khi làm cọc",
+   "Cọc ép: lực ép, thiết bị và nhật ký ép",
+   "Cọc ép: mối nối, sự cố và cách xử lý",
+   "Cọc khoan nhồi: ống vách, khoan và dung dịch",
+   "Cọc khoan nhồi: lồng thép và đổ bê tông dưới nước",
+   "Thí nghiệm kiểm tra cọc và đọc kết quả",
+   "Tường vây barrette: từ tường dẫn đến mối nối chống thấm",
+   "Đào đất tầng hầm và hệ chống shoring",
+   "Thi công tầng hầm theo phương pháp top-down",
+   "Đáy hầm: cắt đầu cọc, đài móng khối lớn và chống thấm"
+  ]
+ },
+ "G5": {
+  "name": "Gói 5 – Từ giám sát lên GSC/CHP",
+  "price": 499000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G5"
+  ],
+  "lessons": [
+   "Từ kỹ sư đến người quản lý: lộ trình lên giám sát chính",
+   "Quản lý tổ đội và thầu phụ",
+   "Giao việc, ủy quyền và quản lý thời gian",
+   "Điều hành giao ban và giải quyết xung đột",
+   "Tổ chức mặt bằng và set-up đầu công trường",
+   "Định biên nhân sự và ngân sách ban chỉ huy",
+   "Quản lý vật tư và thiết bị",
+   "Hệ thống an toàn công trường",
+   "Đào tạo kế cận và đánh giá nhân sự",
+   "Báo cáo, làm việc với chủ đầu tư, tư vấn và đàm phán"
+  ]
+ },
+ "G6": {
+  "name": "Gói 6 – Hợp đồng, phát sinh, FIDIC",
+  "price": 499000,
+  "presale": 199000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G6"
+  ],
+  "lessons": [
+   "Đọc hợp đồng xây dựng trong hai giờ",
+   "Tạm ứng, bảo lãnh và bảo đảm",
+   "Thanh toán: hồ sơ, thời hạn và chậm trả",
+   "Điều chỉnh khối lượng và đơn giá mới",
+   "Điều chỉnh giá khi vật liệu biến động",
+   "Thay đổi và phát sinh: quy trình đúng",
+   "Khiếu nại theo FIDIC 2017",
+   "Gia hạn, chi phí kéo dài và bồi thường",
+   "Tạm dừng, chấm dứt và sự kiện bất thường",
+   "Tranh chấp, quyết toán và thanh lý"
+  ]
+ },
+ "FULL": {
+  "name": "Trọn bộ 6 gói (Gói 1–6)",
+  "price": 1290000,
+  "mo": "2026-12-26T07:00:00+07:00",
+  "items": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G6"
+  ]
+ },
+ "G7": {
+  "name": "Gói 7 – Biện pháp thi công phần ngầm nâng cao",
+  "price": 799000,
+  "giaMo": 599000,
+  "uuDai": 100000,
+  "mo": "2027-01-05T07:00:00+07:00",
+  "items": [
+   "G7"
+  ],
+  "lessons": [
+   "Bộ hồ sơ biện pháp thi công phần ngầm: viết sao cho được duyệt",
+   "Chọn phương án thi công tầng hầm",
+   "Địa chất thủy văn và tính hạ mực nước ngầm",
+   "Ổn định đáy hố đào: đẩy nổi, trồi đáy và cát chảy",
+   "Cừ Larsen và hệ chống thép: tính nhanh và kiểm hiện trường",
+   "Tường vây: dung dịch polymer, trình tự panel và phương án sự cố",
+   "Cọc khoan nhồi có phụt vữa thân cọc",
+   "Kingpost và top-down: tải trọng, sai số, môi trường dưới sàn",
+   "Nhân lực, thiết bị và tiến độ phần ngầm",
+   "Quan trắc, kế hoạch ứng phó sự cố và chống thấm tầng hầm"
+  ]
+ },
+ "G8": {
+  "name": "Gói 8 – Biện pháp thi công phần thân cao tầng",
+  "price": 799000,
+  "giaMo": 599000,
+  "uuDai": 100000,
+  "mo": "2027-01-05T07:00:00+07:00",
+  "items": [
+   "G8"
+  ],
+  "lessons": [
+   "Tổng biện pháp phần thân nhà cao tầng: dựng bộ khung trước khi đổ tầng đầu",
+   "Cốp pha nhôm: hệ tấm, bản vẽ setting và cách duyệt",
+   "Cốp pha nhôm: lắp, tháo, chống lại và chu kỳ 4 ngày",
+   "Gangform: neo, tải trọng và nâng hạ an toàn",
+   "Giàn leo và giàn bao che tự leo",
+   "Chống sàn: Ringlock, tải cho phép và chống lại nhiều tầng",
+   "Tính cốp pha: áp lực bê tông tươi và cách đọc bảng tính",
+   "Cẩu tháp: chọn cẩu, móng, neo, nâng thân và vận hành",
+   "Vận thăng, sàn treo và bơm bê tông lên cao",
+   "Tháo dỡ thiết bị phần thân: cẩu tháp, vận thăng và giàn"
+  ]
+ },
+ "G9": {
+  "name": "Gói 9 – Cấu kiện đặc biệt",
+  "price": 499000,
+  "giaMo": 449000,
+  "uuDai": 100000,
+  "mo": "2027-01-05T07:00:00+07:00",
+  "items": [
+   "G9"
+  ],
+  "lessons": [
+   "Bê tông khối lớn: vì sao nứt và cách tính nhiệt sơ bộ",
+   "Đổ móng bè lớn liên tục: kế hoạch từng giờ",
+   "Sàn chuyển và dầm chuyển: chống đỡ hàng nghìn tấn",
+   "Sàn chịu tải xe thi công: kiểm trước khi cho xe lên",
+   "Hố pit, móng thang máy và cột vách tầng hầm",
+   "Xử lý vết nứt bê tông bằng bơm epoxy",
+   "Xử lý đầu cọc lỗi và nối cọc",
+   "Mái: bê tông bọt chống nóng và sàn thao tác hố thang"
+  ]
+ },
+ "G10": {
+  "name": "Gói 10 – An toàn chuyên sâu & an ninh dự án",
+  "price": 799000,
+  "giaMo": 499000,
+  "uuDai": 100000,
+  "mo": "2027-01-09T07:00:00+07:00",
+  "items": [
+   "G10"
+  ],
+  "lessons": [
+   "Hệ thống quản lý an toàn của một ban chỉ huy",
+   "Phân tích an toàn công việc JSA",
+   "Ngã cao: bài học từ các vụ tai nạn",
+   "Máy xây dựng: bị kẹp, bị đè, bị va",
+   "Sập đổ: cốp pha, giàn giáo, hố đào",
+   "Nâng hạ: cẩu lật, vật rơi, cáp tuột",
+   "Điện, cháy nổ và sức khỏe",
+   "Gần sự cố và huấn luyện dự đoán nguy hiểm",
+   "An ninh dự án khắt khe: người và thẻ ra vào",
+   "An ninh dự án khắt khe: vật tư, phương tiện, vi phạm"
+  ]
+ },
+ "G11": {
+  "name": "Gói 11 – Site logistics, công tác tạm, tiện ích",
+  "price": 499000,
+  "giaMo": 449000,
+  "uuDai": 100000,
+  "mo": "2027-01-09T07:00:00+07:00",
+  "items": [
+   "G11"
+  ],
+  "lessons": [
+   "Kế hoạch site logistics: bản đồ sống của công trường",
+   "Cổng, hàng rào và kiểm soát ra vào",
+   "Rửa xe, bùn đất và môi trường quanh công trường",
+   "Văn phòng ban chỉ huy, lán trại và nhà vệ sinh",
+   "Lối đi, lan can và che chắn lỗ mở",
+   "Vận thăng: khung giờ, cửa tầng và mái che",
+   "Cẩu tháp trong mặt bằng logistics",
+   "Bãi gia công, bãi vật tư và kho",
+   "Trung tâm huấn luyện và dụng cụ tiện ích",
+   "An ninh công trường và vận hành logistics hằng ngày"
+  ]
+ },
+ "G12": {
+  "name": "Gói 12 – BIM cho kỹ sư thi công",
+  "price": 499000,
+  "giaMo": 399000,
+  "uuDai": 100000,
+  "mo": "2027-01-09T07:00:00+07:00",
+  "items": [
+   "G12"
+  ],
+  "lessons": [
+   "BIM cho kỹ sư thi công: dùng để làm gì",
+   "Kế hoạch triển khai BIM: đọc một bản BEP",
+   "Chia mô hình, đặt tên file và worksets",
+   "Quy trình chia sẻ và kiểm tra mô hình",
+   "Kiểm tra xung đột và họp phối hợp",
+   "Bản vẽ thi công xuất từ mô hình",
+   "Thống kê cắt uốn thép và tiến độ 4D",
+   "Học từ một dự án BIM lớn ở nước ngoài"
+  ]
+ },
+ "G13": {
+  "name": "Gói 13 – Ngân sách & kiểm soát chi phí dự án",
+  "price": 799000,
+  "giaMo": 699000,
+  "uuDai": 100000,
+  "mo": "2027-01-13T07:00:00+07:00",
+  "items": [
+   "G13"
+  ],
+  "lessons": [
+   "Bức tranh tài chính của một dự án nhà thầu",
+   "Quy trình ngân sách từ trúng thầu đến quyết toán",
+   "Bàn giao hồ sơ thầu và ngân sách đầu dự án",
+   "Ngân sách chính thức và kiểm soát khối lượng",
+   "Chi phí gián tiếp: ban chỉ huy, công nhật, công tác tạm",
+   "Chi phí thiết bị: cẩu tháp, vận thăng, cốp pha",
+   "Kế hoạch ký kết hợp đồng và mua sắm vật tư",
+   "Hợp đồng thầu phụ, nhà cung cấp, đội thi công",
+   "Thanh toán và kiểm soát lũy kế",
+   "File quản lý ngân sách và các lỗi thường gặp",
+   "Kiểm soát phát sinh với chủ đầu tư",
+   "Hợp đồng với chủ đầu tư, ngân sách cuối và bảo hành"
+  ]
+ },
+ "G14": {
+  "name": "Gói 14 – Tài chính cho kỹ sư",
+  "price": 499000,
+  "giaMo": 399000,
+  "uuDai": 100000,
+  "mo": "2027-01-13T07:00:00+07:00",
+  "items": [
+   "G14"
+  ],
+  "lessons": [
+   "Vì sao kỹ sư cần hiểu tài chính doanh nghiệp",
+   "Bảng cân đối kế toán nhìn từ công trường",
+   "Báo cáo kết quả kinh doanh và biên lợi nhuận",
+   "Lưu chuyển tiền tệ: tiền mặt là vua",
+   "Các chỉ số tài chính kỹ sư nên biết",
+   "Vốn lưu động và chu kỳ tiền mặt",
+   "Ví dụ: phần kết cấu, công ty phải ứng bao nhiêu tiền",
+   "Kỹ sư công trường làm gì cho dòng tiền"
+  ]
+ },
+ "G15": {
+  "name": "Gói 15 – Tiến độ trên MS Project",
+  "price": 499000,
+  "giaMo": 449000,
+  "uuDai": 100000,
+  "mo": "2027-01-09T07:00:00+07:00",
+  "items": [
+   "G15"
+  ],
+  "lessons": [
+   "Ba loại tiến độ và cấu trúc một bảng tiến độ",
+   "Thiết lập file và lịch làm việc",
+   "Cây đầu mục và nhập thời gian",
+   "Liên kết công việc: FS, SS, FF, SF và độ trễ",
+   "Mốc hợp đồng và đường găng",
+   "Cập nhật tiến độ hằng tuần: tracking",
+   "Baseline và dự báo ngày hoàn thành",
+   "Lưu trữ, đặt tên file và báo cáo tiến độ"
+  ]
+ },
+ "G16": {
+  "name": "Gói 16 – Định biên nhân sự & quyền lợi kỹ sư",
+  "price": 499000,
+  "giaMo": 449000,
+  "uuDai": 100000,
+  "mo": "2027-01-13T07:00:00+07:00",
+  "items": [
+   "G16"
+  ],
+  "lessons": [
+   "Định biên nhân sự là gì và vì sao phải lập đầu dự án",
+   "Định mức theo giá trị gói thầu cho từng vị trí",
+   "Yếu tố đặc thù: số tầng, D&B, thiết kế và chủ đầu tư",
+   "Quỹ lương và năng suất lao động",
+   "Biểu đồ nhân sự theo tháng",
+   "Đánh giá hiệu quả công việc và tiềm năng",
+   "Lộ trình nghề và chương trình đào tạo",
+   "Quyền lợi theo luật lao động",
+   "Phúc lợi và phụ cấp công trường: những gì nên biết",
+   "Đọc phiếu lương và thuế thu nhập cá nhân"
+  ]
+ },
+ "G17": {
+  "name": "Gói 17 – An toàn công trường cho tân kỹ sư",
+  "price": 299000,
+  "mo": "2027-01-02T07:00:00+07:00",
+  "items": [
+   "G17"
+  ],
+  "lessons": [
+   "Ngày đầu ra công trường: huấn luyện, thẻ an toàn và đồ bảo hộ",
+   "15 phút đi tuần an toàn buổi sáng",
+   "Dây an toàn toàn thân: đeo, móc ở đâu, tính khoảng rơi",
+   "Giàn giáo: kiểm trước khi cho người lên",
+   "Lỗ mở, mép sàn và lan can tạm",
+   "Điện tạm cho tổ đội: tủ điện, chống giật, dây dẫn",
+   "Máy cầm tay: cắt, mài, khoan, đầm dùi",
+   "Làm việc cạnh cẩu và xe máy: điểm mù, vùng cấm, xi nhan",
+   "Họp an toàn đầu ca và nhắc thợ không mất lòng",
+   "Khi có sự cố: sơ cứu, báo cáo, giữ hiện trường"
+  ]
+ },
+ "G18": {
+  "name": "Gói 18 – Kết cấu ngoài hiện trường: cốt thép, cốp pha, bê tông",
+  "price": 299000,
+  "mo": "2027-01-02T07:00:00+07:00",
+  "items": [
+   "G18"
+  ],
+  "lessons": [
+   "Đọc bản vẽ kết cấu ra việc hiện trường",
+   "Kiểm bảng cắt uốn thép của tổ đội: neo, nối, móc",
+   "Lắp thép móng, cột, vách: thép chờ, đai, con kê",
+   "Lắp thép dầm sàn: thép mũ, gia cường lỗ mở, chân chó",
+   "Cốp pha cột, vách: định vị, ty, chống xiên, kiểm dọi",
+   "Cốp pha dầm sàn và hệ chống: cao độ, độ vồng, khoảng cách chống",
+   "Trước giờ đổ: phối hợp cơ điện, vệ sinh, đặt bê tông",
+   "Trong giờ đổ: kiểm xe, độ sụt, đầm, mạch ngừng, gặp mưa",
+   "Sau đổ: bảo dưỡng, tháo cốp pha, chống lại",
+   "Mười lỗi kết cấu hay gặp ở tuần đầu và cách tránh"
+  ]
+ },
+ "G19": {
+  "name": "Gói 19 – Hoàn thiện: xây trát, ốp lát, chống thấm, sơn",
+  "price": 299000,
+  "mo": "2027-01-02T07:00:00+07:00",
+  "items": [
+   "G19"
+  ],
+  "lessons": [
+   "Chuẩn bị hoàn thiện: mốc cao độ, đường trục, đi ống trước",
+   "Xây tường gạch: mạch vữa, râu thép, lanh tô, giằng",
+   "Xây gạch bê tông nhẹ: vữa chuyên dụng, cắt rãnh đi ống",
+   "Trát tường: ghém mốc, lưới chống nứt, kiểm thước 2 m",
+   "Cán nền: cao độ, độ dốc thoát nước, khe co giãn",
+   "Chống thấm vệ sinh, ban công: cổ ống, ngâm nước thử",
+   "Chống thấm mái, sân thượng, bể nước",
+   "Ốp lát: chia gạch, keo hay vữa, ron, gõ bộp",
+   "Sơn nước: độ ẩm tường, bả, lót, phủ",
+   "Kiểm tra trước bàn giao phòng: danh sách lỗi, bảo vệ thành phẩm"
+  ]
+ },
+ "COMBO3": {
+  "name": "Combo Tân kỹ sư (An toàn + Kết cấu + Hoàn thiện)",
+  "price": 699000,
+  "mo": "2027-01-02T07:00:00+07:00",
+  "items": [
+   "G17",
+   "G18",
+   "G19"
+  ]
+ },
+ "COMBO10": {
+  "name": "Combo 10 gói đợt 2 (Gói 7–16)",
+  "price": 2990000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "G7",
+   "G8",
+   "G9",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16"
+  ]
+ },
+ "FULL16": {
+  "name": "Thẻ năm: xem cả 25 gói trong 12 tháng",
+  "price": 4990000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "G1",
+   "G2",
+   "G3",
+   "G4",
+   "G5",
+   "G6",
+   "G7",
+   "G8",
+   "G9",
+   "G10",
+   "G11",
+   "G12",
+   "G13",
+   "G14",
+   "G15",
+   "G16",
+   "G17",
+   "G18",
+   "G19",
+   "G20",
+   "G21",
+   "G22",
+   "G23",
+   "G24",
+   "G25"
+  ]
+ },
+ "G20": {
+  "name": "Gói 20 – Dầm chuyển & bê tông khối lớn cường độ cao",
+  "price": 799000,
+  "giaMo": 599000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "G20"
+  ],
+  "lessons": [
+   "Tầng chuyển là gì, khó ở đâu và bộ hồ sơ phải có trước khi làm",
+   "Hệ chống, cốp pha đáy và chống phụ qua nhiều tầng",
+   "Đọc bản vẽ thép dầm chuyển: lớp, nút, cốt treo, thép chống cắt",
+   "Lắp thép và đổ hai đợt dầm chuyển: 14 bước từ con kê đến bê tông đợt 2",
+   "Nhân lực và tiến độ lắp 270 tấn thép trong 16 ngày",
+   "Cấp phối M600 cho dầm chuyển: bốn phương án và cách chọn",
+   "Khối thử đo nhiệt: bố trí đầu đo, ghi số và đọc đường cong",
+   "Làm mát bằng ống nước cho khối bê tông dày: móng thiết bị 3,7 m",
+   "Tổ chức ngày đổ 500 m³: người, bơm, xe và phương án sự cố",
+   "Sau khi đổ: bảo dưỡng, nghiệm thu, tháo chống và ba sự cố thường gặp"
+  ]
+ },
+ "G21": {
+  "name": "Gói 21 – Neo đất tầng hầm",
+  "price": 499000,
+  "giaMo": 449000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "G21"
+  ],
+  "lessons": [
+   "Neo đất làm việc thế nào và khi nào nên dùng",
+   "Đọc bản vẽ biện pháp neo: mặt cắt, bảng thống kê và trình tự đào",
+   "Vật liệu: cáp, đầu neo, bản đệm, vữa và ống chờ trong tường vây",
+   "Khoan tạo lỗ và lắp bó cáp",
+   "Bơm vữa ba lần và kiểm soát chất lượng bầu neo",
+   "Căng kéo neo đại trà và tính độ giãn dài",
+   "Thí nghiệm neo: cấp tải, tiêu chí đạt và xử lý khi không đạt",
+   "Sự cố khi đào, quan trắc, tháo neo và chống thấm lỗ neo"
+  ]
+ },
+ "G22": {
+  "name": "Gói 22 – Trắc đạc & khảo sát địa chất",
+  "price": 799000,
+  "giaMo": 499000,
+  "mo": "2027-01-17T07:00:00+07:00",
+  "items": [
+   "G22"
+  ],
+  "lessons": [
+   "Trắc đạc trên công trường: việc gì, máy nào, ai chịu trách nhiệm",
+   "Nhận mốc và lập lưới khống chế thi công",
+   "Trắc đạc phần cọc và móng",
+   "Chuyền trục và cao độ lên các tầng",
+   "Mực cột, vách, sàn; dung sai và hồ sơ hoàn công",
+   "Khảo sát địa chất: đọc nhiệm vụ và phương án khảo sát",
+   "Khoan, lấy mẫu và đo mực nước ngầm",
+   "Thí nghiệm xuyên tiêu chuẩn: làm đúng và đọc đúng số N",
+   "Bàn nén hiện trường và đo điện trở suất của đất",
+   "Đọc báo cáo địa chất và dùng nó trên công trường"
+  ]
+ },
+ "G23": {
+  "name": "Gói 23 – Hồ sơ dự thầu",
+  "price": 799000,
+  "giaMo": 599000,
+  "mo": "2027-01-17T07:00:00+07:00",
+  "items": [
+   "G23"
+  ],
+  "lessons": [
+   "Một cuộc đấu thầu diễn ra thế nào và bộ hồ sơ gồm những gì",
+   "Đọc hồ sơ mời thầu, hỏi làm rõ và khảo sát hiện trường",
+   "Tiến độ dự thầu và biểu đồ nhân lực",
+   "Biện pháp thi công trong hồ sơ dự thầu",
+   "Mặt bằng tổ chức thi công, thiết bị và an toàn trong hồ sơ thầu",
+   "Hồ sơ tài chính: thư dự thầu, bảng tổng hợp và các biểu giá",
+   "Bóc lại khối lượng và lập đơn giá",
+   "Phỏng vấn thầu, điều kiện thương mại và dòng tiền"
+  ]
+ },
+ "G24": {
+  "name": "Gói 24 – Quy trình làm việc với các bên tại một dự án xây dựng",
+  "price": 799000,
+  "giaMo": 599000,
+  "mo": "2027-01-20T07:00:00+07:00",
+  "items": [
+   "G24"
+  ],
+  "lessons": [
+   "Các bên trong dự án và kênh thông tin",
+   "Trình duyệt bản vẽ thi công, biện pháp và đề xuất",
+   "Phê duyệt mẫu vật liệu và kiểm soát vật tư ra vào cổng",
+   "Yêu cầu thông tin và xử lý thiếu sót thiết kế",
+   "Nghiệm thu công việc: từ nội bộ tới biên bản",
+   "Báo cáo không phù hợp: nhận, sửa và đóng",
+   "Phát sinh: từ chỉ thị tới hồ sơ được duyệt",
+   "Tạm ứng và thanh toán: mười ngày của một bộ hồ sơ",
+   "An toàn, sự cố, thầu phụ và thẻ ra vào",
+   "Tiến độ, họp và bộ sổ theo dõi của kỹ sư"
+  ]
+ },
+ "G25": {
+  "name": "Gói 25 – AI cho kỹ sư xây dựng",
+  "price": 999000,
+  "mo": "2027-01-20T07:00:00+07:00",
+  "items": [
+   "G25"
+  ],
+  "lessons": [
+   "AI làm được gì và chưa làm được gì trên công trường",
+   "Chọn công cụ và gói: một trợ lý chính, một công cụ đọc tài liệu",
+   "Dữ liệu, bảo mật và pháp luật khi dùng AI",
+   "Viết lệnh năm phần: vai, việc, dữ liệu, khuôn, kiểm",
+   "Đọc tài liệu dài: chỉ dẫn kỹ thuật, hợp đồng, tiêu chuẩn",
+   "Bản vẽ và ảnh hiện trường: dùng đúng mức tin cậy",
+   "Excel và bảng tính với AI",
+   "Văn bản công trường: biên bản, nhật ký, thư, báo cáo",
+   "Khối lượng, tiến độ và tính toán: bắt AI tính bằng công cụ",
+   "Tra cứu tiêu chuẩn và pháp luật: nghiên cứu sâu và kiểm chứng nguồn",
+   "Tác tử AI: giao một việc nhiều bước",
+   "Trợ lý riêng của công trường: dự án, hướng dẫn cố định, thư viện lệnh",
+   "AI chuyên ngành xây dựng: sáu nhóm công cụ và câu hỏi cần đặt",
+   "Lộ trình 30 ngày và thư viện 30 lệnh mẫu"
+  ]
+ },
+ "XV": {
+  "name": "Gói Xin việc cho kỹ sư mới ra trường",
+  "price": 299000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "XV"
+  ],
+  "lessons": [
+   "Bản đồ việc làm cho tân kỹ sư xây dựng",
+   "Chọn nơi làm việc đầu tiên",
+   "Viết CV kỹ sư xây dựng một trang",
+   "Hồ sơ năng lực cá nhân và email ứng tuyển",
+   "Tìm việc ở đâu, đọc tin tuyển dụng, tránh bẫy",
+   "Phong thái tự tin: hoạt bát, tự tin, lịch sự",
+   "Vượt bài test kỹ thuật",
+   "Phỏng vấn kỹ thuật: những câu hỏi thường gặp",
+   "Phỏng vấn nhân sự, thư mời nhận việc và thử việc",
+   "Vượt cú sốc từ gia đình, giảng đường ra công trường",
+   "Hòa nhập thật nhanh với ban chỉ huy và tổ đội",
+   "Chín mươi ngày đầu: qua thử việc",
+   "Kế hoạch 30 ngày tìm việc"
+  ]
+ },
+ "SOTAY": {
+  "name": "Sổ tay 60 bài (PDF)",
+  "price": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "SOTAY"
+  ]
+ },
+ "STHV": {
+  "name": "Combo Sổ tay 60 bài + Hội viên 12 tháng",
+  "price": 499000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "SOTAY",
+   "HV"
+  ]
+ },
+ "STXV": {
+  "name": "Combo Sổ tay + Hội viên + Gói Xin việc",
+  "price": 699000,
+  "mo": "2027-01-15T07:00:00+07:00",
+  "items": [
+   "SOTAY",
+   "HV",
+   "XV"
+  ]
+ }
+}

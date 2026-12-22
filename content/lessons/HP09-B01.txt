@@ -1,0 +1,154 @@
+@id HP09-B01
+@title Lập kế hoạch hoàn thiện: shop, mẫu, trình duyệt vật liệu, thứ tự công việc
+@next Xây tường và trát
+
+## title
+kicker: Học phần 9 · Hoàn thiện
+title: Lập kế hoạch<br>hoàn thiện
+sub: Shop, mẫu, trình duyệt vật liệu, thứ tự công việc
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần chín: hoàn thiện.
+> Phần thân là chuyện của vài tổ đội lớn. Hoàn thiện thì khác: rất nhiều bên cùng làm trên một mặt bằng nhỏ. Không có kế hoạch, họ sẽ làm hỏng việc của nhau. Hôm nay mình học cách lập kế hoạch hoàn thiện.
+
+## quote
+icon: house 110
+text: Lát gạch cả tầng trước khi chủ đầu tư duyệt mẫu
+sub: Màu ron không đúng ý, phải làm lại
+> Có một dự án căn hộ, để kịp tiến độ, tổ ốp lát được cho lát gạch cả một tầng trong khi phòng mẫu chưa được chủ đầu tư chốt.
+> Khi chủ đầu tư xem, họ không đồng ý màu ron và cách chia gạch ở cửa vệ sinh. Cả tầng phải cạy lên lát lại.
+> Ở phần hoàn thiện, cái đẹp là thứ chủ đầu tư quyết định, và phòng mẫu là nơi họ quyết định. Làm đại trà trước khi mẫu được duyệt là đánh bạc với tiền của công ty.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Hoàn thiện · Mức 3
+- Thứ tự các bên và bản vẽ shop hoàn thiện
+- Trình duyệt vật liệu, mẫu và đặt hàng
+- Tiến độ cuốn chiếu và bảo vệ sản phẩm
+> Bài hôm nay có ba phần.
+> Phần một, thứ tự các bên vào làm, và bản vẽ shop hoàn thiện.
+> Phần hai, trình duyệt vật liệu, phòng mẫu, và đặt hàng.
+> Phần ba, tiến độ cuốn chiếu theo tầng, và bảo vệ sản phẩm.
+
+## title
+kicker: Phần 1
+title: Thứ tự các bên và<br>bản vẽ shop hoàn thiện
+sub: Ai vào trước, ai vào sau
+> Phần một. Thứ tự các bên, và bản vẽ shop hoàn thiện.
+
+## steps
+heading: Thứ tự điển hình trong một căn
+- building 60 | Xây tường
+- drop 40 | Cơ điện âm tường
+- tape 70 | Trát, chống thấm
+- gear 70 | Trần, ống trên trần
+- house 70 | Ốp lát, sơn
+- check 60 | Cửa, thiết bị, nội thất
+> Trong một căn hộ, thứ tự điển hình như sau, tuy mỗi dự án có điều chỉnh.
+> Xây tường.
+> Cơ điện đi ống âm tường, đặt hộp.
+> Trát tường, chống thấm khu ướt.
+> Lắp hệ ống, máng trên trần, thử áp, rồi đóng trần.
+> Ốp lát, bả sơn.
+> Và cuối cùng lắp cửa, thiết bị vệ sinh, thiết bị điện, nội thất. Mỗi bước sau phụ thuộc bước trước. Cơ điện vào sau khi đã trát sơn là phải đục phá.
+
+## cards
+heading: Bản vẽ shop hoàn thiện
+- blueprint 100 | Chia gạch ốp lát
+- tape 70 | Cao độ hoàn thiện
+- target 70 | Chi tiết giao nhau
+- gear 70 | Vị trí ổ cắm, thiết bị
+> Bản vẽ shop hoàn thiện giúp mọi bên làm đúng ngay từ đầu.
+> Shop chia gạch: viên nguyên ở đâu, viên cắt ở đâu, ron thẳng hàng với cửa, với thiết bị.
+> Cao độ hoàn thiện của từng phòng, chỗ chênh cốt giữa phòng khô và phòng ướt.
+> Chi tiết giao nhau: tường gặp trần, sàn gặp cửa, đá bậu gặp khung cửa.
+> Và vị trí ổ cắm, công tắc, thiết bị phối hợp với gạch, với nội thất, để không có ổ cắm nằm giữa mạch ron hay sau tủ bếp.
+
+## title
+kicker: Phần 2
+title: Trình duyệt vật liệu,<br>mẫu và đặt hàng
+sub: Phòng mẫu là tiêu chuẩn nghiệm thu
+> Phần hai. Trình duyệt vật liệu, phòng mẫu, và đặt hàng.
+
+## steps
+heading: Từ hồ sơ vật liệu đến làm đại trà
+- doc 60 | Hồ sơ vật liệu
+- check 60 | Mẫu thật
+- house 70 | Phòng mẫu
+- team 110 | Chủ đầu tư chốt
+- building 60 | Làm đại trà
+> Mỗi vật liệu hoàn thiện đi qua các bước.
+> Trình hồ sơ vật liệu: catalogue, thông số kỹ thuật, chứng chỉ.
+> Trình mẫu thật: viên gạch, tấm đá, mẫu sơn.
+> Làm phòng mẫu, tiếng Anh là mock-up, một căn hoặc một phòng hoàn thiện đầy đủ.
+> Chủ đầu tư và tư vấn xem, chốt mẫu bằng biên bản.
+> Rồi mới làm đại trà. Phòng mẫu đã duyệt trở thành tiêu chuẩn nghiệm thu cho toàn bộ dự án.
+
+## list
+heading: Thời gian đặt hàng
+icon: calendar 120
+caption: Đưa vào tiến độ mua sắm
+- Cửa nhôm kính, cửa gỗ: sản xuất theo kích thước
+- Đá tự nhiên: khai thác, gia công
+- Thiết bị nhập khẩu: vận chuyển dài
+- Tính lùi từ ngày cần có hàng
+> Nhiều vật liệu hoàn thiện có thời gian sản xuất và giao hàng dài.
+> Cửa nhôm kính, cửa gỗ được sản xuất theo kích thước thực tế, mất vài tuần đến vài tháng.
+> Đá tự nhiên cần khai thác, gia công.
+> Thiết bị vệ sinh, thiết bị bếp nhập khẩu cần thời gian vận chuyển.
+> Em tính lùi từ ngày cần có hàng trên công trường, trừ thời gian sản xuất, trừ thời gian duyệt mẫu, để biết phải trình duyệt từ khi nào. Đây là tiến độ mua sắm, quan trọng không kém tiến độ thi công.
+
+## title
+kicker: Phần 3
+title: Tiến độ cuốn chiếu<br>và bảo vệ sản phẩm
+sub: Bàn giao mặt bằng bằng biên bản
+> Phần ba. Tiến độ cuốn chiếu, và bảo vệ sản phẩm.
+
+## cycle
+heading: Cuốn chiếu theo tầng
+- 1 | Tổ xây
+- 2 | Tổ trát
+- 3 | Tổ trần
+- 4 | Tổ ốp lát, sơn
+center: Bàn giao mặt bằng có biên bản
+centerAt: 5
+> Hoàn thiện được tổ chức cuốn chiếu theo tầng.
+> Tổ xây làm xong tầng năm, chuyển lên tầng sáu,
+> thì tổ trát vào tầng năm,
+> rồi tổ trần,
+> rồi tổ ốp lát và sơn. Mỗi tổ đi theo tầng, nối đuôi nhau.
+> Khi một tổ rời tầng, họ bàn giao mặt bằng cho tổ sau bằng biên bản: đã xong gì, còn tồn gì. Có biên bản thì khi có hư hỏng, em biết hư hỏng xảy ra ở giai đoạn nào.
+
+## dodont
+heading: Bảo vệ sản phẩm
+okTitle: Nên
+badTitle: Không nên
++ Che chắn cái đã làm xong
++ Quy định rõ: ai làm hỏng, người đó chịu
++ Khóa căn đã hoàn thiện
+x Đi lại trên gạch vừa lát
+x Tựa giáo lên tường vừa sơn
+x Để căn hoàn thiện mở cho mọi người ra vào
+> Ở phần hoàn thiện, làm đẹp đã khó, giữ đẹp còn khó hơn.
+> Che chắn những gì đã làm xong: tấm bảo vệ trên sàn gạch, băng keo bảo vệ khung cửa, bọc thiết bị. Quy định rõ với các tổ: ai làm hỏng thì người đó chịu chi phí sửa. Và khóa các căn đã hoàn thiện.
+> Đừng để người đi lại trên gạch vừa lát, tựa giàn giáo lên tường vừa sơn, hay để căn hoàn thiện mở cửa cho mọi người ra vào.
+
+## summary
+heading: Ba điều mang theo
+icon: house 100
+- Biết thứ tự các bên, có shop hoàn thiện
+- Phòng mẫu được chốt mới làm đại trà
+- Cuốn chiếu, bàn giao, bảo vệ sản phẩm
+> Ba điều chị mong em mang theo.
+> Một, nắm thứ tự các bên vào làm, và có bản vẽ shop hoàn thiện phối hợp.
+> Hai, phòng mẫu được chủ đầu tư chốt rồi mới làm đại trà, và đặt hàng sớm theo tiến độ mua sắm.
+> Ba, tổ chức cuốn chiếu theo tầng, bàn giao mặt bằng bằng biên bản, và bảo vệ sản phẩm.
+
+## quote
+icon: notebook 100
+text: Bài tập: danh sách vật liệu của một căn mẫu
+sub: Kèm trạng thái duyệt và ngày cần có hàng
+> Bài tập của em: lập danh sách vật liệu hoàn thiện của một căn hộ mẫu, hoặc một phòng điển hình ở dự án em.
+> Ghi trạng thái duyệt của từng vật liệu, và ngày cần có hàng trên công trường. Em sẽ thấy ngay vật liệu nào đang có nguy cơ về trễ.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về xây tường và trát. Hẹn gặp lại em.

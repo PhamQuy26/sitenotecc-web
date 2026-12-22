@@ -1,0 +1,154 @@
+@id HP02-B02
+@title Đọc bản vẽ kết cấu để thi công, không phải để thi đồ án
+@next Bản vẽ shop: vì sao cần, ai vẽ, trình duyệt thế nào
+
+## title
+kicker: Học phần 2 · Đọc hồ sơ dự án
+title: Đọc bản vẽ kết cấu<br>để thi công
+sub: Không phải để thi đồ án
+> Chào em, chào các bạn kỹ sư trẻ.
+> Ở trường, em đọc bản vẽ để hiểu kết cấu chịu lực thế nào. Ra công trường, em đọc bản vẽ để làm cho đúng, và để phát hiện chỗ sai trước khi đổ bê tông. Hôm nay chị chỉ em những chỗ hay bị bỏ sót nhất.
+
+## quote
+icon: drop 60
+text: Quên hạ cốt sàn vệ sinh, đục cả tầng
+sub: Chi tiết nhỏ nằm ở một dòng ghi chú
+> Chị từng chứng kiến một tầng chung cư đổ sàn phẳng hết, quên hạ cốt sàn ở tám phòng vệ sinh.
+> Trên mặt bằng kết cấu có ghi hạ cốt năm mươi milimét, nhưng chữ nhỏ, nằm lẫn trong các ký hiệu thép. Không ai đọc tới.
+> Kết quả là phải đục sàn, hoặc nâng cốt sàn phòng ngoài, rồi chống thấm lại, mất hơn hai tuần.
+> Đọc bản vẽ để thi công là đọc những dòng chữ nhỏ như thế.
+
+## list
+heading: Đọc bản vẽ theo 6 bước
+icon: blueprint 170
+caption: Shop drawing · Mức 2
+- Ghi chú chung
+- Cao độ kết cấu và cao độ hoàn thiện
+- Mặt bằng, mặt cắt, chi tiết
+- Thép tại nút và vùng giao
+- Đối chiếu kiến trúc và cơ điện
+- Ghi lại câu hỏi, gửi RFI sớm
+> Chị đọc bản vẽ kết cấu theo sáu bước.
+> Ghi chú chung.
+> Cao độ kết cấu và cao độ hoàn thiện.
+> Mặt bằng, mặt cắt và chi tiết.
+> Thép tại nút và vùng giao.
+> Đối chiếu với kiến trúc và cơ điện.
+> Và ghi lại câu hỏi để gửi phiếu hỏi đáp kỹ thuật thật sớm.
+
+## title
+kicker: Phần 1
+title: Ghi chú chung<br>và cao độ
+sub: Đọc đầu tiên, nhưng hay bị bỏ qua nhất
+> Phần một. Ghi chú chung và cao độ.
+
+## cards
+heading: Ghi chú chung có gì?
+- drop 60 | Mác bê tông từng cấu kiện
+- shield 90 | Lớp bê tông bảo vệ
+- tape 100 | Chiều dài neo, nối
+- target 90 | Vùng được phép nối
+> Trang ghi chú chung thường nằm đầu bộ bản vẽ kết cấu. Chị luôn đọc trang này đầu tiên.
+> Nó cho em biết mác bê tông của từng loại cấu kiện. Cột, vách có thể khác mác với dầm sàn, và móng có thể khác nữa.
+> Nó cho em biết chiều dày lớp bê tông bảo vệ cho móng, cột, dầm, sàn.
+> Chiều dài neo và chiều dài nối thép, thường tính theo bội số đường kính thanh thép.
+> Và vùng được phép nối thép. Không đọc ghi chú này, tổ đội nối thép sai vùng, tư vấn bắt tháo ra làm lại.
+
+## steps
+heading: Cao độ kết cấu khác cao độ hoàn thiện
+- building 90 | Cao độ hoàn thiện
+- warning 90 | Trừ lớp hoàn thiện
+- tape 90 | Cao độ kết cấu
+- drop 50 | Chỗ hạ cốt
+> Điều thứ hai là cao độ. Em phải phân biệt cao độ hoàn thiện và cao độ kết cấu.
+> Cao độ hoàn thiện là mặt sàn sau khi lát gạch, mặt bằng mà người dùng đi lên. Bản vẽ kiến trúc thường ghi cao độ này.
+> Lấy cao độ hoàn thiện trừ đi chiều dày lớp hoàn thiện, gồm vữa cán, gạch lát, đôi khi cả lớp chống thấm, mới ra cao độ kết cấu.
+> Bản vẽ kết cấu ghi cao độ mặt sàn bê tông. Em đối chiếu hai bản để chắc chúng khớp nhau.
+> Và đặc biệt chú ý chỗ hạ cốt: sàn vệ sinh, ban công, lô gia, sân thượng. Chỗ nào có nước là chỗ đó thường phải hạ cốt.
+
+## title
+kicker: Phần 2
+title: Mặt bằng, mặt cắt<br>và thép tại nút
+sub: Ba loại bản vẽ phải nói cùng một điều
+> Phần hai. Mặt bằng, mặt cắt và thép tại nút.
+
+## dodont
+heading: Khi bản vẽ lệch nhau
+okTitle: Nên
+badTitle: Không nên
++ Đối chiếu mặt bằng, mặt cắt, chi tiết
++ Đánh dấu chỗ lệch
++ Hỏi thiết kế bằng RFI
+x Tự chọn bản nào thấy hợp lý
+x Làm theo thói quen dự án trước
+x Hỏi miệng rồi quên ghi lại
+> Một cấu kiện thường xuất hiện ở ba chỗ: mặt bằng, mặt cắt, và chi tiết. Em phải đối chiếu cả ba.
+> Khi thấy chúng lệch nhau, ví dụ mặt bằng ghi dầm hai trăm nhân năm trăm, mặt cắt lại vẽ hai trăm nhân bốn trăm năm mươi, em đánh dấu lại và hỏi thiết kế bằng phiếu hỏi đáp kỹ thuật.
+> Đừng tự chọn bản nào thấy hợp lý. Đừng làm theo thói quen ở dự án trước. Và đừng chỉ hỏi miệng rồi quên ghi lại. Chọn sai, người chịu trách nhiệm là em.
+
+## list
+heading: Thép tại nút và vùng giao
+icon: magnifier 140
+caption: Chỗ hay sai nhất
+- Nút dầm và cột: thép neo, đai trong nút
+- Dầm giao dầm: thép nào đặt trên
+- Lỗ mở trên sàn: thép gia cường
+- Đầu dầm: đai dày hơn giữa nhịp
+> Chỗ hay sai nhất trên công trường không phải giữa nhịp dầm, mà là ở các nút và vùng giao.
+> Nút dầm và cột: thép dầm neo vào cột bao nhiêu, đai cột có đi qua nút không. Nút thường rất dày thép, khó đổ, nên tổ đội hay bỏ bớt đai.
+> Chỗ dầm giao dầm: thép dầm nào đặt trên, dầm nào đặt dưới. Sai thứ tự sẽ làm sai chiều cao làm việc của dầm.
+> Lỗ mở trên sàn: phải có thép gia cường xung quanh theo chi tiết.
+> Và đầu dầm thường có đai dày hơn giữa nhịp. Khi kiểm tra, em nhìn kỹ những chỗ này trước.
+
+## title
+kicker: Phần 3
+title: Đối chiếu kiến trúc,<br>cơ điện và gửi RFI
+sub: Phát hiện sớm, hỏi sớm
+> Phần ba. Đối chiếu kiến trúc, cơ điện và gửi câu hỏi.
+
+## cards
+heading: Đối chiếu với kiến trúc và cơ điện
+- drop 60 | Lỗ chờ, ống chờ
+- building 90 | Hộp kỹ thuật
+- tape 100 | Dầm bo, gờ chống thấm
+- house 110 | Cửa, ô thoáng
+> Bản vẽ kết cấu không đứng một mình. Trước khi đổ bê tông, em đối chiếu với bản vẽ kiến trúc và cơ điện.
+> Lỗ chờ và ống chờ cho ống cấp thoát nước, ống điện đi qua sàn và vách.
+> Hộp kỹ thuật: kích thước lỗ mở trên sàn có khớp với kiến trúc không.
+> Dầm bo, gờ chống thấm chân tường khu vệ sinh, mà nhiều khi kết cấu không vẽ.
+> Và vị trí cửa, ô thoáng: có bị vướng dầm, vướng cột không.
+
+## list
+heading: Viết câu hỏi thành RFI
+icon: chat 140
+caption: Gửi trước ngày thi công
+- Vị trí: bản vẽ số, trục, tầng
+- Mô tả chỗ chưa rõ, kèm hình
+- Đề xuất của nhà thầu
+- Thời hạn cần trả lời
+> Khi tìm ra điểm vướng, em ghi lại thành phiếu hỏi đáp kỹ thuật, gọi là RFI. Một RFI tốt gồm bốn ý.
+> Vị trí: bản vẽ số mấy, trục nào, tầng nào.
+> Mô tả rõ chỗ chưa rõ, kèm hình chụp hoặc đoạn trích bản vẽ có khoanh đỏ.
+> Đề xuất của nhà thầu. Thiết kế trả lời nhanh hơn nhiều khi mình đưa sẵn phương án.
+> Và thời hạn cần trả lời, tính lùi từ ngày thi công. Hỏi sớm một tuần thì tổ đội không phải chờ.
+
+## summary
+heading: Ba điều mang theo
+icon: blueprint 120
+- Đọc ghi chú chung đầu tiên
+- Kiểm cao độ và chỗ hạ cốt
+- Nút, vùng giao, lỗ chờ: hỏi sớm bằng RFI
+> Ba điều chị mong em mang theo.
+> Một, luôn đọc ghi chú chung đầu tiên.
+> Hai, kiểm tra cao độ kết cấu, cao độ hoàn thiện và các chỗ hạ cốt.
+> Ba, soi kỹ các nút, vùng giao, lỗ chờ, và hỏi sớm bằng phiếu hỏi đáp kỹ thuật.
+
+## quote
+icon: notebook 100
+text: Bài tập: tìm 3 điểm cần hỏi trên một bản vẽ
+sub: Viết thành RFI nháp, nhờ giám sát chính xem
+> Bài tập của em: lấy bản vẽ dầm sàn của tầng sắp thi công. Đọc theo sáu bước trong bài, tìm ít nhất ba điểm cần hỏi.
+> Viết chúng thành RFI nháp theo bốn ý, rồi nhờ giám sát chính xem giúp. Em sẽ ngạc nhiên vì mình tìm ra nhiều hơn em nghĩ.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về bản vẽ shop: vì sao cần, ai vẽ, và trình duyệt thế nào. Hẹn gặp lại em.

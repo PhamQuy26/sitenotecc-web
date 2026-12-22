@@ -1,0 +1,144 @@
+@id HP05-B01
+@title Hiểu cọc trước khi giám sát: loại cọc, sức chịu tải, cọc thử
+@next Giám sát cọc ép và cọc ly tâm
+
+## title
+kicker: Học phần 5 · Cọc
+title: Hiểu cọc<br>trước khi giám sát
+sub: Loại cọc, sức chịu tải, cọc thử
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần năm: cọc.
+> Trước khi ra bãi cọc cầm sổ ghi lực ép, em cần hiểu cọc làm việc thế nào, vì sao cọc phải xuống đúng lớp đất, và cọc thử để làm gì. Hiểu rồi, em mới nhận ra khi nào một cọc đang có vấn đề.
+
+## quote
+icon: pileUp 160
+text: Cọc đạt lực ép, nhưng dừng ở lớp kẹp
+sub: Đọc địa chất mới thấy con số đang đánh lừa mình
+> Chị kể em nghe. Một dự án ép cọc, nhiều cọc đạt lực ép dừng khi mới xuống được hai phần ba chiều dài dự kiến. Đội ép mừng vì nhanh, đề nghị cắt cọc.
+> Bạn giám sát trẻ mở hồ sơ địa chất ra xem, thấy ở độ sâu đó có một lớp cát kẹp mỏng, rất chặt, bên dưới lại là lớp sét dẻo mềm.
+> Cọc dừng trên lớp kẹp sẽ đạt lực lúc ép, nhưng về lâu dài có thể lún vì lớp yếu bên dưới. Bạn ấy báo thiết kế, và thiết kế yêu cầu xử lý để cọc xuống tới lớp mũi đúng.
+> Một bạn giám sát không đọc địa chất sẽ không bao giờ nhận ra điều này.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Cọc · Mức 1 đến 2
+- Các loại cọc thường gặp
+- Sức chịu tải và hồ sơ địa chất
+- Cọc thử, thử tải và vai trò giám sát
+> Bài hôm nay có ba phần.
+> Phần một, các loại cọc thường gặp.
+> Phần hai, sức chịu tải của cọc, và cách đọc hồ sơ địa chất.
+> Phần ba, cọc thử, các phương pháp thử tải, và vai trò của người giám sát.
+
+## title
+kicker: Phần 1
+title: Các loại cọc<br>thường gặp
+sub: Khi nào dùng loại nào
+> Phần một. Các loại cọc thường gặp.
+
+## cards
+heading: Năm loại cọc
+- pileUp 120 | Cọc vuông bê tông cốt thép
+- pileUp 120 | Cọc ly tâm ứng suất trước
+- drop 50 | Cọc khoan nhồi
+- building 70 | Barrette
+- gear 80 | Cọc thép
+> Ở Việt Nam, em sẽ gặp năm loại cọc chính.
+> Cọc vuông bê tông cốt thép đúc sẵn, thi công bằng ép hoặc đóng, dùng cho nhà thấp và trung tầng.
+> Cọc ly tâm ứng suất trước, thường gọi là cọc PHC, rỗng ruột, sức chịu tải lớn hơn so với cùng trọng lượng, dùng rất phổ biến hiện nay.
+> Cọc khoan nhồi, đường kính lớn, đổ bê tông tại chỗ, dùng cho nhà cao tầng, tải lớn.
+> Cọc barrette, tiết diện chữ nhật, đào bằng gầu như tường vây, cho tải rất lớn.
+> Và cọc thép, ống thép hoặc thép hình, dùng ở công trình cầu cảng, hoặc làm cừ, kingpost trong thi công hầm.
+
+## title
+kicker: Phần 2
+title: Sức chịu tải và<br>hồ sơ địa chất
+sub: Vì sao cọc phải vào đúng lớp đất
+> Phần hai. Sức chịu tải và hồ sơ địa chất.
+
+## bars
+heading: Cọc chịu tải nhờ đâu?
+legend: Ma sát thân; Kháng mũi
+- Cọc ma sát | 75 | 25
+- Cọc chống | 25 | 75
+> Một cây cọc chịu tải nhờ hai thành phần.
+> Ma sát thân: đất xung quanh bám vào thân cọc, giữ cọc lại. Cọc dài trong đất sét, phần lớn sức chịu tải đến từ ma sát.
+> Kháng mũi: lớp đất cứng ở dưới mũi cọc đỡ cọc. Cọc tựa vào lớp cát chặt hay đá, phần lớn sức chịu tải đến từ mũi.
+> Vì vậy cọc phải xuống đúng lớp đất mà thiết kế đã tính. Dừng sớm ở lớp kẹp, kháng mũi ngắn hạn có vẻ đạt, nhưng không còn đúng với tính toán.
+
+## list
+heading: Đọc hồ sơ địa chất
+icon: chart 130
+caption: Mặt cắt hố khoan
+- Các lớp đất theo độ sâu
+- Chỉ số SPT: số búa càng cao, đất càng chặt
+- Lớp mũi cọc dự kiến
+- Mực nước ngầm
+> Hồ sơ khảo sát địa chất có các mặt cắt hố khoan. Em đọc bốn thông tin.
+> Các lớp đất theo độ sâu: sét, cát, bùn, đá, và trạng thái của từng lớp.
+> Chỉ số SPT, là số búa để đóng ống mẫu xuống ba mươi centimét. Số búa càng cao, đất càng chặt, càng cứng.
+> Lớp mũi cọc dự kiến mà thiết kế chọn, thường là lớp có SPT cao và đủ dày.
+> Và mực nước ngầm. Khi thi công, em so độ sâu cọc dừng thực tế với lớp mũi dự kiến. Lệch nhiều là dấu hiệu phải báo.
+
+## title
+kicker: Phần 3
+title: Cọc thử, thử tải<br>và vai trò giám sát
+sub: Không thi công đại trà khi chưa có kết quả
+> Phần ba. Cọc thử, thử tải, và vai trò giám sát.
+
+## steps
+heading: Cọc thử trước thi công đại trà
+- pileUp 100 | Thi công cọc thử
+- gauge 80 | Thử tải
+- blueprint 100 | Thiết kế xác nhận
+- check 70 | Thi công đại trà
+> Trước khi ép hay khoan hàng trăm cây cọc, dự án làm một số cọc thử.
+> Thi công cọc thử ở vị trí thiết kế chỉ định, ghi chép cực kỳ kỹ.
+> Thử tải cọc thử để kiểm tra sức chịu tải thực tế.
+> Thiết kế xem kết quả, xác nhận hoặc điều chỉnh chiều dài cọc, lực ép dừng.
+> Và chỉ khi đó mới thi công đại trà. Thi công đại trà trước khi có kết quả cọc thử là một rủi ro rất lớn: nếu cọc thử không đạt, toàn bộ cọc đã làm có thể phải xử lý.
+
+## cards
+heading: Các phương pháp thử cọc
+- gauge 90 | Nén tĩnh
+- gear 80 | Thử động biến dạng lớn, PDA
+- magnifier 80 | Thử biến dạng nhỏ, PIT
+> Có ba phương pháp thử cọc em hay nghe.
+> Nén tĩnh: chất tải thật lên đầu cọc bằng đối trọng hoặc neo, đo độ lún theo từng cấp tải. Đây là phương pháp tin cậy nhất, theo TCVN 9393.
+> Thử động biến dạng lớn, gọi là PDA: dùng búa đóng vào đầu cọc, đo sóng để suy ra sức chịu tải. Nhanh hơn, rẻ hơn nén tĩnh.
+> Thử động biến dạng nhỏ, gọi là PIT: gõ búa nhỏ vào đầu cọc, dùng để kiểm tra tính toàn vẹn của thân cọc, như nứt, thắt, đứt, chứ không đo sức chịu tải.
+
+## list
+heading: Vai trò của giám sát nhà thầu
+icon: helmet 120
+caption: Mỗi cây cọc
+- Đọc biện pháp: thiết bị, trình tự, tiêu chí dừng
+- Giám sát thầu phụ cọc từng ca
+- Ghi nhật ký từng cọc, ký ngay trong ca
+- Phối hợp tư vấn giám sát
+> Vậy người giám sát của nhà thầu chính làm gì ở bãi cọc?
+> Đọc kỹ thuyết minh biện pháp cọc: thiết bị, trình tự, tiêu chí dừng, cách xử lý sự cố.
+> Giám sát thầu phụ cọc từng ca, không giao phó hết cho đội.
+> Ghi nhật ký từng cây cọc, và ký ngay trong ca, không để cuối tuần ký bù.
+> Và phối hợp với tư vấn giám sát, nhất là ở các điểm dừng như kết thúc ép, kết thúc khoan. Hai bài tiếp theo, mình đi kỹ cọc ép và cọc khoan nhồi.
+
+## summary
+heading: Ba điều mang theo
+icon: pileUp 130
+- Cọc chịu tải nhờ ma sát thân và kháng mũi
+- Đọc địa chất, so lớp mũi thực tế
+- Có kết quả cọc thử mới làm đại trà
+> Ba điều chị mong em mang theo.
+> Một, cọc chịu tải nhờ ma sát thân và kháng mũi, nên phải xuống đúng lớp đất thiết kế.
+> Hai, luôn đọc hồ sơ địa chất và so độ sâu dừng thực tế với lớp mũi dự kiến.
+> Ba, có kết quả cọc thử, có thiết kế xác nhận, mới thi công đại trà.
+
+## quote
+icon: notebook 100
+text: Bài tập: đọc địa chất và bản vẽ cọc dự án em
+sub: Ghi lớp mũi, chiều dài dự kiến, tải thiết kế
+> Bài tập của em: lấy hồ sơ địa chất và bản vẽ mặt bằng cọc của dự án.
+> Ghi ra lớp mũi cọc, chiều dài cọc dự kiến, và tải thiết kế của mỗi cọc. Nếu thấy chỗ nào khó hiểu, hỏi giám sát chính hoặc kỹ sư thiết kế.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về giám sát cọc ép và cọc ly tâm. Hẹn gặp lại em.

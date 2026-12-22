@@ -1,0 +1,149 @@
+@id HP08-B01
+@title Chu kỳ tầng: lập và giữ tiến độ 4–7 ngày một sàn
+@next Cốp pha nhôm: hệ thống, trình tự lắp và kiểm tra
+
+## title
+kicker: Học phần 8 · Phần thân nhà cao tầng
+title: Chu kỳ tầng<br>4 đến 7 ngày một sàn
+sub: Lập và giữ nhịp cho cả công trường
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần tám: phần thân nhà cao tầng.
+> Khi lên phần thân, công trường chạy theo một nhịp lặp lại, gọi là chu kỳ tầng. Năm ngày một sàn, sáu ngày một sàn. Hôm nay mình học cách lập và giữ nhịp đó.
+
+## quote
+icon: crane 200
+text: Cẩu tháp phục vụ ai gọi trước
+sub: Ai cũng vội, và cả chu kỳ chậm
+> Có một dự án đặt mục tiêu năm ngày một sàn, nhưng thực tế toàn bảy, tám ngày.
+> Nguyên nhân chính không phải thiếu thợ, mà là cẩu tháp. Tổ thép gọi, tổ cốp pha gọi, tổ điện gọi, cẩu phục vụ ai gọi trước. Kết quả là ai cũng phải chờ.
+> Khi ban chỉ huy lập lịch cẩu theo giờ cho từng tổ, và dùng sàn tiếp liệu để giảm số lần cẩu, chu kỳ rút về sáu ngày chỉ sau hai tuần.
+> Giờ cẩu là tài nguyên hiếm nhất của công trường cao tầng.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Tiến độ · Biện pháp · Mức 3
+- Các việc trong một chu kỳ và chia phân đoạn
+- Điểm nghẽn và lịch cẩu
+- Nhân lực và theo dõi hằng ngày
+> Bài hôm nay có ba phần.
+> Phần một, các việc trong một chu kỳ, và cách chia phân đoạn.
+> Phần hai, các điểm nghẽn, và lịch cẩu.
+> Phần ba, nhân lực theo chu kỳ, và theo dõi hằng ngày.
+
+## title
+kicker: Phần 1
+title: Các việc trong chu kỳ<br>và chia phân đoạn
+sub: Các tổ nối đuôi nhau, không ai chờ
+> Phần một. Các việc trong một chu kỳ, và chia phân đoạn.
+
+## steps
+heading: Một chu kỳ tầng
+- tape 60 | Trắc đạc
+- gear 60 | Thép, cốp pha cột vách
+- drop 40 | Đổ cột vách
+- building 60 | Cốp pha dầm sàn
+- target 60 | Thép, cơ điện âm
+- check 50 | Nghiệm thu
+- truck 110 | Đổ sàn
+> Một chu kỳ tầng gồm các việc nối tiếp nhau.
+> Trắc đạc bật mực trục trên sàn vừa đổ.
+> Lắp thép và cốp pha cột, vách.
+> Đổ bê tông cột, vách.
+> Lắp cốp pha dầm sàn.
+> Lắp thép dầm sàn, và cơ điện âm trong sàn.
+> Nghiệm thu.
+> Và đổ bê tông sàn. Rồi lặp lại cho tầng tiếp theo.
+
+## cycle
+heading: Chia sàn thành phân khu
+- A | Phân khu A
+- B | Phân khu B
+- C | Phân khu C
+center: Các tổ nối đuôi nhau
+centerAt: 4
+> Nếu cả sàn làm cùng lúc một việc, các tổ sẽ phải chờ nhau. Vì vậy sàn thường được chia thành hai hoặc ba phân khu.
+> Khi tổ thép làm cột vách ở phân khu A,
+> tổ cốp pha đã có thể bắt đầu ở phân khu B,
+> và tổ khác ở phân khu C.
+> Các tổ nối đuôi nhau theo vòng, không ai đứng chờ. Ranh giới phân khu thường trùng với vị trí mạch ngừng được thiết kế cho phép.
+
+## title
+kicker: Phần 2
+title: Điểm nghẽn<br>và lịch cẩu
+sub: Giờ cẩu là tài nguyên hiếm nhất
+> Phần hai. Điểm nghẽn, và lịch cẩu.
+
+## cards
+heading: Bốn điểm nghẽn
+- crane 140 | Cẩu tháp
+- check 60 | Nghiệm thu chậm
+- truck 130 | Vật tư về trễ
+- drop 50 | Thời tiết
+> Chu kỳ tầng thường bị nghẽn ở bốn chỗ.
+> Cẩu tháp, như câu chuyện đầu bài.
+> Nghiệm thu chậm: tự kiểm chưa xong, tư vấn chưa đến, hay nghiệm thu cơ điện âm sàn sát giờ đổ, làm lùi giờ đổ sang đêm.
+> Vật tư về trễ: thép, phụ kiện cốp pha, ống chờ.
+> Và thời tiết: mưa không đổ được, gió lớn cẩu phải dừng. Biết trước các điểm nghẽn, em chuẩn bị phương án trước.
+
+## list
+heading: Lịch cẩu và vận thăng
+icon: calendar 120
+caption: Phân giờ theo tổ
+- Lập lịch cẩu theo giờ cho từng tổ
+- Ưu tiên việc nằm trên đường găng
+- Dùng sàn tiếp liệu, gom mã cẩu
+- Vận thăng cho người và vật tư nhỏ
+> Lịch cẩu được lập mỗi ngày, phân giờ cho từng tổ: sáng sớm cẩu thép, giữa buổi cẩu cốp pha, chiều cẩu vật tư cơ điện, chẳng hạn.
+> Ưu tiên việc nằm trên đường găng, tức là việc mà chậm thì cả chu kỳ chậm.
+> Dùng sàn tiếp liệu để cẩu một lần nhiều vật tư lên tầng, gom các mã cẩu nhỏ thành mã lớn.
+> Và dùng vận thăng cho người và vật tư nhỏ, để giải phóng cẩu tháp cho các mã nặng.
+
+## title
+kicker: Phần 3
+title: Nhân lực và<br>theo dõi hằng ngày
+sub: So kế hoạch, ghi nguyên nhân trễ
+> Phần ba. Nhân lực theo chu kỳ, và theo dõi hằng ngày.
+
+## bars
+heading: Kế hoạch so với thực tế
+legend: Đã làm; Còn lại
+- Thép cột vách | 100 | 0
+- Cốp pha dầm sàn | 70 | 30
+- Thép dầm sàn | 40 | 60
+> Muốn đạt số ngày mục tiêu, em phải tính số thợ cần cho từng tổ, dựa trên khối lượng mỗi sàn và năng suất của tổ.
+> Mỗi ngày, em so kế hoạch với thực tế cho từng việc: ví dụ thép cột vách đã xong, cốp pha dầm sàn được bảy mươi phần trăm, thép dầm sàn mới bốn mươi phần trăm.
+> Việc nào chậm, em ghi lại nguyên nhân: thiếu người, chờ cẩu, chờ vật tư, hay chờ nghiệm thu. Đến chu kỳ sau, em sửa đúng chỗ đó. Chu kỳ tầng tốt không phải tự nhiên mà có, nó được sửa dần qua từng tầng.
+
+## dodont
+heading: Giữ nhịp chu kỳ
+okTitle: Nên
+badTitle: Không nên
++ Lịch cẩu theo giờ, công bố hằng ngày
++ Nghiệm thu cơ điện âm sớm
++ Ghi nguyên nhân trễ mỗi chu kỳ
+x Cẩu phục vụ ai gọi trước
+x Nghiệm thu sát giờ đổ
+x Chỉ đếm ngày, không tìm nguyên nhân
+> Tóm lại, để giữ nhịp chu kỳ: lập lịch cẩu theo giờ và công bố mỗi ngày, nghiệm thu cơ điện âm sớm, và ghi nguyên nhân trễ sau mỗi chu kỳ.
+> Tránh để cẩu phục vụ ai gọi trước, tránh nghiệm thu sát giờ đổ, và tránh chỉ đếm số ngày mà không tìm nguyên nhân.
+
+## summary
+heading: Ba điều mang theo
+icon: calendar 110
+- Chia phân khu để các tổ nối đuôi nhau
+- Giờ cẩu là tài nguyên hiếm nhất
+- So kế hoạch mỗi ngày, sửa từng chu kỳ
+> Ba điều chị mong em mang theo.
+> Một, chia sàn thành phân khu để các tổ nối đuôi nhau, không ai chờ.
+> Hai, giờ cẩu là tài nguyên hiếm nhất, phải có lịch.
+> Ba, so kế hoạch với thực tế mỗi ngày, và sửa chu kỳ sau từ nguyên nhân của chu kỳ trước.
+
+## quote
+icon: notebook 100
+text: Bài tập: vẽ lại chu kỳ tầng thực tế theo giờ
+sub: Chỉ ra 2 điểm làm chậm và cách gỡ
+> Bài tập của em: theo dõi một chu kỳ tầng thực tế, ghi lại từng việc bắt đầu và kết thúc lúc nào.
+> Vẽ lại theo giờ, chỉ ra hai điểm làm chậm nhất, và đề xuất cách gỡ. Mang bản vẽ này đến buổi giao ban.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về cốp pha nhôm: hệ thống, trình tự lắp và kiểm tra. Hẹn gặp lại em.

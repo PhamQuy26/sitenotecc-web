@@ -1,0 +1,17 @@
+<div class="calc" data-tool="ngay">
+<div class="grid2">
+<label>Ngày bắt đầu<input type="date" name="bd"></label>
+<label>Số ngày làm việc<input type="number" name="n" value="30" min="1"></label>
+</div>
+<fieldset><legend>Ngày nghỉ trong tuần</legend>
+<label class="inl"><input type="checkbox" name="w6"> Thứ Bảy</label>
+<label class="inl"><input type="checkbox" name="w0" checked> Chủ nhật</label>
+</fieldset>
+<label>Ngày nghỉ lễ, Tết (mỗi dòng một ngày dd/mm/yyyy)<textarea name="le" rows="5">01/01/2027
+30/04/2027
+01/05/2027
+02/09/2027</textarea></label>
+<p class="note">Đã điền sẵn các ngày lễ dương lịch cố định. Hãy thêm các ngày nghỉ Tết Nguyên đán, Giỗ Tổ và ngày nghỉ bù theo thông báo chính thức của năm đó và theo lịch của công trường.</p>
+<div class="result"></div>
+<details><summary>Cách tính</summary><p>Ngày bắt đầu được tính là ngày làm việc thứ nhất nếu không phải ngày nghỉ. Công cụ đếm lần lượt từng ngày, bỏ qua ngày nghỉ trong tuần và ngày lễ, đến khi đủ số ngày làm việc. Đây là cách MS Project tính khi dùng lịch làm việc có ngày nghỉ.</p></details>
+</div>

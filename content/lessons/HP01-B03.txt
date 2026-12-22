@@ -1,0 +1,164 @@
+@id HP01-B03
+@title Chuẩn mực nghề: trách nhiệm, minh bạch, tác phong
+@next Làm việc với đội thi công, thầu phụ, tư vấn và chủ đầu tư
+
+## title
+kicker: Học phần 1 · Người giám sát trên công trường
+title: Chuẩn mực nghề<br>trách nhiệm, minh bạch, tác phong
+sub: Những ranh giới không được bước qua
+> Chào em, chào các bạn kỹ sư trẻ.
+> Bài hôm nay không có bản vẽ, không có con số kỹ thuật. Nhưng đây lại là bài chị mong em nhớ lâu nhất: chuẩn mực nghề của người giám sát.
+
+## quote
+icon: shield 110
+text: Giỏi kỹ thuật vẫn có thể bị cho nghỉ việc
+sub: Người ta mất việc vì thái độ nhiều hơn vì thiếu kiến thức
+> Chị từng làm cùng một bạn giám sát rất giỏi. Đọc bản vẽ nhanh, xử lý hiện trường khéo, tổ đội ai cũng nể.
+> Rồi một ngày, công ty phát hiện bạn ấy ký xác nhận khối lượng xây tường nhiều hơn thực tế gần hai trăm mét vuông, vì đội thi công nhờ, và vì có một phong bì nhỏ.
+> Bạn ấy phải nghỉ việc trong tuần đó. Không ai nhắc đến chuyện bạn ấy giỏi kỹ thuật thế nào nữa.
+> Trên công trường, người ta mất việc vì thái độ nhiều hơn là vì thiếu kiến thức. Kiến thức thì học được, còn niềm tin đã mất thì rất khó lấy lại.
+
+## list
+heading: Sáu chuẩn mực hôm nay
+icon: shield 150
+caption: Thái độ · Mức 3
+- Trách nhiệm
+- Minh bạch thông tin
+- Minh bạch tài chính
+- Tuân thủ hệ thống
+- Tác phong
+- Phối hợp
+> Hôm nay chị nói về sáu chuẩn mực.
+> Trách nhiệm.
+> Minh bạch thông tin.
+> Minh bạch tài chính.
+> Tuân thủ hệ thống.
+> Tác phong.
+> Và phối hợp.
+
+## title
+kicker: Phần 1
+title: Trách nhiệm và<br>minh bạch thông tin
+sub: Sai thì báo sớm, số xấu vẫn phải báo
+> Phần một. Trách nhiệm và minh bạch thông tin.
+
+## list
+heading: Trách nhiệm là làm đến cùng
+icon: target 160
+caption: Chuẩn mực 1
+- Nhận việc thì làm đến cùng, đúng hạn
+- Sai thì báo sớm, không giấu
+- Không lặp lại lỗi đã được nhắc
+- Không xong thì báo trước hạn, kèm lý do
+> Trách nhiệm, nói đơn giản, là nhận việc thì làm đến cùng.
+> Khi em nhận một việc, dù nhỏ như nhắc tổ đội dọn vệ sinh tầng, thì em phải theo đến khi xong, chứ không phải nói một câu rồi quên.
+> Khi em làm sai, hãy báo sớm. Một lỗi báo lúc chín giờ sáng có thể sửa trong ngày. Một lỗi giấu đến khi đổ bê tông thì phải đục phá.
+> Không lặp lại lỗi đã được nhắc. Người quản lý chấp nhận em sai lần đầu, nhưng sẽ rất khó chịu nếu phải nhắc lần thứ ba.
+> Và nếu em thấy không kịp hạn, hãy báo trước hạn, kèm lý do và đề xuất. Đừng để đến đúng ngày mới nói là chưa xong.
+
+## dodont
+heading: Minh bạch thông tin
+okTitle: Nên
+badTitle: Không nên
++ Báo đúng số thật, cả khi số xấu
++ Nói rõ cái gì đã kiểm, cái gì chưa
++ Ảnh và số liệu đi kèm
+x Làm đẹp báo cáo cho yên chuyện
+x Nói đã xong khi còn đang làm
+x Sửa số cho khớp kế hoạch
+> Chuẩn mực thứ hai là minh bạch thông tin.
+> Báo cáo đúng số thật, kể cả khi số xấu. Nói rõ cái gì em đã kiểm tra, cái gì chưa kiểm. Và luôn có ảnh, có số liệu đi kèm.
+> Những điều không được làm: làm đẹp báo cáo cho yên chuyện, nói đã xong khi tổ đội còn đang làm, hay sửa số cho khớp với kế hoạch.
+> Em nhớ nhé, ban chỉ huy ra quyết định dựa trên số của em. Em báo sai, cả ban chỉ huy quyết định sai: đặt bê tông sai ngày, điều người sai chỗ, báo cáo chủ đầu tư sai.
+
+## title
+kicker: Phần 2
+title: Minh bạch tài chính<br>và tuân thủ hệ thống
+sub: Lý do mất việc nhanh nhất
+> Phần hai. Minh bạch tài chính và tuân thủ hệ thống.
+
+## cards
+heading: Minh bạch tài chính
+- money 130 | Không nhận bồi dưỡng
+- tape 100 | Ký khối lượng đúng thực tế
+- team 140 | Công bằng khi xác nhận công
+- doc 90 | Phát sinh phải qua ban chỉ huy
+> Chuẩn mực thứ ba, minh bạch tài chính. Đây là lý do mất việc nhanh nhất trong nghề của mình.
+> Không nhận tiền bồi dưỡng của thầu phụ, nhà cung cấp hay đội thi công, dưới bất kỳ hình thức nào. Một bữa nhậu, một phong bì nhỏ, đều là sợi dây buộc tay em khi cần nói không.
+> Ký khối lượng đúng thực tế. Đo được bao nhiêu thì ký bấy nhiêu, có biên bản, có ảnh.
+> Công bằng khi xác nhận công cho các đội, không vì đội này thân mà ký nhiều hơn.
+> Và mọi việc phát sinh ngoài hợp đồng đều phải qua ban chỉ huy. Em không tự hứa trả tiền cho ai.
+
+## quote
+icon: warning 110
+text: Ký khống khối lượng: công ty mất tiền, cá nhân chịu trách nhiệm
+sub: Chữ ký của em có giá trị pháp lý
+> Chị muốn em hiểu rõ một điều: chữ ký của em trên biên bản có giá trị pháp lý.
+> Khi em ký khống khối lượng, công ty mất tiền, và người phải chịu trách nhiệm trước tiên là em. Có trường hợp phải bồi hoàn, có trường hợp còn nặng hơn.
+> Nên khi có ai nhờ ký giúp, câu trả lời của em luôn là: để em đo lại đã.
+
+## list
+heading: Tuân thủ hệ thống
+icon: gear 170
+caption: Chuẩn mực 4
+- Dùng đúng biểu mẫu của công ty, dự án
+- Làm theo quy trình đã ban hành
+- Muốn cải tiến thì đề xuất, không tự làm khác
+> Chuẩn mực thứ tư là tuân thủ hệ thống.
+> Dùng đúng biểu mẫu của công ty và của dự án. Mỗi biểu mẫu sinh ra vì đã từng có người quên một bước nào đó.
+> Làm theo quy trình đã ban hành, ví dụ quy trình nghiệm thu, quy trình cấp giấy phép làm việc.
+> Nếu em thấy quy trình chưa hợp lý, rất tốt, hãy đề xuất cải tiến. Nhưng đừng tự ý làm khác. Một công trường mà mỗi người làm một kiểu thì không ai kiểm soát được.
+
+## title
+kicker: Phần 3
+title: Tác phong<br>và phối hợp
+sub: Người ta nhìn cách em làm trước khi nghe em nói
+> Phần ba. Tác phong và phối hợp.
+
+## cards
+heading: Tác phong người giám sát
+- clock 100 | Đúng giờ
+- helmet 120 | Đồng phục, bảo hộ đầy đủ
+- chat 110 | Giữ lời hứa
+- worker 60 | Tôn trọng công nhân
+> Chuẩn mực thứ năm, tác phong.
+> Đúng giờ: đúng giờ họp, đúng giờ hẹn nghiệm thu.
+> Đồng phục và bảo hộ lao động đầy đủ. Em là người nhắc công nhân đội mũ, thì em phải đội mũ, cài quai trước.
+> Giữ lời hứa, dù là lời hứa nhỏ như mai em gửi bản vẽ cho anh.
+> Và tôn trọng công nhân. Gọi đúng tên, nói chuyện lịch sự, không quát tháo. Công nhân là người làm ra công trình, và họ sẽ giúp em rất nhiều khi em cần.
+
+## dodont
+heading: Phối hợp không đẩy việc
+okTitle: Nên
+badTitle: Không nên
++ Chia sẻ thông tin ngay khi biết
++ Nhận phần việc của mình
++ Hỏi khi không chắc
+x Nói đó không phải việc của em
+x Giữ thông tin cho riêng mình
+x Đổ lỗi cho bộ phận khác
+> Chuẩn mực thứ sáu là phối hợp.
+> Chia sẻ thông tin ngay khi biết. Ví dụ em biết thép về muộn, hãy báo ngay cho người lập tiến độ và tổ cốp pha.
+> Nhận phần việc của mình, và hỏi khi không chắc.
+> Còn câu đó không phải việc của em, giữ thông tin cho riêng mình, hay đổ lỗi cho bộ phận khác, là những điều làm em mất dần cơ hội được giao việc lớn.
+
+## summary
+heading: Ba điều mang theo
+icon: shield
+- Sai thì báo sớm, số xấu vẫn báo thật
+- Không nhận bồi dưỡng, ký đúng thực tế
+- Đúng giờ, giữ lời, tôn trọng công nhân
+> Ba điều chị mong em mang theo.
+> Một, sai thì báo sớm, số xấu vẫn phải báo thật.
+> Hai, không nhận bồi dưỡng, và chỉ ký những gì em đã đo, đã thấy.
+> Ba, đúng giờ, giữ lời hứa và tôn trọng công nhân.
+
+## quote
+icon: notebook 100
+text: Bài tập: tự chấm 6 chuẩn mực
+sub: Chọn một việc sẽ sửa trong tháng này
+> Bài tập của em: tự chấm mình theo sáu chuẩn mực trong bài, mỗi chuẩn mực từ một đến bốn điểm. Nếu công ty em có phiếu đánh giá thái độ, hãy dùng chính phiếu đó.
+> Sau đó, chọn một việc cụ thể em sẽ sửa trong tháng này, viết ra giấy, và dán ở chỗ em nhìn thấy mỗi ngày.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về cách làm việc với đội thi công, thầu phụ, tư vấn giám sát và chủ đầu tư. Hẹn gặp lại em.

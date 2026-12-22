@@ -1,0 +1,149 @@
+@id HP12-B01
+@title Phối hợp xây dựng và MEP: từ bản vẽ phối hợp đến chạy thử
+@next Làm việc với TVGS và CĐT: văn bản, cuộc họp, khi bất đồng
+
+## title
+kicker: Học phần 12 · Phối hợp và phát triển bản thân
+title: Phối hợp xây dựng và MEP
+sub: Từ bản vẽ phối hợp đến chạy thử
+> Chào em, chào các bạn kỹ sư trẻ.
+> Đây là học phần cuối của lộ trình. Và mình bắt đầu bằng một chuyện muôn thuở trên công trường: vì sao xây dựng và cơ điện hay đánh nhau, và giám sát xây dựng phải làm gì để tránh.
+
+## quote
+icon: drop 50
+text: Quên một ống chờ, khoan cắt cả dầm
+sub: Sleeve chưa đặt trước khi đổ bê tông
+> Có một công trường, đổ bê tông sàn xong mới phát hiện thiếu ống chờ cho đường ống thoát nước đi xuyên dầm.
+> Muốn đi ống, phải khoan qua dầm. Khoan dầm là đụng vào kết cấu, phải xin ý kiến thiết kế, chờ gần hai tuần.
+> Trong khi chỉ cần một ống nhựa đặt đúng chỗ trước khi đổ, mất năm phút.
+> Phối hợp không tốt thì năm phút trở thành hai tuần.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Phối hợp · Mức 4
+- Bản vẽ phối hợp và chi tiết chờ
+- Thứ tự thi công và bàn giao khu vực
+- Thử áp lực, chạy thử và bàn giao
+> Bài hôm nay có ba phần.
+> Phần một, bản vẽ phối hợp, và các chi tiết chờ.
+> Phần hai, thứ tự thi công, và bàn giao khu vực giữa xây dựng và cơ điện.
+> Phần ba, thử áp lực, chạy thử, và bàn giao.
+
+## title
+kicker: Phần 1
+title: Bản vẽ phối hợp<br>và chi tiết chờ
+sub: Kiểm va chạm trước khi đổ bê tông
+> Phần một. Bản vẽ phối hợp, và chi tiết chờ.
+
+## list
+heading: Bản vẽ phối hợp, BIM
+icon: laptop 70
+caption: Phát hiện va chạm trên giấy, không phải ngoài hiện trường
+- Va chạm ống với dầm
+- Cao độ trần đủ chỗ cho ống
+- Lỗ mở sàn, lỗ mở tường
+- Dự án BIM: kiểm trên mô hình
+> Bản vẽ phối hợp, hay combined services, chồng các hệ thống lên nhau để kiểm tra.
+> Ống có va chạm với dầm không.
+> Cao độ trần có đủ chỗ cho ống gió, ống nước, máng cáp đi qua không.
+> Lỗ mở trên sàn, trên tường đã đủ, đúng vị trí chưa.
+> Với các dự án áp dụng BIM theo lộ trình của Chính phủ, việc này được kiểm trên mô hình ba chiều.
+
+## steps
+heading: Kiểm chi tiết chờ trước khi đổ
+- blueprint 70 | Danh sách sleeve, lỗ mở
+- marker 70 | Đối chiếu vị trí
+- tape 70 | Kích thước đúng
+- check 60 | Ký cùng bên MEP
+> Trước khi nghiệm thu cốt thép sàn, em kiểm chi tiết chờ.
+> Lập danh sách ống chờ sleeve, lỗ mở, hộp kỹ thuật của sàn đó.
+> Đối chiếu vị trí từng cái ngoài hiện trường.
+> Kiểm kích thước đúng.
+> Và ký xác nhận cùng giám sát bên cơ điện. Thiếu chữ ký bên cơ điện, đừng đổ.
+
+## title
+kicker: Phần 2
+title: Thứ tự thi công<br>và bàn giao khu vực
+sub: Ai làm hỏng, người đó sửa
+> Phần hai. Thứ tự thi công, và bàn giao khu vực.
+
+## steps
+heading: Thứ tự ở tường và trần
+- building 60 | Xây tường
+- drop 40 | Đi ống âm
+- tape 70 | Trát
+- gauge 70 | Thử áp trên trần
+- house 80 | Đóng trần
+> Thứ tự thi công giữa xây dựng và cơ điện phải rõ ràng.
+> Ở tường: xây tường trước.
+> Rồi cơ điện đi ống, đi dây âm tường.
+> Rồi mới trát.
+> Ở trần: cơ điện treo hệ thống, thử áp lực, nghiệm thu.
+> Rồi mới đóng trần. Đảo thứ tự là phải đục, phải phá.
+
+## dodont
+heading: Bàn giao khu vực
+okTitle: Nên
+badTitle: Không nên
++ Biên bản bàn giao giữa hai bên
++ Chụp ảnh hiện trạng khi bàn giao
++ Ghi rõ ai làm hỏng ai sửa
+x Vào làm không báo
+x Đục phá phần đã hoàn thiện
+x Đổ lỗi qua lại khi hư hỏng
+> Khi bàn giao khu vực giữa xây dựng và cơ điện, nên có biên bản bàn giao, chụp ảnh hiện trạng, và ghi rõ nguyên tắc: ai làm hỏng thì người đó sửa.
+> Không nên để các bên vào làm mà không báo, đục phá phần đã hoàn thiện, rồi đổ lỗi qua lại khi có hư hỏng.
+
+## title
+kicker: Phần 3
+title: Thử áp lực, chạy thử<br>và bàn giao
+sub: Xây dựng chuẩn bị gì để MEP chạy thử
+> Phần ba. Thử áp lực, chạy thử, và bàn giao.
+
+## cards
+heading: Xây dựng chuẩn bị cho chạy thử
+- house 80 | Phòng sạch, khô
+- shield 90 | Cửa có khóa
+- bulb 70 | Điện tạm ổn định
+- drop 50 | Thoát nước sẵn sàng
+> Để cơ điện chạy thử, phía xây dựng phải chuẩn bị.
+> Phòng kỹ thuật sạch, khô, không còn bụi trát.
+> Cửa có khóa, để bảo vệ thiết bị.
+> Điện tạm ổn định cho đến khi có điện chính thức.
+> Và hệ thống thoát nước sẵn sàng khi xả thử. Lỗi xây dựng có thể làm hỏng cả một đợt chạy thử.
+
+## list
+heading: Chạy thử và bàn giao
+icon: check 60
+caption: T&C: kiểm tra và chạy thử
+- Danh mục kiểm tra từng hệ thống
+- Biên bản thử áp lực, thử kín
+- Hồ sơ vận hành, bảo trì
+- Đào tạo người vận hành
+> Giai đoạn kiểm tra và chạy thử, hay T and C, gồm:
+> Danh mục kiểm tra từng hệ thống.
+> Biên bản thử áp lực, thử kín.
+> Hồ sơ vận hành và bảo trì.
+> Và đào tạo cho người sẽ vận hành tòa nhà. Giám sát xây dựng cần nắm lịch này, để không làm cản trở.
+
+## summary
+heading: Ba điều mang theo
+icon: gear 70
+- Kiểm sleeve, lỗ mở trước khi đổ
+- Đúng thứ tự: thử áp xong mới đóng
+- Bàn giao khu vực có biên bản
+> Ba điều chị mong em mang theo.
+> Một, kiểm ống chờ, lỗ mở cùng bên cơ điện trước khi đổ bê tông.
+> Hai, đúng thứ tự thi công: thử áp xong mới trát, mới đóng trần.
+> Ba, bàn giao khu vực giữa các bên phải có biên bản.
+
+## quote
+icon: blueprint 70
+text: Bài tập: danh sách sleeve một tầng điển hình
+sub: Từ bản vẽ phối hợp
+> Bài tập của em: chọn một tầng điển hình, đọc bản vẽ phối hợp.
+> Lập danh sách ống chờ, lỗ mở cần kiểm trước khi đổ sàn. Rồi mang ra hiện trường đối chiếu.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về làm việc với tư vấn giám sát và chủ đầu tư: văn bản, cuộc họp, và khi bất đồng. Hẹn gặp lại em.

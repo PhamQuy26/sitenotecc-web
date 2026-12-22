@@ -1,0 +1,10 @@
+<div class="calc" data-tool="betong">
+<table class="rows"><thead><tr><th>Cấu kiện</th><th>Dài (m)</th><th>Rộng (m)</th><th>Cao/dày (m)</th><th>Số lượng</th><th>m³</th><th></th></tr></thead><tbody></tbody></table>
+<p><button type="button" class="btn ghost add">+ Thêm cấu kiện</button></p>
+<div class="grid2">
+<label>Hao hụt (%)<input type="number" name="hh" value="2" step="0.5" min="0"></label>
+<label>Xe bồn chở mỗi chuyến (m³)<input type="number" name="xe" value="7" step="0.5" min="1"></label>
+</div>
+<div class="result"></div>
+<details><summary>Cách tính</summary><p>Khối lượng = dài × rộng × cao × số lượng, cộng tất cả cấu kiện. Khối lượng đặt = khối lượng × (1 + hao hụt), làm tròn lên 0,5 m³. Số chuyến = khối lượng đặt chia lượng chở mỗi chuyến, làm tròn lên. Xe ghi 10 m³ thường chỉ chở 7–8 m³ bê tông tùy trạm và đường đi, nên hỏi trạm trước. Với giao nhau dầm, sàn, cột, nhớ không cộng phần giao hai lần.</p></details>
+</div>

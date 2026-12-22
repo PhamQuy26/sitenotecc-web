@@ -1,0 +1,150 @@
+@id HP11-B01
+@title Từ tiến độ tổng đến kế hoạch tuần: lookahead 3 tuần và gỡ vướng
+@next Ghi nhận sự việc ảnh hưởng tiến độ: thông báo, bằng chứng, cơ sở gia hạn
+
+## title
+kicker: Học phần 11 · Tiến độ, nguồn lực, khối lượng
+title: Từ tiến độ tổng<br>đến kế hoạch tuần
+sub: Lookahead ba tuần và gỡ vướng
+> Chào em, chào các bạn kỹ sư trẻ.
+> Tiến độ tổng trên giấy thì ai cũng có. Nhưng làm sao để nó biến thành việc cụ thể mỗi tuần, mỗi ngày, mà không trễ? Đây là việc của người giám sát chính, ở mức bao quát. Hôm nay mình nói về điều đó.
+
+## quote
+icon: team 80
+text: Tổ đội đến, đứng chờ cả buổi sáng
+sub: Kế hoạch có, nhưng thép chưa về
+> Có một công trường, kế hoạch tuần ghi thứ hai buộc thép vách tầng tám.
+> Sáng thứ hai, hai mươi thợ đến, nhưng thép chưa về, bản vẽ vách còn đang chờ sửa.
+> Cả tổ đứng chờ đến trưa, rồi chuyển sang việc khác không có trong kế hoạch.
+> Kế hoạch ấy không sai về thứ tự, nó chỉ thiếu một bước: kiểm tra ràng buộc trước khi giao việc.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Tiến độ · Mức 4 bao quát
+- Ba tầng kế hoạch và đường găng
+- Lookahead ba tuần và gỡ vướng
+- Kế hoạch tuần, giao ban và đo PPC
+> Bài hôm nay có ba phần.
+> Phần một, ba tầng kế hoạch, và cách đọc đường găng.
+> Phần hai, lookahead ba tuần, và gỡ vướng.
+> Phần ba, kế hoạch tuần, giao ban sáng, và đo tỷ lệ hoàn thành cam kết.
+
+## title
+kicker: Phần 1
+title: Ba tầng kế hoạch<br>và đường găng
+sub: Từ mốc hợp đồng đến việc mỗi ngày
+> Phần một. Ba tầng kế hoạch, và đường găng.
+
+## steps
+heading: Ba tầng kế hoạch
+- calendar 70 | Tiến độ tổng
+- clock 70 | Lookahead 3 đến 6 tuần
+- team 70 | Kế hoạch tuần, ngày
+> Kế hoạch trên công trường có ba tầng.
+> Tầng một, tiến độ tổng: các mốc theo hợp đồng, lập bằng MS Project hay Primavera.
+> Tầng hai, kế hoạch nhìn trước ba đến sáu tuần, gọi là lookahead. Đây là tầng giám sát chính làm việc nhiều nhất.
+> Tầng ba, kế hoạch tuần và ngày, giao cho từng tổ đội.
+
+## list
+heading: Đọc đường găng
+icon: chart 70
+caption: Công tác găng trễ một ngày, dự án trễ một ngày
+- Công tác găng: không có độ trễ cho phép
+- Float: số ngày được phép trễ
+- Mốc ràng buộc: mặt bằng, phê duyệt
+- Vật tư nhập khẩu: đặt hàng sớm
+> Em cần đọc được đường găng.
+> Công tác găng là công tác không có độ trễ cho phép. Trễ một ngày là cả dự án trễ một ngày.
+> Float là số ngày một công tác được phép trễ mà không ảnh hưởng mốc cuối.
+> Mốc ràng buộc là những thứ ngoài tay mình: bàn giao mặt bằng, phê duyệt bản vẽ.
+> Và vật tư nhập khẩu, thời gian chờ hàng dài, phải đặt rất sớm.
+
+## title
+kicker: Phần 2
+title: Lookahead ba tuần<br>và gỡ vướng
+sub: Chỉ giao việc đã sạch ràng buộc
+> Phần hai. Lookahead ba tuần, và gỡ vướng.
+
+## cards
+heading: Bảy ràng buộc cần kiểm
+- blueprint 70 | Bản vẽ
+- truck 70 | Vật tư
+- team 70 | Nhân lực
+- crane 70 | Thiết bị
+- house 80 | Mặt bằng
+- check 60 | Nghiệm thu trước
+- helmet 70 | An toàn
+> Với lookahead ba tuần, em tách công tác thành gói việc theo khu vực, theo tầng. Mỗi gói việc kiểm bảy ràng buộc.
+> Bản vẽ đã duyệt chưa.
+> Vật tư đã về chưa.
+> Nhân lực đủ chưa.
+> Thiết bị có sẵn chưa.
+> Mặt bằng đã bàn giao chưa.
+> Bước trước đã nghiệm thu chưa.
+> Và biện pháp an toàn đã có chưa.
+
+## steps
+heading: Gỡ vướng
+- notebook 70 | Liệt kê ràng buộc
+- team 70 | Gán người chịu trách nhiệm
+- calendar 70 | Đặt hạn gỡ
+- check 60 | Sạch mới vào kế hoạch tuần
+> Gỡ vướng, hay make ready, làm theo bốn bước.
+> Liệt kê mọi ràng buộc của từng gói việc.
+> Mỗi ràng buộc có một người chịu trách nhiệm gỡ.
+> Có hạn gỡ cụ thể.
+> Và chỉ đưa vào kế hoạch tuần những việc đã sạch ràng buộc. Đây là cách tránh cảnh tổ đội đến rồi đứng chờ.
+
+## title
+kicker: Phần 3
+title: Kế hoạch tuần,<br>giao ban và PPC
+sub: Đo cam kết, sửa nguyên nhân trễ
+> Phần ba. Kế hoạch tuần, giao ban, và đo PPC.
+
+## list
+heading: Giao ban sáng 15 phút
+icon: clock 70
+caption: Tổ trưởng và thầu phụ cùng cam kết
+- Việc hôm nay, ở đâu, bao nhiêu người
+- Vướng gì cần gỡ
+- An toàn: rủi ro hôm nay
+- Cam kết của tổ trưởng
+> Mỗi sáng, giao ban mười lăm phút với tổ trưởng và thầu phụ.
+> Hôm nay làm việc gì, ở đâu, bao nhiêu người.
+> Đang vướng gì, ai gỡ.
+> Rủi ro an toàn của công việc hôm nay.
+> Và cam kết của tổ trưởng. Kế hoạch do họ cam kết thì họ sẽ cố gắng giữ lời.
+
+## bars
+heading: PPC và lý do trễ
+legend: Hoàn thành; Không đạt
+- Tuần 1 | 62 | 38
+- Tuần 2 | 70 | 30
+- Tuần 3 | 78 | 22
+- Tuần 4 | 85 | 15
+> PPC là phần trăm việc hoàn thành so với cam kết trong tuần.
+> Mỗi tuần em tính PPC, và quan trọng hơn, ghi lý do của từng việc không đạt: thiếu bản vẽ, thiếu vật tư, thời tiết, thiếu nhân lực.
+> Phân loại lý do, rồi sửa từ gốc. PPC sẽ tăng dần.
+> Và báo cáo tiến độ phải cảnh báo sớm, trước hai đến ba tuần, chứ không chỉ báo đạt chín mươi phần trăm mà không nói vướng gì.
+
+## summary
+heading: Ba điều mang theo
+icon: calendar 60
+- Ba tầng kế hoạch, đọc được đường găng
+- Gỡ ràng buộc trước khi giao việc
+- Đo PPC và ghi lý do trễ
+> Ba điều chị mong em mang theo.
+> Một, nắm ba tầng kế hoạch, và đọc được đường găng.
+> Hai, gỡ hết ràng buộc trước khi giao việc cho tổ đội.
+> Ba, đo PPC mỗi tuần, và ghi lý do trễ để sửa từ gốc.
+
+## quote
+icon: chart 70
+text: Bài tập: lookahead ba tuần khu vực mình
+sub: Ít nhất 10 ràng buộc, người gỡ và hạn
+> Bài tập của em: lập lookahead ba tuần cho khu vực mình phụ trách.
+> Liệt kê ít nhất mười ràng buộc, kèm người gỡ và hạn. Rồi tính PPC hai tuần liên tiếp, xem lý do trễ nhiều nhất là gì.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về ghi nhận sự việc ảnh hưởng tiến độ: thông báo, bằng chứng, và cơ sở gia hạn. Hẹn gặp lại em.

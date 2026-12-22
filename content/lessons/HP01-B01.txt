@@ -1,0 +1,202 @@
+@id HP01-B01
+@title Bậc thang nghề: từ giám sát tập sự đến chỉ huy trưởng
+@next Một ngày làm việc của giám sát hiện trường
+
+## title
+kicker: Học phần 1 · Người giám sát trên công trường
+title: Bậc thang nghề<br>từ tập sự đến chỉ huy trưởng
+sub: Lộ trình từ kỹ sư mới đến giám sát chính
+> Chào em, chào các bạn kỹ sư trẻ. Chào mừng em đến với Site Note CC.
+> Đây là bài mở đầu của cả lộ trình. Trước khi học đổ bê tông hay ép cọc, chị muốn em trả lời một câu hỏi: mình đang đứng ở đâu, và cần gì để ba năm nữa trở thành giám sát chính?
+
+## quote
+icon: ladder 120
+text: Năm năm ra trường, vẫn chưa được giao một hạng mục
+sub: Vì sao có người lên rất nhanh, có người đứng mãi một chỗ?
+> Chị kể em nghe chuyện hai bạn kỹ sư cùng vào công ty một năm.
+> Bạn thứ nhất rất giỏi kỹ thuật, đọc bản vẽ nhanh, tính toán chắc. Nhưng bạn ấy ngại làm hồ sơ, ngại đếm khối lượng, cứ thấy giấy tờ là đẩy cho người khác.
+> Bạn thứ hai kỹ thuật bình thường thôi. Nhưng bạn ấy chịu khó đi theo anh QS đo khối lượng, ngồi cùng chị QA QC làm hồ sơ nghiệm thu, và đi trọn một vòng công trình từ móng lên mái.
+> Ba năm sau, bạn thứ hai được giao làm giám sát chính một khối nhà. Còn bạn thứ nhất, năm năm vẫn là giám sát theo tổ đội.
+> Câu chuyện này không nói ai giỏi hơn ai. Nó nói rằng nghề của mình có bậc thang rõ ràng, và em cần biết bậc thang đó trông như thế nào.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Định hướng · Mức 1
+- Ban chỉ huy công trường gồm những ai
+- Bậc nghề và 5 mức thành thạo
+- Chân dung người lên giám sát chính
+> Bài hôm nay chị chia làm ba phần.
+> Phần một, ban chỉ huy công trường gồm những ai, ai báo cáo cho ai.
+> Phần hai, các bậc nghề và năm mức thành thạo một công tác.
+> Phần ba, chân dung một người đủ điều kiện lên giám sát chính, và cách em dùng kênh này để đi đến đó.
+
+## title
+kicker: Phần 1
+title: Ban chỉ huy<br>công trường
+sub: Ai làm gì, ai báo cáo cho ai
+> Phần một. Ban chỉ huy công trường.
+
+## org
+heading: Sơ đồ ban chỉ huy
+top: Chỉ huy trưởng
+topIcon: helmet 80
+- Hiện trường: Chỉ huy phó hiện trường; Giám sát chính; Giám sát theo team
+- Văn phòng: Chỉ huy phó văn phòng; QS khối lượng; QA/QC; Shop drawing
+- Hỗ trợ: Cán bộ an toàn; Thư ký, kho; Trắc đạc
+> Ở một công trường cỡ vừa, người đứng đầu là chỉ huy trưởng. Chỉ huy trưởng chịu trách nhiệm với công ty về toàn bộ dự án: an toàn, chất lượng, tiến độ và chi phí.
+> Bên dưới thường có hai chỉ huy phó. Chỉ huy phó hiện trường lo sản xuất ngoài công trường, quản lý các giám sát chính và giám sát theo từng team như đào đất, kết cấu, hoàn thiện, thiết bị.
+> Chỉ huy phó văn phòng lo khối hồ sơ: kỹ sư QS làm khối lượng và thanh toán, kỹ sư QA QC lo hệ thống chất lượng, và nhóm vẽ bản vẽ triển khai thi công, mình hay gọi là shop drawing.
+> Ngoài ra còn có cán bộ an toàn, trắc đạc, thư ký và thủ kho. Mỗi người một việc, nhưng tất cả đều phải nói chuyện với nhau mỗi ngày.
+
+## list
+heading: Em mới vào thì đứng ở đâu?
+icon: worker 120
+caption: Giám sát theo team
+- Báo cáo trực tiếp cho giám sát chính
+- Giao việc và kiểm tra tổ đội của mình
+- Đề nghị nghiệm thu khi đã tự kiểm đạt
+- Lấy số liệu cho QS, ảnh cho QA/QC
+> Vậy em, một kỹ sư mới, đứng ở đâu trong sơ đồ này?
+> Thường em sẽ là giám sát theo một team, và báo cáo trực tiếp cho giám sát chính. Có việc gì vướng, em báo giám sát chính trước, không vượt cấp.
+> Hằng ngày em giao việc và kiểm tra tổ đội của mình: đúng bản vẽ chưa, đủ người chưa, có an toàn không.
+> Khi một phần việc xong, em tự kiểm tra trước, đạt rồi mới đề nghị nghiệm thu.
+> Và em là người cung cấp số liệu thật từ hiện trường: khối lượng cho anh chị QS, hình ảnh và biên bản cho bộ phận QA QC. Nếu số liệu của em sai, cả ban chỉ huy sẽ quyết định sai.
+
+## dodont
+heading: Báo cáo trong ban chỉ huy
+okTitle: Nên
+badTitle: Không nên
++ Báo đúng người, đúng cấp
++ Báo sớm khi có vấn đề
++ Có số, có ảnh, có đề xuất
+x Vượt cấp khi chưa báo trực tiếp
+x Giấu lỗi đến lúc lộ ra
+x Hứa thay chỉ huy trưởng
+> Có ba thói quen báo cáo chị mong em tập ngay từ tuần đầu.
+> Một, báo đúng người, đúng cấp. Hai, có vấn đề thì báo sớm, đừng đợi đến khi mọi người tự phát hiện. Ba, khi báo thì có số liệu, có ảnh, và có đề xuất của em.
+> Còn những điều nên tránh: báo vượt cấp khi chưa nói với người quản lý trực tiếp, giấu lỗi cho đến lúc nó lộ ra, và tự hứa với chủ đầu tư hay tư vấn những việc mà chỉ huy trưởng chưa đồng ý.
+
+## title
+kicker: Phần 2
+title: Bậc nghề và<br>5 mức thành thạo
+sub: Mỗi bậc khác nhau ở phạm vi tự quyết
+> Phần hai. Các bậc nghề và năm mức thành thạo.
+
+## steps
+heading: Bậc thang của người giám sát
+- helmet 110 | GS tập sự <1,5 năm
+- worker 70 | GS cấp 2
+- tape 100 | GS cấp 1 >2,5 năm
+- target 100 | Giám sát chính >3,5 năm
+- team 130 | Chỉ huy phó → trưởng
+> Ở nhiều công ty xây dựng, bậc thang nghề của người giám sát trông như thế này.
+> Mới vào, em là giám sát tập sự, thường dưới một năm rưỡi. Giai đoạn này em làm theo hướng dẫn, mọi quyết định đều hỏi người đi trước.
+> Tiếp theo là giám sát cấp hai. Em đã tự làm được những công việc quen thuộc, nhưng vẫn cần người kiểm tra.
+> Giám sát cấp một, thường từ hai năm rưỡi trở lên. Em tự lo trọn một phần việc, tự lên kế hoạch cho tổ đội, và bắt đầu kèm người mới.
+> Giám sát chính, thường từ ba năm rưỡi trở lên. Em phụ trách cả một khu vực hoặc một khối nhà, điều phối nhiều tổ đội và thầu phụ.
+> Rồi lên chỉ huy phó, chỉ huy trưởng. Em để ý nhé: mỗi bậc khác nhau trước hết ở phạm vi được tự quyết, chứ không chỉ ở mức lương.
+
+## cycle
+heading: 5 mức thành thạo một công tác
+// dung 4 nut: gop muc 4-5 vao giua
+- 1 | Biết
+- 2 | Theo hướng dẫn
+- 3 | Chủ động
+- 4 | Bao quát
+center: Mức 5: Hoạch định
+centerAt: 5
+highlight: 1
+hlAt: 6
+> Thứ hai, em cần biết năm mức thành thạo của một công tác. Ví dụ công tác cốt thép, công tác cốp pha, hay công tác chống thấm.
+> Mức một là biết: em hiểu công việc đó là gì, đọc được bản vẽ, biết các bước.
+> Mức hai là làm theo hướng dẫn: có người chỉ, em làm được và kiểm tra được.
+> Mức ba là chủ động: em tự tổ chức thi công, tự phát hiện lỗi và xử lý mà không cần ai nhắc.
+> Mức bốn là bao quát và phối hợp: em điều phối được nhiều tổ đội, nhiều bên cùng làm một hạng mục.
+> Mức năm là hoạch định: em lập được biện pháp, kế hoạch cho cả dự án, và dạy lại cho người khác.
+> Người mới ra trường thường ở mức một. Mục tiêu của em trong hai năm đầu là đưa phần lớn công tác lên mức hai, mức ba. Lộ trình của kênh này được xếp đúng theo thứ tự đó.
+
+## quote
+icon: bulb 110
+text: Lương đi theo phạm vi tự quyết
+sub: Muốn được giao nhiều hơn, hãy cho thấy mình kiểm soát được nhiều hơn
+> Có một điều chị ước ai đó đã nói với chị sớm hơn.
+> Lương và vị trí đi theo phạm vi mà em được tin tưởng để tự quyết. Người quản lý chỉ giao cho em nhiều hơn khi em cho họ thấy em kiểm soát được nhiều hơn.
+> Nên thay vì hỏi bao giờ em được lên bậc, hãy hỏi: hôm nay mình đã tự lo trọn được việc gì mà không cần ai nhắc?
+
+## title
+kicker: Phần 3
+title: Chân dung người<br>lên giám sát chính
+sub: Không chỉ là số năm kinh nghiệm
+> Phần ba. Chân dung một người đủ điều kiện lên giám sát chính.
+
+## list
+heading: Điều kiện lên giám sát chính
+icon: chart 170
+caption: Tham khảo một khung năng lực
+- Trên 3 năm, đã qua ít nhất 2 dự án
+- Làm qua 1 trong 3 vị trí: QS, QA/QC, Shop
+- Hoàn thành khoảng 25 chuyên đề nghiệp vụ
+- Kèm được 2 người mới mỗi năm
+> Đây là chân dung tham khảo từ khung năng lực của một nhà thầu. Ở công ty em có thể khác một chút, nhưng tinh thần thì giống nhau.
+> Thứ nhất, trên ba năm kinh nghiệm, và đã đi qua ít nhất hai dự án. Tốt nhất là đi trọn một vòng: móng, phần thân, rồi hoàn thiện.
+> Thứ hai, đã từng làm qua ít nhất một trong ba vị trí: QS khối lượng, QA QC chất lượng, hoặc vẽ shop drawing. Ai từng ngồi những ghế đó sẽ hiểu vì sao hồ sơ và con số quan trọng như vậy.
+> Thứ ba, hoàn thành khoảng hai mươi lăm chuyên đề nghiệp vụ, tương đương với lộ trình mà kênh mình đang xây dựng.
+> Và thứ tư, kèm được ít nhất hai người mới mỗi năm. Người lên giám sát chính phải biết dạy, không chỉ biết làm.
+
+## cards
+heading: Ba nhóm năng lực được đánh giá
+- shield 100 | Thái độ: trách nhiệm, minh bạch
+- blueprint 140 | Chuyên môn: kết cấu, hoàn thiện, HSSE
+- calendar 100 | Kỹ năng: tiến độ, biện pháp, khối lượng
+> Khi xét lên bậc, công ty thường đánh giá em theo ba nhóm năng lực.
+> Nhóm một là thái độ: trách nhiệm, minh bạch, tác phong. Nhóm này nghe thì mềm, nhưng lại là lý do nhiều người bị loại nhất.
+> Nhóm hai là chuyên môn: kết cấu, hoàn thiện, cơ điện thi công, an toàn sức khỏe môi trường, vật tư thiết bị, và hồ sơ.
+> Nhóm ba là kỹ năng: lập và giữ tiến độ, lập biện pháp, điều phối nhân công, đọc và vẽ shop drawing, và tính khối lượng.
+
+## dodont
+heading: Hai lối mòn làm chậm em lại
+okTitle: Nên
+badTitle: Lối mòn
++ Học cả hồ sơ và khối lượng
++ Đi trọn một vòng công trình
++ Xin làm thử vị trí QS hoặc QA/QC
+x Chỉ lo kỹ thuật, né giấy tờ
+x Nhảy dự án giữa chừng
+x Đợi người khác giao mới học
+> Chị thấy có hai lối mòn làm nhiều bạn trẻ chậm lại.
+> Lối mòn thứ nhất là chỉ lo học kỹ thuật, bỏ qua hồ sơ và khối lượng. Năm năm sau, em giỏi thi công nhưng chưa ai dám giao em ký một bộ hồ sơ thanh toán.
+> Lối mòn thứ hai là nhảy dự án khi chưa đi hết một vòng. Mỗi dự án em chỉ biết phần móng, hoặc chỉ biết phần hoàn thiện, nên không bao giờ thấy được bức tranh đầy đủ.
+> Cách làm ngược lại thì đơn giản: học cả hồ sơ và khối lượng, đi trọn một vòng công trình, và chủ động xin làm thử vị trí QS hoặc QA QC vài tháng khi có cơ hội.
+
+## steps
+heading: Cách dùng kênh Site Note CC
+- phone 70 | Xem một bài
+- marker 90 | Ghi mức hiện tại
+- helmet 110 | Làm bài tập ở công trường
+- chat 110 | Hỏi người đi trước
+> Cuối cùng, chị nói về cách em dùng kênh này.
+> Mỗi bài gắn với một công tác và một mức thành thạo. Em xem một bài, rồi ghi lại mình đang ở mức nào với công tác đó.
+> Sau đó, quan trọng nhất, em làm bài tập ngay ở công trường của mình. Xem mà không làm thì một tuần sau sẽ quên.
+> Và nếu chỗ nào ở công trường em làm khác trong bài, hãy hỏi người đi trước vì sao. Mỗi dự án có điều kiện riêng, và câu trả lời đó là bài học quý nhất.
+
+## summary
+heading: Ba điều mang theo
+icon: bulb
+- Biết mình đứng ở đâu trong ban chỉ huy
+- Mỗi bậc khác nhau ở phạm vi tự quyết
+- Học cả hồ sơ, khối lượng, đi trọn một vòng
+> Tóm lại, có ba điều chị mong em mang theo sau bài này.
+> Một, biết rõ mình đứng ở đâu trong ban chỉ huy, báo cáo cho ai.
+> Hai, mỗi bậc nghề khác nhau ở phạm vi được tự quyết. Muốn lên bậc, hãy cho thấy mình kiểm soát được nhiều hơn.
+> Ba, đừng chỉ học kỹ thuật. Hãy học cả hồ sơ, khối lượng, và đi trọn một vòng công trình.
+
+## quote
+icon: notebook 100
+text: Bài tập: tự chấm 25 công tác theo 5 mức
+sub: Khoanh 3 công tác yếu nhất để học trước
+> Bài tập tuần này của em: hãy liệt kê các công tác em gặp ở công trường, như cốt thép, cốp pha, bê tông, xây trát, chống thấm, và tự chấm mình từ mức một đến mức năm.
+> Sau đó khoanh tròn ba công tác yếu nhất. Đó là ba bài em nên xem trước trong lộ trình này.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, chị sẽ dẫn em đi qua một ngày làm việc của người giám sát hiện trường. Hẹn gặp lại em.

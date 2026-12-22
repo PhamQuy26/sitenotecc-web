@@ -1,0 +1,16 @@
+<div class="calc" data-tool="gach">
+<div class="grid2">
+<label>Chiều dài tường (m)<input type="number" name="dai" value="10" step="0.1" min="0"></label>
+<label>Chiều cao tường (m)<input type="number" name="cao" value="3.3" step="0.1" min="0"></label>
+<label>Diện tích cửa, lỗ mở trừ đi (m²)<input type="number" name="cua" value="3" step="0.1" min="0"></label>
+<label>Loại tường<select name="lop"><option value="1">Tường 1 lớp gạch (tường 100–110)</option><option value="2">Tường 2 lớp gạch (tường 200–220)</option></select></label>
+<label>Gạch dài (mm)<input type="number" name="L" value="220" min="1"></label>
+<label>Gạch rộng (mm)<input type="number" name="W" value="105" min="1"></label>
+<label>Gạch cao (mm)<input type="number" name="H" value="60" min="1"></label>
+<label>Mạch vữa (mm)<input type="number" name="m" value="10" min="0"></label>
+<label>Hao hụt gạch (%)<input type="number" name="hh" value="3" step="0.5" min="0"></label>
+<label>Hao hụt vữa (%)<input type="number" name="hhv" value="5" step="0.5" min="0"></label>
+</div>
+<div class="result"></div>
+<details><summary>Cách tính</summary><p>Số viên trên 1 m² mặt tường = số lớp ÷ ((dài gạch + mạch) × (cao gạch + mạch)). Gạch 220×105×60, mạch 10 mm: 1 ÷ (0,23 × 0,07) ≈ 62 viên/m² cho tường 1 lớp. Thể tích vữa = thể tích tường trừ thể tích các viên gạch. Đây là số tính theo hình học để kiểm tra nhanh; khi lập dự toán phải dùng định mức của hợp đồng.</p></details>
+</div>

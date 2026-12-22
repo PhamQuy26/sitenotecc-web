@@ -1,0 +1,159 @@
+@id HP07-B01
+@title Cốt thép: từ đặt hàng, gia công đến nghiệm thu
+@next Cốp pha và hệ chống: tải trọng, biện pháp, nghiệm thu, tháo
+
+## title
+kicker: Học phần 7 · Cốt thép, cốp pha, bê tông
+title: Cốt thép<br>từ đặt hàng đến nghiệm thu
+sub: Một vòng đời của cây thép trên công trường
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần bảy: cốt thép, cốp pha và bê tông, ba công tác em sẽ gặp mỗi ngày.
+> Bài đầu tiên đi trọn một vòng đời của cây thép trên công trường: đặt hàng, nhận hàng, cắt uốn, lắp đặt, nối, và nghiệm thu.
+
+## quote
+icon: money 120
+text: Thép thừa đầy bãi, ban chỉ huy lỗ phần thép
+sub: Hao hụt không nằm ở một chỗ, nó nằm ở mọi chỗ
+> Một dự án, khi quyết toán phần thép với tổ đội, ban chỉ huy phát hiện hao hụt vượt định mức gần gấp đôi.
+> Đi kiểm tra bãi gia công mới thấy: thép đầu mẩu chất thành đống, vì đội cắt không theo bảng tối ưu. Một số bó thép đặt hàng quá sớm, nằm bãi mấy tháng, gỉ phải loại bỏ.
+> Không có một lỗi lớn nào, chỉ là nhiều lỗi nhỏ cộng lại. Người giám sát hiểu trọn vòng đời cây thép sẽ chặn được những lỗi nhỏ đó.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Cốt thép · Mức 3
+- Đặt hàng, nhận hàng và thí nghiệm
+- Bảng cắt uốn và lắp đặt
+- Nối thép, nghiệm thu và hao hụt
+> Bài hôm nay có ba phần.
+> Phần một, đặt hàng, nhận hàng và thí nghiệm thép.
+> Phần hai, bảng cắt uốn, và lắp đặt.
+> Phần ba, nối thép, nghiệm thu, và quản lý hao hụt.
+
+## title
+kicker: Phần 1
+title: Đặt hàng, nhận hàng<br>và thí nghiệm
+sub: Đúng lúc, đúng loại, có thí nghiệm
+> Phần một. Đặt hàng, nhận hàng và thí nghiệm.
+
+## list
+heading: Đặt hàng thép
+icon: calendar 120
+caption: Theo tiến độ 2 đến 3 tuần
+- Bóc khối lượng theo đường kính
+- Chọn chiều dài cây phù hợp
+- Đặt theo tiến độ 2 đến 3 tuần tới
+- Tránh tồn kho lâu bị gỉ
+> Đặt hàng thép bắt đầu từ khối lượng.
+> Bóc khối lượng thép từ bản vẽ shop theo từng đường kính.
+> Chọn chiều dài cây phù hợp, ví dụ cây mười một mét bảy hay cây dài hơn, để giảm đầu mẩu khi cắt.
+> Đặt hàng theo tiến độ hai đến ba tuần tới, không đặt quá xa.
+> Vì thép nằm bãi lâu, nhất là mùa mưa, sẽ gỉ. Gỉ nhẹ có thể làm sạch, gỉ nặng phải loại bỏ.
+
+## steps
+heading: Nhận thép và thí nghiệm
+- doc 70 | Chứng chỉ xuất xưởng
+- tape 80 | Mác, đường kính, nhãn
+- magnifier 80 | Lấy mẫu theo lô
+- check 60 | Đạt mới đưa vào dùng
+> Khi thép về công trường, em kiểm tra trước khi cho nhập bãi.
+> Chứng chỉ xuất xưởng của lô thép, khớp với mác thép thiết kế.
+> Mác thép, đường kính, nhãn mác trên bó thép, ký hiệu dập nổi trên cây thép.
+> Lấy mẫu thí nghiệm theo lô, theo tần suất trong spec: thường là thí nghiệm kéo và uốn.
+> Kết quả đạt mới đưa vào sử dụng. Thép để trên kê, có che phủ, phân loại theo đường kính.
+
+## title
+kicker: Phần 2
+title: Bảng cắt uốn<br>và lắp đặt
+sub: Kiểm trước khi cắt, rẻ hơn sửa sau khi lắp
+> Phần hai. Bảng cắt uốn và lắp đặt.
+
+## list
+heading: Bảng cắt uốn
+icon: blueprint 140
+caption: Giám sát kiểm trước khi cắt
+- Lập từ bản vẽ shop đã duyệt
+- Đúng hình dạng, chiều dài, số lượng
+- Tối ưu cắt để giảm đầu mẩu
+- Đánh dấu, treo thẻ từng nhóm thép
+> Trước khi cắt, đội thép lập bảng cắt uốn, tiếng Anh là bar bending schedule.
+> Bảng cắt uốn phải lập từ bản vẽ shop đã duyệt, bản mới nhất.
+> Em kiểm tra hình dạng, chiều dài, số lượng từng loại thanh, đặc biệt các đoạn neo, đoạn bẻ móc.
+> Kiểm tra cách tối ưu cắt: ghép các thanh ngắn từ một cây để giảm đầu mẩu.
+> Thép cắt xong được bó, treo thẻ ghi cấu kiện, vị trí, để đưa lên đúng chỗ. Sai ở bảng cắt uốn thì sai cả trăm thanh, nên kiểm tra ở bước này rẻ hơn rất nhiều so với sửa sau khi lắp.
+
+## slab
+heading: Lắp đặt thép sàn: kiểm tra những gì
+show:
+marks: bottom=1, top=2, len=3, spacer=4, chair=4
+> Khi lắp đặt, em kiểm tra theo một thứ tự cố định. Lấy ví dụ thép sàn.
+> Thép lớp dưới: đường kính, số lượng, khoảng cách, phương của thép.
+> Thép lớp trên, mình hay gọi là thép mũ: vị trí và đường kính.
+> Đoạn vươn ra của thép mũ phải đúng chiều dài theo bản vẽ, vì đây là chỗ chịu mô men âm ở gối.
+> Con kê đúng chiều dày lớp bảo vệ, và ghế đỡ thép trên đủ cứng. Con kê bằng gạch vỡ, mẩu gỗ là lỗi rất hay gặp, làm thép lộ và gỉ sau vài năm.
+
+## title
+kicker: Phần 3
+title: Nối thép, nghiệm thu<br>và hao hụt
+sub: Nối đúng vùng, đủ dài, có thí nghiệm
+> Phần ba. Nối thép, nghiệm thu, và hao hụt.
+
+## dodont
+heading: Nối thép
+okTitle: Đúng
+badTitle: Sai
++ Nối ở vùng bản vẽ cho phép
++ Đủ chiều dài nối, so le
++ Coupler có thí nghiệm, kiểm lực siết
+x Dồn mối nối vào một tiết diện
+x Hàn nối không có quy trình
+x Coupler ren hỏng, vặn thiếu
+> Có ba cách nối thép: nối buộc chồng, nối hàn, và nối bằng ống ren, gọi là coupler.
+> Mối nối phải nằm ở vùng bản vẽ cho phép, đủ chiều dài nối, và các mối nối so le nhau. Coupler phải có thí nghiệm, và kiểm tra lực siết hoặc số ren lộ ra theo hướng dẫn nhà sản xuất.
+> Sai thường gặp: dồn mối nối vào cùng một tiết diện, hàn nối không có quy trình và thợ hàn không có chứng chỉ, coupler ren hỏng hoặc vặn chưa hết.
+
+## cards
+heading: Nghiệm thu trước khi đóng cốp pha hoặc đổ
+- check 60 | Tự kiểm theo checklist
+- camera 80 | Ảnh có thước
+- drop 50 | Thép sạch, không dầu, bùn
+- team 120 | Mời tư vấn nghiệm thu
+> Nghiệm thu cốt thép là một điểm dừng trong ITP.
+> Đội thép và em tự kiểm theo danh mục trước.
+> Chụp ảnh có thước: khoảng cách thép, chiều dày lớp bảo vệ, đoạn nối.
+> Thép phải sạch, không dính dầu chống dính cốp pha, không bùn đất.
+> Rồi mới mời tư vấn giám sát. Với cột và vách, nghiệm thu thép phải xong trước khi đóng cốp pha mặt còn lại. Bài mẫu nghiệm thu thép sàn chi tiết, em có thể xem thêm trong kênh.
+
+## list
+heading: Hao hụt và bàn giao thép cho đội
+icon: chart 130
+caption: Cân đối theo tầng
+- Nhập: thép giao cho đội
+- Lắp: theo bản vẽ, theo nghiệm thu
+- Tồn: thép còn lại, đầu mẩu
+- So hao hụt với định mức hợp đồng
+> Cuối cùng là hao hụt. Thép thường được bàn giao cho đội theo khối lượng.
+> Em theo dõi lượng thép nhập, tức là đã giao cho đội.
+> Lượng thép đã lắp, tính theo bản vẽ và đã nghiệm thu.
+> Lượng tồn: thép còn lại trên bãi, và đầu mẩu.
+> Nhập trừ lắp trừ tồn là hao hụt. So với định mức trong hợp đồng giao khoán. Theo dõi theo từng tầng, em sẽ phát hiện sớm khi hao hụt bắt đầu vượt, thay vì đến lúc quyết toán mới biết.
+
+## summary
+heading: Ba điều mang theo
+icon: gear 110
+- Đặt đúng lúc, nhận có chứng chỉ, có thí nghiệm
+- Kiểm bảng cắt uốn trước khi cắt
+- Nối đúng vùng, con kê đúng, theo dõi hao hụt
+> Ba điều chị mong em mang theo.
+> Một, đặt thép đúng lúc, nhận có chứng chỉ, có thí nghiệm đạt mới dùng.
+> Hai, kiểm tra bảng cắt uốn trước khi cắt.
+> Ba, nối đúng vùng, con kê đúng chiều dày, và theo dõi hao hụt theo tầng.
+
+## quote
+icon: notebook 100
+text: Bài tập: tính hao hụt thép thực tế một tầng
+sub: Nhập trừ lắp trừ tồn, so với định mức
+> Bài tập của em: chọn một tầng vừa xong phần thép. Lấy số liệu thép nhập, thép lắp theo bản vẽ, và thép tồn.
+> Tính hao hụt thực tế và so với định mức. Nhờ kỹ sư QS kiểm tra cách tính của em.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về cốp pha và hệ chống: tải trọng, biện pháp, nghiệm thu, và tháo. Hẹn gặp lại em.

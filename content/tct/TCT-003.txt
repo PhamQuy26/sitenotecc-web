@@ -1,0 +1,75 @@
+@id TCT-003
+@title Lỗi thiếu lớp bê tông bảo vệ cốt thép sàn
+
+## title
+kicker: Tin công trường · Soi lỗi công trường
+title: Thiếu lớp bê tông<br>bảo vệ cốt thép sàn
+sub: Lỗi nhỏ lúc đổ, hỏng lớn sau vài năm
+> Chào em. Tập Soi lỗi hôm nay là một lỗi rất phổ biến, rất khó thấy khi nghiệm thu, nhưng vài năm sau lộ ra rõ ràng: thiếu lớp bê tông bảo vệ cốt thép sàn.
+
+## quote
+icon: cross 70
+text: Năm thứ tư, trần bong từng mảng
+sub: Bên trong là thép gỉ, sát mặt
+> Một tòa nhà ở miền Trung, năm thứ tư sau bàn giao, trần nhà vệ sinh bong từng mảng vữa. Đục ra thì thấy thép sàn gỉ, nằm gần như sát mặt dưới.
+> Lớp bê tông bảo vệ ở đó chỉ còn vài mi li mét. Hơi ẩm vào, thép gỉ, gỉ nở ra, đẩy bong lớp bê tông. Sửa lúc này tốn gấp nhiều lần làm đúng từ đầu.
+
+## cards
+heading: Lớp bảo vệ để làm gì
+- shield 70 | Chống gỉ cho cốt thép
+- gauge 70 | Giữ đúng chiều cao làm việc
+- firstaid 70 | Chịu lửa khi có cháy
+> Lớp bê tông bảo vệ có ba nhiệm vụ.
+> Chống gỉ cho cốt thép.
+> Giữ thép ở đúng vị trí mà thiết kế đã tính, tức đúng chiều cao làm việc của tiết diện. Thép mũ bị dẫm xuống thấp, sàn chịu mô men âm kém hẳn.
+> Và giúp cấu kiện chịu lửa trong thời gian yêu cầu khi có cháy.
+
+## list
+heading: Vì sao lớp bảo vệ bị thiếu
+icon: magnifier 70
+caption: Thường xảy ra sau khi đã nghiệm thu
+- Con kê thưa, vỡ hoặc dùng gạch vụn
+- Thép mũ bị dẫm bẹp khi đi lại
+- Ống điện chồng lên thép, đẩy thép lệch
+- Vòi bơm, đầm dùi kéo lê trên lưới thép
+> Vì sao lớp bảo vệ bị thiếu? Phần lớn xảy ra sau khi đã nghiệm thu.
+> Con kê đặt thưa, bị vỡ, hoặc tổ đội dùng gạch vụn, đá vụn thay con kê.
+> Thép mũ bị người dẫm bẹp khi đi lại, vận chuyển vật tư.
+> Ống điện đi chồng lên lưới thép, đẩy thép lệch.
+> Và vòi bơm, đầm dùi kéo lê trên lưới thép trong lúc đổ.
+
+## dodont
+heading: Kiểm và giữ lớp bảo vệ
+okTitle: Nên
+badTitle: Không nên
++ Con kê đúng chiều dày theo bản vẽ, đặt đều @0
++ Ghế đỡ cho thép mũ, làm lối đi tạm bằng ván @1
++ Đo lại ngay trước giờ đổ, không chỉ lúc nghiệm thu @2
+x Kê bằng gạch vụn, đá vụn @3
+x Đi thẳng lên thép mũ để kéo ống, kéo vòi @4
+x Ký nghiệm thu rồi không ai xem lại đến giờ đổ @5
+> Nên dùng con kê đúng chiều dày ghi trong bản vẽ, đặt đều theo lưới.
+> Dùng ghế đỡ cho thép mũ, và làm lối đi tạm bằng ván để người không dẫm lên thép.
+> Đo lại một lượt ngay trước giờ đổ, không chỉ lúc nghiệm thu.
+> Không nên kê bằng gạch vụn, đá vụn.
+> Không đi thẳng lên thép mũ để kéo ống, kéo vòi bơm.
+> Và không ký nghiệm thu xong rồi bỏ đó đến giờ đổ.
+## steps
+heading: Đo nhanh trước giờ đổ
+- tape 70 | Thước lá đo từ mặt cốp pha
+- marker 60 | Đánh dấu điểm thiếu
+- check 60 | Sửa, đo lại, chụp ảnh
+- notebook 70 | Ghi vào biên bản, nhật ký
+> Cách đo nhanh trước giờ đổ: dùng thước lá đo khoảng cách từ mặt cốp pha đến thép, rải đều các ô sàn, chú ý mép sàn và chỗ có ống điện.
+> Đánh dấu điểm thiếu. Sửa, đo lại, chụp ảnh có thước trong khung hình. Ghi vào biên bản và nhật ký thi công.
+
+## summary
+heading: Ba điều mang theo
+icon: check 60
+- Lớp bảo vệ quyết định tuổi thọ cấu kiện
+- Lỗi xảy ra nhiều nhất sau khi nghiệm thu
+- Đo lại ngay trước giờ đổ, có ảnh làm bằng
+> Ba điều mang theo. Lớp bảo vệ quyết định tuổi thọ của cấu kiện. Lỗi xảy ra nhiều nhất sau khi đã nghiệm thu. Và hãy đo lại ngay trước giờ đổ, có ảnh làm bằng.
+
+## outro
+> Lập checklist nghiệm thu cốt thép và hồ sơ ảnh đúng chuẩn, chị nói kỹ trong Gói 1 về hồ sơ chất lượng và nghiệm thu. Bài miễn phí liên quan là HP07-B01. Hẹn gặp lại em.

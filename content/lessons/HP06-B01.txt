@@ -1,0 +1,150 @@
+@id HP06-B01
+@title Chọn biện pháp thi công hầm: đào mở, shoring – kingpost, top-down, semi top-down
+@next Lắp đặt shoring, kingpost và kiểm soát chuyển vị
+
+## title
+kicker: Học phần 6 · Thi công tầng hầm
+title: Chọn biện pháp<br>thi công hầm
+sub: Đào mở, shoring, top-down, semi top-down
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần sáu: thi công tầng hầm.
+> Tầng hầm là phần rủi ro nhất của nhiều dự án nhà cao tầng. Bài đầu tiên giúp em hiểu các biện pháp thi công hầm, vì sao dự án chọn biện pháp đó, và nó thay đổi việc giám sát của em như thế nào.
+
+## quote
+icon: excavator 160
+text: Đào vượt cao độ giai đoạn khi chưa lắp chống
+sub: Tường vây chuyển vị, đường bên ngoài nứt
+> Có một dự án hầm ba tầng, biện pháp quy định đào đến cao độ giai đoạn một thì dừng, lắp tầng chống thứ nhất, rồi mới đào tiếp.
+> Đội đào thấy đất dễ, đào luôn thêm gần hai mét cho kịp tiến độ, trong khi thép hình làm chống chưa về đủ.
+> Quan trắc báo chuyển vị tường vây tăng nhanh, mặt đường bên ngoài xuất hiện vết nứt. Phải lấp đất trở lại để cân bằng, mất thêm hơn một tuần.
+> Bạn giám sát khu vực đó không đọc kỹ biện pháp, nên không biết đó là một điểm dừng bắt buộc.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Thi công hầm · Mức 2 đến 3
+- Yếu tố quyết định biện pháp hầm
+- Bốn biện pháp chính
+- Đọc bản vẽ biện pháp, tác động lên giám sát
+> Bài hôm nay có ba phần.
+> Phần một, các yếu tố quyết định chọn biện pháp thi công hầm.
+> Phần hai, bốn biện pháp chính.
+> Phần ba, cách đọc bản vẽ biện pháp hầm, và biện pháp thay đổi việc giám sát thế nào.
+
+## title
+kicker: Phần 1
+title: Yếu tố quyết định<br>biện pháp hầm
+sub: Không có biện pháp tốt nhất cho mọi dự án
+> Phần một. Các yếu tố quyết định biện pháp hầm.
+
+## cards
+heading: Sáu yếu tố
+- building 70 | Số tầng hầm
+- drop 50 | Địa chất, nước ngầm
+- house 90 | Nhà lân cận
+- truck 140 | Mặt bằng thi công
+- calendar 80 | Tiến độ
+- money 110 | Chi phí
+> Không có biện pháp thi công hầm nào tốt nhất cho mọi dự án. Người lập biện pháp cân nhắc sáu yếu tố.
+> Số tầng hầm và chiều sâu đào.
+> Địa chất và mực nước ngầm.
+> Nhà và công trình lân cận: càng sát, càng phải hạn chế chuyển vị.
+> Mặt bằng thi công: có đủ chỗ để mở mái dốc, để xe ra vào không.
+> Tiến độ: chủ đầu tư có cần phần thân lên sớm không.
+> Và chi phí của từng phương án.
+
+## title
+kicker: Phần 2
+title: Bốn biện pháp<br>chính
+sub: Đào mở, shoring, top-down, semi top-down
+> Phần hai. Bốn biện pháp chính.
+
+## cards
+heading: Đào mở
+- excavator 140 | Mái dốc tự nhiên
+- gear 80 | Hoặc tường vây, cừ + hệ chống tạm
+- check 60 | Đơn giản, nhanh
+- warning 80 | Cần mặt bằng rộng
+> Biện pháp đầu tiên là đào mở. Đào toàn bộ hố hầm từ trên xuống, rồi thi công kết cấu hầm từ dưới lên.
+> Nếu mặt bằng rộng và hầm nông, có thể đào mái dốc tự nhiên.
+> Nếu không, dùng tường vây hoặc cừ, cùng hệ chống tạm bằng thép hình, mình hay gọi là shoring, đỡ bằng các cột tạm gọi là kingpost.
+> Ưu điểm là đơn giản, quen thuộc, thi công nhanh.
+> Nhược điểm là cần mặt bằng, và hệ chống tạm tốn nhiều thép, nhiều công lắp tháo.
+
+## steps
+heading: Top-down
+- building 70 | Tường vây, cọc, kingpost
+- tape 80 | Đổ sàn tầng 1
+- excavator 120 | Đào xuống qua lỗ mở
+- house 80 | Lên phần thân song song
+> Biện pháp thứ hai là top-down, tức là thi công từ trên xuống.
+> Đầu tiên làm tường vây, cọc, và kingpost là các cột thép cắm trong cọc khoan nhồi.
+> Đổ sàn tầng một trước. Chính các sàn hầm sẽ làm hệ chống cho tường vây, không cần chống tạm.
+> Đào đất xuống từng tầng qua các lỗ mở, đổ sàn hầm theo từng cao độ.
+> Trong khi đó, phần thân phía trên có thể thi công song song. Top-down rút ngắn tiến độ tổng, giảm chuyển vị, nhưng phức tạp, kingpost phải định vị cực kỳ chính xác, và làm việc dưới sàn rất khó khăn.
+
+## list
+heading: Semi top-down
+icon: building 100
+caption: Kết hợp hai cách
+- Làm sàn tầng 1 trước, có lỗ mở lớn
+- Đào và làm hầm từ dưới lên
+- Sàn tầng 1 làm chống, làm mặt bằng thi công
+- Cân bằng giữa tiến độ và độ phức tạp
+> Biện pháp thứ ba là semi top-down, kết hợp hai cách.
+> Làm sàn tầng một trước, với các lỗ mở lớn.
+> Sau đó đào toàn bộ và làm các tầng hầm từ dưới lên, như đào mở.
+> Sàn tầng một vừa làm hệ chống cho đỉnh tường vây, vừa làm mặt bằng thi công cho công trường chật.
+> Đây là cách cân bằng giữa tiến độ, chi phí và độ phức tạp, khá phổ biến ở các dự án trong đô thị.
+
+## title
+kicker: Phần 3
+title: Đọc bản vẽ biện pháp<br>và tác động lên giám sát
+sub: Biết điểm nào phải dừng
+> Phần ba. Đọc bản vẽ biện pháp hầm, và tác động lên việc giám sát.
+
+## steps
+heading: Đọc bản vẽ biện pháp hầm
+- blueprint 100 | Các giai đoạn đào
+- tape 80 | Cao độ đào từng đợt
+- gear 80 | Khi nào lắp chống
+- warning 80 | Khi nào tháo chống
+> Khi đọc bản vẽ biện pháp hầm, em tìm bốn thông tin.
+> Các giai đoạn thi công, thường vẽ thành một loạt mặt cắt: giai đoạn một, hai, ba.
+> Cao độ đào của từng đợt. Đây là cao độ không được vượt.
+> Khi nào lắp hệ chống, hoặc khi nào đổ sàn trong top-down.
+> Và khi nào được tháo chống: thường khi sàn hầm tương ứng đã đủ cường độ.
+
+## dodont
+heading: Giám sát thi công hầm
+okTitle: Nên
+badTitle: Không nên
++ Biết điểm dừng của từng giai đoạn
++ Đánh dấu cao độ đào trên tường vây
++ Theo dõi quan trắc mỗi ngày
+x Đào vượt cao độ giai đoạn
+x Lắp chống chậm vì chờ vật tư
+x Không biết biện pháp đang ở giai đoạn nào
+> Mỗi biện pháp có các điểm dừng kiểm tra, các yêu cầu quan trắc và rủi ro riêng.
+> Người giám sát phải biết điểm dừng của từng giai đoạn, đánh dấu cao độ đào giới hạn bằng sơn trên tường vây để thợ máy đào nhìn thấy, và theo dõi số liệu quan trắc mỗi ngày.
+> Không được đào vượt cao độ giai đoạn. Không để việc lắp chống bị chậm vì chờ vật tư, mà phải đặt hàng trước. Và không bao giờ để mình không biết công trường đang ở giai đoạn nào của biện pháp.
+
+## summary
+heading: Ba điều mang theo
+icon: excavator 140
+- Biện pháp hầm phụ thuộc sáu yếu tố
+- Hiểu đào mở, top-down, semi top-down
+- Không đào vượt cao độ giai đoạn
+> Ba điều chị mong em mang theo.
+> Một, biện pháp hầm được chọn dựa trên sáu yếu tố, không có biện pháp nào tốt nhất cho mọi dự án.
+> Hai, hiểu nguyên lý của đào mở có chống, top-down và semi top-down.
+> Ba, không bao giờ đào vượt cao độ giai đoạn khi hệ chống chưa xong.
+
+## quote
+icon: notebook 100
+text: Bài tập: vẽ lại các giai đoạn đào hầm
+sub: Trên một trang A4, cho dự án của em
+> Bài tập của em: vẽ lại sơ đồ các giai đoạn đào hầm của dự án em đang làm, hoặc một dự án mẫu, trên một trang giấy A4.
+> Ghi rõ cao độ đào từng giai đoạn, và khi nào lắp, khi nào tháo chống. Dán trang này ở chỗ em nhìn thấy mỗi ngày.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về lắp đặt hệ chống, kingpost và kiểm soát chuyển vị. Hẹn gặp lại em.

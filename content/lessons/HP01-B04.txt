@@ -1,0 +1,154 @@
+@id HP01-B04
+@title Làm việc với đội thi công, thầu phụ, tư vấn giám sát và chủ đầu tư
+@next Bộ đồ nghề và cách lưu hồ sơ cá nhân
+
+## title
+kicker: Học phần 1 · Người giám sát trên công trường
+title: Làm việc với các bên<br>trên công trường
+sub: Đội thi công, thầu phụ, tư vấn, chủ đầu tư
+> Chào em, chào các bạn kỹ sư trẻ.
+> Trên công trường, em không làm việc một mình. Mỗi ngày em nói chuyện với cai thợ, với thầu phụ, với tư vấn giám sát, đôi khi cả với chủ đầu tư. Hôm nay chị nói về cách làm việc với từng bên sao cho được việc.
+
+## quote
+icon: chat 120
+text: Một câu hứa miệng, ba tuần giải trình
+sub: Ai có quyền gì, em phải biết trước khi mở lời
+> Chị kể em nghe. Có lần đại diện chủ đầu tư đi hiện trường, hỏi một bạn giám sát trẻ: bao giờ xong phần trát tầng ba?
+> Bạn ấy muốn ghi điểm, trả lời ngay: thứ sáu tuần này anh ạ. Trong khi ban chỉ huy đang tính dồn thợ trát lên tầng năm vì tầng năm gấp hơn.
+> Thứ sáu không xong. Chủ đầu tư gửi văn bản nhắc nhở, ban chỉ huy mất ba tuần giải trình qua lại.
+> Bài học ở đây là: trên công trường, ai có quyền gì, em phải biết rõ trước khi mở lời.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Phối hợp · Mức 2
+- Bản đồ các bên và quyền quyết định
+- Làm việc với cai, đội trưởng và thầu phụ
+- Làm việc với tư vấn và chủ đầu tư
+> Bài hôm nay có ba phần.
+> Phần một, bản đồ các bên và quyền quyết định của từng bên.
+> Phần hai, làm việc với cai, đội trưởng và thầu phụ.
+> Phần ba, làm việc với tư vấn giám sát và chủ đầu tư.
+
+## title
+kicker: Phần 1
+title: Bản đồ các bên<br>và quyền quyết định
+sub: Ai được quyết cái gì
+> Phần một. Bản đồ các bên và quyền quyết định.
+
+## org
+heading: Các bên trong một dự án
+top: Chủ đầu tư
+topIcon: building 70
+- Phía chủ đầu tư: Tư vấn quản lý dự án; Tư vấn giám sát; Tư vấn thiết kế
+- Tổng thầu (mình): Ban chỉ huy; Giám sát, QS, QA/QC; Shop, an toàn
+- Phía thi công: Thầu phụ; Đội thi công, nhóm khoán; Nhà cung cấp
+> Đứng đầu dự án là chủ đầu tư, người bỏ vốn và là chủ của công trình.
+> Phía chủ đầu tư thường có tư vấn quản lý dự án, tư vấn giám sát và tư vấn thiết kế. Đây là những người thay mặt chủ đầu tư về kỹ thuật.
+> Phía mình là tổng thầu, hoặc nhà thầu chính, với ban chỉ huy công trường mà em đang là một thành viên.
+> Và phía thi công trực tiếp có các thầu phụ, các đội thi công hay nhóm khoán, và các nhà cung cấp vật tư thiết bị.
+
+## cards
+heading: Ai được quyết cái gì
+- magnifier 100 | TVGS: nghiệm thu, có quyền dừng
+- blueprint 130 | Thiết kế: mới được đổi thiết kế
+- money 120 | Chủ đầu tư: duyệt phát sinh
+- helmet 110 | Ban chỉ huy: cam kết tiến độ
+> Em cần nhớ bốn quyền quyết định quan trọng.
+> Tư vấn giám sát nghiệm thu công việc, và có quyền yêu cầu dừng thi công khi thấy không đảm bảo chất lượng hay an toàn.
+> Chỉ tư vấn thiết kế mới được thay đổi thiết kế. Em thấy bản vẽ có vấn đề thì hỏi bằng văn bản, không tự sửa ngoài hiện trường.
+> Chủ đầu tư là người duyệt phát sinh. Không có văn bản duyệt thì không ai trả tiền cho phần việc thêm.
+> Còn cam kết tiến độ với chủ đầu tư là việc của ban chỉ huy. Em là giám sát, em không tự hứa thay họ.
+
+## title
+kicker: Phần 2
+title: Với cai, đội trưởng<br>và thầu phụ
+sub: Rõ ràng, đúng hẹn, công bằng
+> Phần hai. Làm việc với cai, đội trưởng và thầu phụ.
+
+## list
+heading: Giao việc cho tổ đội
+icon: worker 110
+caption: Rõ 3 điều
+- Khối lượng: làm gì, ở đâu, bao nhiêu
+- Chất lượng: theo bản vẽ, tiêu chí nào
+- Thời hạn: xong lúc nào, ai kiểm tra
+> Khi giao việc cho cai hay đội trưởng, em nói rõ ba điều.
+> Khối lượng: làm việc gì, ở trục nào tầng nào, khoảng bao nhiêu mét vuông, bao nhiêu mét khối.
+> Chất lượng: theo bản vẽ nào, tiêu chí nghiệm thu là gì. Ví dụ tường xây phải thẳng, sai số mặt phẳng trong giới hạn cho phép, có râu thép liên kết cột.
+> Thời hạn: xong lúc nào, và ai kiểm tra. Sau đó em kiểm tra đúng hẹn. Hẹn bốn giờ chiều kiểm tra thì bốn giờ em phải có mặt, đừng để đội chờ.
+
+## quote
+icon: team 140
+text: Công bằng khi xác nhận công
+sub: Đội tin em thì đội sẽ giúp em lúc khó
+> Có một điều nhỏ nhưng quyết định quan hệ của em với tổ đội: công bằng khi xác nhận công và khối lượng.
+> Làm được bao nhiêu thì ký bấy nhiêu, không ép đội, cũng không ký dư cho đội thân.
+> Khi đội tin em là người công bằng, những hôm cần tăng ca đổ bê tông, hay cần dọn gấp một mặt bằng, họ sẽ giúp em mà không cần nói nhiều.
+
+## dodont
+heading: Làm việc với thầu phụ
+okTitle: Nên
+badTitle: Không nên
++ Làm theo hợp đồng và phạm vi
++ Việc ngoài phạm vi: qua ban chỉ huy
++ Ghi lại yêu cầu bằng biên bản
+x Chỉ đạo làm thêm ngoài hợp đồng
+x Hứa trả tiền phát sinh
+x Giao việc qua lời nhắn miệng
+> Với thầu phụ, em làm việc theo hợp đồng và phạm vi công việc đã ký. Trước khi làm với một thầu phụ, hãy xin ban chỉ huy xem phạm vi của họ.
+> Mọi yêu cầu ngoài phạm vi đều phải qua ban chỉ huy, và được ghi lại bằng biên bản hoặc văn bản.
+> Đừng chỉ đạo thầu phụ làm thêm việc ngoài hợp đồng chỉ bằng một câu nói. Đến lúc thanh toán, thầu phụ đòi tiền, còn chủ đầu tư thì không công nhận, công ty phải tự chịu. Và tuyệt đối đừng hứa trả tiền phát sinh.
+
+## title
+kicker: Phần 3
+title: Với tư vấn giám sát<br>và chủ đầu tư
+sub: Lời nói phải đi kèm văn bản
+> Phần ba. Làm việc với tư vấn giám sát và chủ đầu tư.
+
+## cards
+heading: Lời nói phải đi kèm văn bản
+- doc 90 | Biên bản hiện trường
+- laptop 130 | Email xác nhận
+- chat 110 | RFI: phiếu hỏi đáp kỹ thuật
+- calendar 100 | Biên bản họp
+> Với tư vấn giám sát và chủ đầu tư, nguyên tắc số một là: lời nói phải đi kèm văn bản.
+> Tư vấn yêu cầu sửa gì ngoài hiện trường, em ghi vào biên bản hiện trường, hai bên cùng ký.
+> Trao đổi qua điện thoại, sau đó em gửi một email ngắn xác nhận lại nội dung.
+> Có câu hỏi về bản vẽ, em lập phiếu hỏi đáp kỹ thuật, mình hay gọi là RFI, gửi qua ban chỉ huy để thiết kế trả lời.
+> Và các cuộc họp với chủ đầu tư phải có biên bản họp. Ba tháng sau, khi có tranh chấp, chỉ có giấy tờ là còn nhớ.
+
+## dodont
+heading: Khi bất đồng với tư vấn
+okTitle: Nên
+badTitle: Không nên
++ Bình tĩnh ghi nhận ý kiến
++ Đưa căn cứ: bản vẽ, tiêu chuẩn
++ Báo ban chỉ huy xử lý bằng văn bản
+x Cãi tay đôi trước công nhân
+x Làm tiếp khi tư vấn yêu cầu dừng
+x Nói xấu tư vấn với tổ đội
+> Sẽ có lúc em không đồng ý với tư vấn giám sát. Điều đó bình thường.
+> Khi đó, em bình tĩnh ghi nhận ý kiến, đưa ra căn cứ của mình như bản vẽ, chỉ dẫn kỹ thuật, tiêu chuẩn. Nếu vẫn chưa thống nhất, báo ban chỉ huy để xử lý bằng văn bản.
+> Đừng cãi tay đôi trước mặt công nhân. Đừng cho làm tiếp khi tư vấn đã yêu cầu dừng. Và đừng nói xấu tư vấn với tổ đội. Công trường nhỏ lắm, lời nào rồi cũng đến tai.
+
+## summary
+heading: Ba điều mang theo
+icon: team 130
+- Biết ai có quyền gì trước khi mở lời
+- Với tổ đội: rõ việc, đúng hẹn, công bằng
+- Với tư vấn, chủ đầu tư: có văn bản
+> Ba điều chị mong em mang theo.
+> Một, biết ai có quyền quyết định cái gì trước khi mở lời, và không hứa thay ban chỉ huy.
+> Hai, với tổ đội và thầu phụ: giao việc rõ ràng, kiểm tra đúng hẹn, công bằng khi xác nhận.
+> Ba, với tư vấn và chủ đầu tư: lời nói luôn đi kèm văn bản. Làm đúng cam kết là cách tạo niềm tin nhanh nhất.
+
+## quote
+icon: notebook 100
+text: Bài tập: vẽ sơ đồ các bên ở dự án của em
+sub: Ghi tên đầu mối và việc gì phải có văn bản
+> Bài tập của em: vẽ sơ đồ các bên ở dự án em đang làm, ghi tên và số điện thoại đầu mối của từng bên.
+> Bên cạnh mỗi bên, ghi những việc nào phải có văn bản khi làm việc với họ. Tờ sơ đồ này sẽ giúp em rất nhiều trong những tuần đầu.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về bộ đồ nghề và cách lưu hồ sơ cá nhân. Hẹn gặp lại em.

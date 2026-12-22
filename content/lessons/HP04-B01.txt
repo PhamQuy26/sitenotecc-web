@@ -1,0 +1,132 @@
+@id HP04-B01
+@title Nhận mốc, lập lưới trục và dẫn cao độ
+@next Kiểm tra tim, trục, cao độ trước, trong và sau khi đổ bê tông
+
+## title
+kicker: Học phần 4 · Trắc đạc và công tác đất
+title: Nhận mốc, lập lưới trục<br>và dẫn cao độ
+sub: Sai một li ở móng, đi một dặm ở mái
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần bốn: trắc đạc và công tác đất.
+> Bài đầu tiên nói về nền móng của mọi phép đo trên công trường: nhận mốc, lập lưới trục và dẫn cao độ lên các tầng.
+
+## quote
+icon: tape 100
+text: Lệch mỗi tầng vài milimét, lên tầng hai mươi lệch cả gang tay
+sub: Sai số không tự mất đi, nó cộng dồn
+> Có một tòa nhà, đội trắc đạc mỗi tầng chỉ dẫn trục từ tầng ngay bên dưới lên, không kiểm tra lại với lưới gốc.
+> Mỗi tầng lệch một chút, vài milimét, không ai để ý. Đến tầng hai mươi, vách thang máy lệch so với tầng trệt gần năm centimét. Nhà thầu thang máy không lắp được ray, phải xử lý rất tốn kém.
+> Sai số trong trắc đạc không tự mất đi. Nếu em không chủ động khép lưới, nó sẽ cộng dồn lên từng tầng.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: Trắc đạc · Mức 2 đến 3
+- Nhận bàn giao mốc gốc
+- Lưới trục chính và dẫn lên tầng
+- Kiểm tra độc lập và hồ sơ
+> Bài hôm nay có ba phần.
+> Phần một, nhận bàn giao mốc gốc từ chủ đầu tư.
+> Phần hai, lập lưới trục chính và dẫn trục, dẫn cao độ lên tầng.
+> Phần ba, kiểm tra độc lập của người giám sát, và hồ sơ.
+
+## title
+kicker: Phần 1
+title: Nhận bàn giao<br>mốc gốc
+sub: Đo kiểm tra lại trước khi dùng
+> Phần một. Nhận bàn giao mốc gốc.
+
+## steps
+heading: Nhận mốc gốc từ chủ đầu tư
+- doc 70 | Biên bản bàn giao
+- camera 90 | Ảnh vị trí mốc
+- tape 90 | Tọa độ, cao độ
+- gauge 90 | Đo kiểm tra lại
+> Mọi phép đo trên công trường bắt đầu từ các mốc gốc do chủ đầu tư bàn giao.
+> Khi nhận, phải có biên bản bàn giao mốc, ký giữa các bên.
+> Có ảnh chụp vị trí từng mốc, và sơ đồ mốc.
+> Có tọa độ và cao độ của từng mốc, theo hệ tọa độ của dự án.
+> Và trước khi dùng, đội trắc đạc phải đo kiểm tra lại giữa các mốc với nhau. Nếu có mốc bị xê dịch, phải báo ngay, trước khi bất kỳ cọc nào được định vị.
+
+## title
+kicker: Phần 2
+title: Lưới trục chính<br>và dẫn lên tầng
+sub: Khép lưới mỗi tầng
+> Phần hai. Lưới trục chính và dẫn lên tầng.
+
+## list
+heading: Lưới trục chính và mốc phụ
+icon: target 150
+caption: Bảo vệ mốc
+- Đặt ở nơi không bị phá, không bị xe cán
+- Bảo vệ mốc: rào, sơn, ghi tên
+- Có mốc dự phòng
+- Có sơ đồ mốc cập nhật
+> Từ mốc gốc, đội trắc đạc lập lưới trục chính và các mốc phụ cho công trình.
+> Mốc phải đặt ở nơi không bị phá, không bị xe cán, không bị đất đắp lấp mất.
+> Mốc phải được bảo vệ: rào quanh, sơn màu, ghi tên mốc.
+> Luôn có mốc dự phòng. Chị đã thấy công trường mất cả buổi chỉ vì một chiếc xe đào cán mất mốc, mà không có mốc nào khác để khôi phục.
+> Và có sơ đồ mốc cập nhật, để ai đến sau cũng tìm được.
+
+## steps
+heading: Dẫn trục và cao độ lên tầng
+- target 80 | Lỗ chừa trên sàn
+- gauge 90 | Máy chiếu đứng
+- tape 90 | Khép lưới, so khoảng cách
+- marker 80 | Bật mực trục tầng
+> Khi lên các tầng, trục được dẫn lên bằng cách chiếu đứng.
+> Trên mỗi sàn, chừa sẵn các lỗ nhỏ ở những vị trí điểm khống chế, thẳng hàng với điểm gốc ở tầng trệt.
+> Dùng máy chiếu đứng, hoặc máy toàn đạc, chiếu các điểm từ dưới lên qua lỗ chừa.
+> Sau đó khép lưới: đo khoảng cách và góc giữa các điểm vừa chiếu lên, so với lưới gốc. Sai lệch trong giới hạn cho phép mới dùng.
+> Rồi mới bật mực các trục cho tầng đó. Cao độ cũng làm tương tự: dẫn từ mốc cao độ gốc lên, không dẫn nối tiếp tầng này qua tầng khác.
+
+## title
+kicker: Phần 3
+title: Kiểm tra độc lập<br>và hồ sơ
+sub: Không ký theo số người khác báo
+> Phần ba. Kiểm tra độc lập và hồ sơ.
+
+## dodont
+heading: Giám sát kiểm tra trắc đạc
+okTitle: Nên
+badTitle: Không nên
++ Đo lại vài điểm bằng thước thép
++ Đối chiếu khoảng cách trục với bản vẽ
++ Xem giấy hiệu chuẩn máy còn hạn
+x Ký theo số đội trắc đạc báo
+x Dùng máy không có hiệu chuẩn
+x Bỏ qua khép lưới cho kịp tiến độ
+> Người giám sát không cần đứng máy, nhưng phải kiểm tra độc lập.
+> Em đo lại một số điểm bằng thước thép, nhất là khoảng cách giữa các trục biên, và đối chiếu với bản vẽ. Em xem giấy hiệu chuẩn của máy trắc đạc còn hạn hay không.
+> Đừng ký biên bản chỉ dựa trên số đội trắc đạc báo. Đừng chấp nhận máy không có hiệu chuẩn. Và đừng bao giờ bỏ qua bước khép lưới chỉ vì muốn kịp tiến độ.
+
+## cards
+heading: Hồ sơ trắc đạc
+- doc 70 | Biên bản bàn giao mốc
+- blueprint 110 | Sơ đồ lưới, sơ đồ mốc
+- notebook 60 | Sổ đo, kết quả khép lưới
+- money 110 | Khối lượng cho đội trắc đạc
+> Hồ sơ trắc đạc gồm biên bản bàn giao mốc gốc,
+> sơ đồ lưới trục và sơ đồ mốc,
+> sổ đo và kết quả khép lưới từng tầng.
+> Và khối lượng công việc của đội trắc đạc theo từng giai đoạn, nghiệm thu từng đợt để thanh toán. Công tác trắc đạc tuân theo TCVN 9398 về công tác trắc địa trong xây dựng, và spec của dự án.
+
+## summary
+heading: Ba điều mang theo
+icon: target 120
+- Mốc gốc có biên bản, đo kiểm trước khi dùng
+- Dẫn từ lưới gốc, khép lưới mỗi tầng
+- Giám sát đo kiểm độc lập
+> Ba điều chị mong em mang theo.
+> Một, mốc gốc phải có biên bản và được đo kiểm tra lại trước khi dùng.
+> Hai, dẫn trục và cao độ từ lưới gốc, khép lưới mỗi tầng để sai số không cộng dồn.
+> Ba, người giám sát luôn đo kiểm tra độc lập, không ký theo số người khác báo.
+
+## quote
+icon: tape 100
+text: Bài tập: đo 4 trục biên của tầng đang thi công
+sub: So với bản vẽ, ghi sai lệch
+> Bài tập của em: cầm thước thép đo khoảng cách bốn trục biên ở tầng đang thi công.
+> So với bản vẽ, ghi lại sai lệch từng cạnh. Nếu có sai lệch lớn, báo ngay cho đội trắc đạc và giám sát chính.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về kiểm tra tim, trục, cao độ trước, trong và sau khi đổ bê tông. Hẹn gặp lại em.

@@ -1,0 +1,147 @@
+@id HP10-B01
+@title Hệ thống QA/QC của dự án: kế hoạch chất lượng, ITP, NCR
+@next Trình duyệt vật liệu, nhà cung cấp và công tác thí nghiệm
+
+## title
+kicker: Học phần 10 · Chất lượng và hồ sơ
+title: Hệ thống QA/QC<br>của dự án
+sub: Kế hoạch chất lượng, ITP, NCR
+> Chào em, chào các bạn kỹ sư trẻ.
+> Từ bài này, mình bước sang chặng ba: từ người làm đúng một công tác, thành người giữ chất lượng cho cả một khu vực. Và chất lượng không thể dựa vào trí nhớ của từng người, mà phải dựa vào hệ thống. Hôm nay mình nói về hệ thống QA QC của dự án.
+
+## quote
+icon: warning 70
+text: Cùng một lỗi, lặp lại mười tầng
+sub: Sửa sản phẩm, nhưng không sửa nguyên nhân
+> Có một dự án, tầng nào cũng bị lỗi lớp bê tông bảo vệ cốt thép không đủ ở mép sàn.
+> Tầng nào cũng có phiếu không phù hợp, tầng nào cũng sửa, rồi đóng phiếu.
+> Đến tầng thứ mười, có người hỏi: tại sao cứ lặp lại? Hóa ra con kê ở mép sàn bị đặt sai loại ngay từ đầu, mà không ai sửa quy trình.
+> Sửa sản phẩm mười lần, không bằng sửa nguyên nhân một lần.
+
+## list
+heading: Bài hôm nay có 3 phần
+icon: target
+caption: QA/QC · Mức 3 lên 4
+- QA, QC và kế hoạch chất lượng dự án
+- ITP: kiểm cái gì, khi nào, ai kiểm
+- NCR và tìm nguyên nhân gốc
+> Bài hôm nay có ba phần.
+> Phần một, QA khác QC thế nào, và kế hoạch quản lý chất lượng dự án.
+> Phần hai, ITP: kiểm cái gì, khi nào, ai kiểm.
+> Phần ba, phiếu không phù hợp NCR, và cách tìm nguyên nhân gốc.
+
+## title
+kicker: Phần 1
+title: QA, QC và<br>kế hoạch chất lượng
+sub: Hệ thống để làm đúng, và kiểm tra sản phẩm
+> Phần một. QA, QC, và kế hoạch chất lượng dự án.
+
+## dodont
+heading: QA và QC khác nhau
+okTitle: QA: đảm bảo
+badTitle: QC: kiểm soát
+neutral: 1
++ Quy trình, biểu mẫu
++ Đào tạo, phổ biến
++ Phòng ngừa từ đầu
+x Kiểm tra sản phẩm
+x Đo, thí nghiệm
+x Phát hiện và sửa lỗi
+> QA, đảm bảo chất lượng, là hệ thống để làm đúng ngay từ đầu: quy trình, biểu mẫu, đào tạo, phổ biến cho người làm. QA nhìn về phía trước, để phòng ngừa.
+> QC, kiểm soát chất lượng, là kiểm tra sản phẩm đã làm ra: đo, thí nghiệm, phát hiện lỗi và yêu cầu sửa. Cả hai đều cần, nhưng thiếu QA thì QC sẽ phải bắt lỗi mãi không hết.
+
+## cards
+heading: Kế hoạch quản lý chất lượng dự án
+- team 70 | Tổ chức, trách nhiệm
+- doc 60 | Danh mục quy trình
+- check 60 | Các ITP
+- gauge 70 | Kế hoạch thí nghiệm
+> Mỗi dự án có một kế hoạch quản lý chất lượng. Em nên đọc nó ít nhất một lần.
+> Trong đó có sơ đồ tổ chức và trách nhiệm: ai kiểm, ai duyệt.
+> Danh mục các quy trình áp dụng.
+> Các ITP cho từng công tác.
+> Và kế hoạch thí nghiệm: vật liệu nào, tần suất bao nhiêu, ở phòng thí nghiệm nào.
+
+## title
+kicker: Phần 2
+title: ITP: kiểm cái gì,<br>khi nào, ai kiểm
+sub: Điểm dừng và điểm chứng kiến
+> Phần hai. ITP, kế hoạch kiểm tra và nghiệm thu.
+
+## steps
+heading: Một dòng ITP gồm gì
+- gear 70 | Bước công việc
+- target 70 | Tiêu chí chấp nhận
+- clock 70 | Tần suất kiểm
+- team 70 | Người kiểm
+- shield 90 | Điểm dừng
+> ITP là bảng chia công tác thành từng bước, mỗi bước có đủ năm thông tin.
+> Bước công việc cần kiểm.
+> Tiêu chí chấp nhận, lấy từ bản vẽ, spec, tiêu chuẩn.
+> Tần suất kiểm: từng cấu kiện, hay mỗi lô, mỗi tầng.
+> Người kiểm: nhà thầu tự kiểm, QC, hay tư vấn giám sát.
+> Và loại điểm kiểm. Điểm dừng, hold point, là chưa có nghiệm thu thì không được làm tiếp. Điểm chứng kiến, witness point, là mời tư vấn chứng kiến, nếu họ không đến thì vẫn làm tiếp theo quy định.
+
+## cycle
+heading: Ba lớp lọc chất lượng
+- 1 | Giám sát tự kiểm
+- 2 | QC nhà thầu
+- 3 | Tư vấn giám sát
+> Trên công trường, chất lượng đi qua ba lớp lọc.
+> Lớp một, giám sát của nhà thầu tự kiểm, ngay tại vị trí thi công. Đây là lớp quan trọng nhất, và đó là em.
+> Lớp hai, bộ phận QC của nhà thầu kiểm lại.
+> Lớp ba, tư vấn giám sát nghiệm thu. Nếu lỗi lọt đến lớp ba, là hai lớp trước đã không làm tròn việc.
+
+## title
+kicker: Phần 3
+title: NCR và<br>nguyên nhân gốc
+sub: Sửa quy trình, không chỉ sửa sản phẩm
+> Phần ba. Phiếu không phù hợp NCR, và nguyên nhân gốc.
+
+## steps
+heading: Vòng đời một NCR
+- doc 60 | Mở phiếu, mô tả lỗi
+- magnifier 70 | Tìm nguyên nhân gốc
+- gear 70 | Khắc phục sản phẩm
+- shield 90 | Phòng ngừa lặp lại
+- check 60 | Kiểm lại, đóng phiếu
+> Một phiếu không phù hợp đi qua năm bước.
+> Mở phiếu, mô tả lỗi cụ thể: vị trí, ảnh, sai so với yêu cầu nào.
+> Tìm nguyên nhân gốc. Một cách đơn giản là hỏi tại sao năm lần liên tiếp, cho đến khi chạm tới quy trình, con người, hay vật tư.
+> Khắc phục sản phẩm bị lỗi.
+> Hành động phòng ngừa, để lỗi không lặp lại ở vị trí khác.
+> Kiểm tra lại, rồi mới đóng phiếu.
+
+## dodont
+heading: Đóng NCR đúng và sai
+okTitle: Đúng
+badTitle: Sai
++ Đóng khi đã có hành động phòng ngừa
++ Lỗi lặp nhiều tầng: sửa quy trình
++ ITP được dùng hằng ngày
+x Đóng khi mới sửa sản phẩm
+x Mỗi tầng một NCR giống nhau
+x ITP viết cho có, nằm trong tủ
+> Đóng NCR đúng là khi đã có hành động phòng ngừa. Một lỗi lặp lại nhiều tầng là lỗi hệ thống, phải sửa quy trình. Và ITP phải được dùng hằng ngày ngoài hiện trường.
+> Sai thường gặp: đóng NCR khi mới sửa sản phẩm, mỗi tầng một phiếu giống hệt nhau, và ITP viết cho có, nằm trong tủ hồ sơ.
+
+## summary
+heading: Ba điều mang theo
+icon: shield 70
+- QA phòng ngừa, QC phát hiện
+- ITP cho biết kiểm gì, khi nào, ai kiểm
+- NCR phải tìm nguyên nhân gốc
+> Ba điều chị mong em mang theo.
+> Một, QA để phòng ngừa, QC để phát hiện. Cần cả hai.
+> Hai, ITP cho em biết kiểm cái gì, khi nào, ai kiểm, và đâu là điểm dừng.
+> Ba, NCR chỉ đóng khi đã tìm được nguyên nhân gốc và có hành động phòng ngừa.
+
+## quote
+icon: magnifier 80
+text: Bài tập: mở và đóng một NCR
+sub: Hỏi tại sao năm lần
+> Bài tập của em: mở và đóng một phiếu không phù hợp, thật hoặc tập.
+> Phân tích nguyên nhân gốc bằng cách hỏi tại sao năm lần. Rồi đề xuất một hành động phòng ngừa cụ thể, đưa cho người hướng dẫn xem.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình nói về trình duyệt vật liệu, nhà cung cấp và công tác thí nghiệm. Hẹn gặp lại em.

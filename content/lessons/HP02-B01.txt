@@ -1,0 +1,155 @@
+@id HP02-B01
+@title Bộ hồ sơ dự án: hợp đồng, chỉ dẫn kỹ thuật, bản vẽ, biện pháp, ITP
+@next Đọc bản vẽ kết cấu để thi công
+
+## title
+kicker: Học phần 2 · Đọc hồ sơ dự án
+title: Bộ hồ sơ dự án<br>đọc gì, đọc theo thứ tự nào
+sub: Hợp đồng, chỉ dẫn kỹ thuật, bản vẽ, biện pháp, ITP
+> Chào em, chào các bạn kỹ sư trẻ. Mình bắt đầu học phần hai: đọc hồ sơ dự án.
+> Trước khi làm bất kỳ công việc nào, từ đổ một tấm sàn đến xây một bức tường, em cần đọc những tài liệu nào, và đọc theo thứ tự nào? Đó là câu hỏi của bài hôm nay.
+
+## quote
+icon: doc 100
+text: Bản vẽ ghi gạch đặc, chỉ dẫn kỹ thuật ghi gạch không nung
+sub: Đọc thiếu một tài liệu, làm lại cả tầng
+> Chị kể em nghe một chuyện. Một dự án xây tường bao bằng gạch đặc, vì bản vẽ kiến trúc ghi chung chung là gạch xây.
+> Xây xong hai tầng, tư vấn giám sát hỏi: chỉ dẫn kỹ thuật của dự án yêu cầu gạch không nung, có chứng chỉ, có thí nghiệm. Sao các anh dùng gạch đặc?
+> Không ai trong ban chỉ huy đọc kỹ chỉ dẫn kỹ thuật phần tường xây. Hai tầng tường phải phá đi xây lại.
+> Bản vẽ chỉ cho em biết làm cái gì. Muốn biết làm bằng gì, sai số bao nhiêu, thí nghiệm ra sao, em phải đọc thêm những tài liệu khác.
+
+## steps
+heading: Năm tài liệu, đọc theo thứ tự
+- doc 80 | Phạm vi hợp đồng
+- notebook 70 | Chỉ dẫn kỹ thuật
+- blueprint 120 | Bản vẽ shop
+- gear 90 | Biện pháp thi công
+- check 80 | ITP
+> Có năm tài liệu em cần đọc, và chị khuyên em đọc theo đúng thứ tự này.
+> Một, phạm vi hợp đồng: mình làm gì, không làm gì.
+> Hai, chỉ dẫn kỹ thuật, mình hay gọi là spec: vật liệu, sai số, thí nghiệm.
+> Ba, bản vẽ thiết kế và bản vẽ shop drawing đã duyệt.
+> Bốn, biện pháp thi công: làm theo trình tự nào, bằng máy gì, an toàn ra sao.
+> Năm, kế hoạch kiểm tra và thí nghiệm, gọi tắt là ITP: kiểm cái gì, lúc nào, ai kiểm. Đọc xong năm thứ này rồi mới ra hiện trường.
+
+## title
+kicker: Phần 1
+title: Phạm vi hợp đồng và<br>chỉ dẫn kỹ thuật
+sub: Làm gì, làm bằng gì, sai số bao nhiêu
+> Phần một. Phạm vi hợp đồng và chỉ dẫn kỹ thuật.
+
+## list
+heading: Phạm vi hợp đồng cho em biết
+icon: doc 110
+caption: Tài liệu 1
+- Việc nào mình làm, việc nào không
+- Ranh giới với thầu phụ
+- Ranh giới với các gói khác: MEP, nhôm kính
+- Việc ngoài phạm vi phải báo ban chỉ huy
+> Tài liệu đầu tiên là phạm vi hợp đồng. Em không cần đọc cả bộ hợp đồng, nhưng phải đọc phần phạm vi công việc liên quan đến em.
+> Phạm vi cho em biết việc nào nhà thầu mình phải làm, việc nào không.
+> Nó cho em biết ranh giới với thầu phụ: ví dụ thầu phụ chống thấm có bao gồm lớp vữa bảo vệ hay không.
+> Và ranh giới với các gói thầu khác như cơ điện, nhôm kính, cảnh quan. Ví dụ lỗ mở chờ ống trên tường, ai đục, ai trám?
+> Nếu em cho làm một việc ngoài phạm vi mà không báo ban chỉ huy, rất có thể không ai thanh toán cho việc đó.
+
+## cards
+heading: Chỉ dẫn kỹ thuật cho em biết
+- drop 60 | Vật liệu: loại, mác, xuất xứ
+- tape 100 | Sai số cho phép
+- magnifier 90 | Thí nghiệm: loại, tần suất
+- clock 100 | Điều kiện thi công, bảo dưỡng
+> Tài liệu thứ hai là chỉ dẫn kỹ thuật của dự án.
+> Spec quy định vật liệu: loại gì, mác gì, đôi khi cả xuất xứ và nhà sản xuất được chấp thuận.
+> Spec quy định sai số cho phép: độ phẳng tường, độ lệch cột, cao độ sàn.
+> Spec quy định thí nghiệm: thí nghiệm gì, bao nhiêu mẫu, tần suất thế nào.
+> Và điều kiện thi công, bảo dưỡng. Em nhớ nhé: khi spec của dự án khác tiêu chuẩn Việt Nam, thường spec chặt hơn, và hợp đồng đã ký theo spec. Nên em làm theo spec, có gì chưa rõ thì hỏi.
+
+## title
+kicker: Phần 2
+title: Bản vẽ và<br>biện pháp thi công
+sub: Thiết kế nói cái gì, shop nói làm thế nào
+> Phần hai. Bản vẽ và biện pháp thi công.
+
+## dodont
+heading: Bản vẽ thiết kế và bản vẽ shop
+neutral: 1
+okTitle: Bản vẽ thiết kế
+badTitle: Bản vẽ shop
++ Cho biết làm cái gì
++ Kích thước, vật liệu theo thiết kế
++ Do tư vấn thiết kế phát hành
+x Cho biết làm thế nào
+x Đủ kích thước để thợ làm được
+x Do nhà thầu lập, tư vấn duyệt
+> Tiếp theo là bản vẽ. Em cần phân biệt bản vẽ thiết kế và bản vẽ shop drawing.
+> Bản vẽ thiết kế cho biết làm cái gì: kích thước, vật liệu, cấu tạo, theo ý đồ của người thiết kế. Nó do tư vấn thiết kế phát hành.
+> Bản vẽ shop cho biết làm thế nào: đủ kích thước chi tiết để thợ làm được, có thống kê vật tư, có trình tự, có phối hợp với cơ điện. Nó do nhà thầu lập, và tư vấn duyệt.
+> Nguyên tắc: ngoài hiện trường, chỉ thi công theo bản vẽ shop đã được duyệt, và là bản mới nhất.
+
+## list
+heading: Biện pháp thi công cho em biết
+icon: gear 170
+caption: Tài liệu 4
+- Trình tự các bước
+- Máy móc, thiết bị sử dụng
+- Nhân lực và tổ chức
+- Rủi ro an toàn và cách kiểm soát
+> Tài liệu thứ tư là biện pháp thi công, tiếng Anh gọi là method statement.
+> Biện pháp cho em biết trình tự các bước của công việc.
+> Máy móc thiết bị sử dụng: cẩu gì, máy bơm gì, giàn giáo loại nào.
+> Nhân lực và cách tổ chức: bao nhiêu người, chia ca thế nào.
+> Và rủi ro an toàn cùng cách kiểm soát. Biện pháp đã được duyệt là cam kết của nhà thầu. Ngoài hiện trường làm khác biện pháp, nếu có sự cố, người chịu trách nhiệm là mình.
+
+## title
+kicker: Phần 3
+title: ITP và<br>thứ tự đọc hồ sơ
+sub: Điểm nào tự kiểm, điểm nào phải dừng chờ
+> Phần ba. Kế hoạch kiểm tra và thí nghiệm, và thứ tự đọc hồ sơ.
+
+## cards
+heading: Trong ITP có gì?
+- check 80 | Điểm tự kiểm của nhà thầu
+- warning 100 | Điểm dừng: phải mời TVGS
+- magnifier 90 | Điểm chứng kiến
+- doc 80 | Biểu mẫu dùng cho từng bước
+> Tài liệu thứ năm là ITP, kế hoạch kiểm tra và thí nghiệm. Với người giám sát, đây là tài liệu dùng hằng ngày.
+> ITP chia công việc thành các bước, và ghi rõ bước nào nhà thầu tự kiểm tra.
+> Bước nào là điểm dừng, tiếng Anh là hold point: phải mời tư vấn giám sát nghiệm thu, chưa ký thì không được làm tiếp. Ví dụ nghiệm thu cốt thép trước khi đổ bê tông.
+> Bước nào là điểm chứng kiến: tư vấn được mời đến xem, nhưng không bắt buộc dừng chờ.
+> Và mỗi bước dùng biểu mẫu nào. Đọc ITP trước, em sẽ không bao giờ bị bất ngờ vì quên mời nghiệm thu.
+
+## dodont
+heading: Hai lỗi hay gặp
+okTitle: Nên
+badTitle: Lỗi
++ Đọc đủ năm tài liệu trước khi làm
++ Đối chiếu spec với bản vẽ
++ Báo ngay việc ngoài phạm vi
+x Chỉ đọc bản vẽ, bỏ qua spec
+x Làm ngoài phạm vi không báo
+x Quên điểm dừng trong ITP
+> Hai lỗi chị gặp nhiều nhất ở các bạn mới.
+> Lỗi thứ nhất là chỉ đọc bản vẽ, không đọc spec. Kết quả là sai vật liệu, sai sai số, bị tư vấn bắt làm lại.
+> Lỗi thứ hai là làm việc ngoài phạm vi hợp đồng mà không báo. Làm xong không được thanh toán.
+> Cách tránh rất đơn giản: đọc đủ năm tài liệu theo thứ tự, đối chiếu spec với bản vẽ, và thấy việc gì lạ thì báo ngay.
+
+## summary
+heading: Ba điều mang theo
+icon: doc 120
+- Đọc theo thứ tự: phạm vi, spec, shop, biện pháp, ITP
+- Spec dự án thường chặt hơn tiêu chuẩn
+- ITP cho biết điểm dừng phải mời tư vấn
+> Ba điều chị mong em mang theo.
+> Một, đọc hồ sơ theo thứ tự: phạm vi, spec, shop, biện pháp, rồi ITP.
+> Hai, spec của dự án thường chặt hơn tiêu chuẩn, và hợp đồng đã ký theo spec.
+> Ba, ITP cho em biết điểm dừng nào phải mời tư vấn. Không có chữ ký, không làm tiếp.
+
+## quote
+icon: notebook 100
+text: Bài tập: một công việc tuần tới, đủ 5 tài liệu
+sub: Ghi ra 3 điểm dừng trong ITP của việc đó
+> Bài tập của em: chọn một công việc sẽ làm vào tuần tới. Tìm và liệt kê đủ năm tài liệu liên quan đến nó, kèm số hiệu và số phát hành.
+> Sau đó đọc ITP và ghi ra ba điểm dừng của công việc đó. Mang tờ giấy này đi hỏi giám sát chính xem em đã tìm đủ chưa.
+
+## outro
+> Cảm ơn em đã theo dõi. Bài sau, mình học cách đọc bản vẽ kết cấu để thi công, không phải để thi đồ án. Hẹn gặp lại em.
