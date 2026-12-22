@@ -449,6 +449,7 @@
  "FULL16": {
   "name": "Thẻ năm: xem cả 25 gói trong 12 tháng",
   "price": 4990000,
+  "giaMo": 3990000,
   "mo": "2027-01-15T07:00:00+07:00",
   "items": [
    "G1",
