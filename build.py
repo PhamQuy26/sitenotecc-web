@@ -538,6 +538,9 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, 'static'), os.path.join(OUT, 'static'))
+    rootdir = os.path.join(ROOT, 'root')  # file xác minh Google Search Console, chép thẳng vào gốc trang
+    for fn in os.listdir(rootdir):
+        shutil.copy(os.path.join(rootdir, fn), OUT)
     P = load_products()
     arts = build_articles()
     for a in arts:
