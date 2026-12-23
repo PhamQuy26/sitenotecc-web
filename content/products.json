@@ -135,6 +135,7 @@
  "FULL": {
   "name": "Trọn bộ 6 gói (Gói 1–6)",
   "price": 1290000,
+  "presale": 990000,
   "mo": "2026-12-26T07:00:00+07:00",
   "items": [
    "G1",
@@ -147,9 +148,8 @@
  },
  "G7": {
   "name": "Gói 7 – Biện pháp thi công phần ngầm nâng cao",
-  "price": 799000,
-  "giaMo": 599000,
-  "uuDai": 100000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-05T07:00:00+07:00",
   "items": [
    "G7"
@@ -169,9 +169,8 @@
  },
  "G8": {
   "name": "Gói 8 – Biện pháp thi công phần thân cao tầng",
-  "price": 799000,
-  "giaMo": 599000,
-  "uuDai": 100000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-05T07:00:00+07:00",
   "items": [
    "G8"
@@ -192,8 +191,7 @@
  "G9": {
   "name": "Gói 9 – Cấu kiện đặc biệt",
   "price": 499000,
-  "giaMo": 449000,
-  "uuDai": 100000,
+  "giaMo": 299000,
   "mo": "2027-01-05T07:00:00+07:00",
   "items": [
    "G9"
@@ -211,9 +209,8 @@
  },
  "G10": {
   "name": "Gói 10 – An toàn chuyên sâu & an ninh dự án",
-  "price": 799000,
-  "giaMo": 499000,
-  "uuDai": 100000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-09T07:00:00+07:00",
   "items": [
    "G10"
@@ -234,8 +231,7 @@
  "G11": {
   "name": "Gói 11 – Site logistics, công tác tạm, tiện ích",
   "price": 499000,
-  "giaMo": 449000,
-  "uuDai": 100000,
+  "giaMo": 299000,
   "mo": "2027-01-09T07:00:00+07:00",
   "items": [
    "G11"
@@ -256,8 +252,7 @@
  "G12": {
   "name": "Gói 12 – BIM cho kỹ sư thi công",
   "price": 499000,
-  "giaMo": 399000,
-  "uuDai": 100000,
+  "giaMo": 299000,
   "mo": "2027-01-09T07:00:00+07:00",
   "items": [
    "G12"
@@ -276,8 +271,7 @@
  "G13": {
   "name": "Gói 13 – Ngân sách & kiểm soát chi phí dự án",
   "price": 799000,
-  "giaMo": 699000,
-  "uuDai": 100000,
+  "giaMo": 599000,
   "mo": "2027-01-13T07:00:00+07:00",
   "items": [
    "G13"
@@ -300,8 +294,7 @@
  "G14": {
   "name": "Gói 14 – Tài chính cho kỹ sư",
   "price": 499000,
-  "giaMo": 399000,
-  "uuDai": 100000,
+  "giaMo": 299000,
   "mo": "2027-01-13T07:00:00+07:00",
   "items": [
    "G14"
@@ -320,8 +313,7 @@
  "G15": {
   "name": "Gói 15 – Tiến độ trên MS Project",
   "price": 499000,
-  "giaMo": 449000,
-  "uuDai": 100000,
+  "giaMo": 349000,
   "mo": "2027-01-09T07:00:00+07:00",
   "items": [
    "G15"
@@ -340,8 +332,7 @@
  "G16": {
   "name": "Gói 16 – Định biên nhân sự & quyền lợi kỹ sư",
   "price": 499000,
-  "giaMo": 449000,
-  "uuDai": 100000,
+  "giaMo": 349000,
   "mo": "2027-01-13T07:00:00+07:00",
   "items": [
    "G16"
@@ -481,8 +472,8 @@
  },
  "G20": {
   "name": "Gói 20 – Dầm chuyển & bê tông khối lớn cường độ cao",
-  "price": 799000,
-  "giaMo": 599000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-15T07:00:00+07:00",
   "items": [
    "G20"
@@ -503,7 +494,7 @@
  "G21": {
   "name": "Gói 21 – Neo đất tầng hầm",
   "price": 499000,
-  "giaMo": 449000,
+  "giaMo": 299000,
   "mo": "2027-01-15T07:00:00+07:00",
   "items": [
    "G21"
@@ -521,8 +512,8 @@
  },
  "G22": {
   "name": "Gói 22 – Trắc đạc & khảo sát địa chất",
-  "price": 799000,
-  "giaMo": 499000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-17T07:00:00+07:00",
   "items": [
    "G22"
@@ -561,8 +552,8 @@
  },
  "G24": {
   "name": "Gói 24 – Quy trình làm việc với các bên tại một dự án xây dựng",
-  "price": 799000,
-  "giaMo": 599000,
+  "price": 499000,
+  "giaMo": 299000,
   "mo": "2027-01-20T07:00:00+07:00",
   "items": [
    "G24"
@@ -602,6 +593,356 @@
    "Trợ lý riêng của công trường: dự án, hướng dẫn cố định, thư viện lệnh",
    "AI chuyên ngành xây dựng: sáu nhóm công cụ và câu hỏi cần đặt",
    "Lộ trình 30 ngày và thư viện 30 lệnh mẫu"
+  ]
+ },
+ "G26": {
+  "name": "Gói 26 – Sàn cáp dự ứng lực: từ lắp cáp đến bơm vữa",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-24T07:00:00+07:00",
+  "items": [
+   "G26"
+  ],
+  "lessons": [
+   "Sàn cáp dự ứng lực là gì, khác sàn thường ở đâu, hồ sơ phải có trước khi làm",
+   "Vật tư: cáp, neo, ống ghen, con kê, van bơm vữa; kiểm tra khi nhập và lưu kho",
+   "Đọc bản vẽ cáp: đường cáp, cao độ con kê, neo kéo và neo chết",
+   "Lắp đặt: đánh dấu đường cáp, lắp đầu neo, rải cáp và cân cao độ",
+   "Phối hợp với cốt thép, cơ điện và đổ bê tông sàn cáp",
+   "Căng kéo: điều kiện cường độ, năm cấp lực, đo và tính độ giãn dài",
+   "Báo cáo căng kéo và xử lý khi độ giãn lệch, tuột nêm, đứt sợi",
+   "Bơm vữa: cấp phối, độ chảy, tách nước, trương nở, trình tự bơm và mẫu thử",
+   "An toàn đặc thù cáp dự ứng lực: vùng cấm sau kích, sàn thao tác, ứng phó sự cố",
+   "Kế hoạch kiểm tra, thí nghiệm cả gói và checklist nghiệm thu từng khu"
+  ]
+ },
+ "G27": {
+  "name": "Gói 27 – Thiết bị phần thân: cốp pha nhôm, bao che trượt, cần phân phối",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-24T07:00:00+07:00",
+  "items": [
+   "G27"
+  ],
+  "lessons": [
+   "Bộ ba thiết bị và chu kỳ một sàn điển hình",
+   "Cấu kiện cốp pha nhôm: gọi đúng tên từng tấm, từng phụ kiện",
+   "Đọc bản vẽ lắp dựng và danh sách tấm",
+   "Lắp dựng: cao độ, mực, và trình tự vách, dầm, sàn, lõi thang",
+   "Kiểm tra trước và trong khi đổ: chống rò vữa, ống chờ cơ điện, chi tiết đặt sẵn",
+   "Tháo theo cường độ, chống lại, và quản lý vệ sinh tấm",
+   "Hệ bao che trượt: cấu tạo và khi nào chọn",
+   "Bố trí bao che theo tầng, cắt đuôi tránh cẩu tháp và vận thăng",
+   "Tải khung và tải cẩu, trình tự nâng, kiểm gối neo",
+   "Cần phân phối bê tông: vị trí đặt, lỗ mở sàn và thép gia cường",
+   "Lắp, nâng theo tầng và tháo cần phân phối",
+   "Rủi ro nâng hạ của ba thiết bị và checklist cho kỹ sư"
+  ]
+ },
+ "G28": {
+  "name": "Gói 28 – Ống khói, silo, tháp nước bằng cốp pha trượt",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-22T07:00:00+07:00",
+  "items": [
+   "G28"
+  ],
+  "lessons": [
+   "Công trình tháp cao công nghiệp: đặc điểm và vì sao dùng cốp pha trượt",
+   "Trình tự tổng thể một ống khói: cừ, đào, móng, tổ hợp thiết bị trượt, trượt thân",
+   "Cốp pha trượt: mâm sàn, kích, tốc độ trượt và kiểm tra thẳng đứng",
+   "Cấp vật liệu khi trượt: cẩu ở đoạn thấp, tháp nâng trên mâm sàn, vận thăng lồng",
+   "Silo: trượt thân, làm dầm sàn trên cao bằng giáo chống, bao che",
+   "Tháp nước: móng, hạ mực nước ngầm, bầu nước bằng kết cấu thép",
+   "Hoàn thiện thân ống khói: vệ sinh, quét xi măng, sơn bằng thang treo",
+   "An toàn làm việc trên cao ở công trình tháp và checklist nghiệm thu"
+  ]
+ },
+ "G29": {
+  "name": "Gói 29 – Tính toán và thẩm tra giàn giáo bao che nhà thấp tầng",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-22T07:00:00+07:00",
+  "items": [
+   "G29"
+  ],
+  "lessons": [
+   "Giàn giáo bao che nhà phố: cấu tạo và khi nào phải tính",
+   "Tải trọng và tổ hợp: bản thân, người, vật liệu và gió",
+   "Mô hình tính và đọc kết quả: tuýp, thép V, cáp giằng",
+   "Kiểm liên kết: đường hàn, tắc kê nở, xà gồ sàn thao tác",
+   "Hồ sơ thẩm tra: tư vấn kiểm gì và cách trả lời ý kiến",
+   "Lắp dựng, nghiệm thu và những lỗi thường gặp"
+  ]
+ },
+ "G30": {
+  "name": "Gói 30 – Lập ngân sách triển khai dự án",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-27T07:00:00+07:00",
+  "items": [
+   "G30"
+  ],
+  "lessons": [
+   "Vì sao lập ngân sách khi bắt đầu dự án: tám khối chi phí và lãi gộp",
+   "Khối A: ngân sách nhân công giao khoán",
+   "Khối B: ngân sách cho phần giao thầu trọn gói",
+   "Khối C và D: vật tư chính, vật tư phụ và hao hụt",
+   "Khối E: ngân sách thiết bị thi công",
+   "Khối F, G, H: ban chỉ huy, công tác tạm và dự phòng",
+   "Ngân sách theo tháng: tiến độ, dòng tiền và kịch bản xấu",
+   "Giữ ngân sách: theo dõi thực chi, dự báo và điều chỉnh"
+  ]
+ },
+ "G31": {
+  "name": "Gói 31 – Chi phí công tác tạm",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-27T07:00:00+07:00",
+  "items": [
+   "G31"
+  ],
+  "lessons": [
+   "Khung ngân sách công tác tạm: cây mã công việc và bảy cột",
+   "Văn phòng ban chỉ huy và văn phòng tư vấn",
+   "Kho bãi, lán trại, nhà nghỉ ca, vệ sinh, cổng và hàng rào",
+   "Điện và nước tạm phục vụ thi công",
+   "Cơ khí an toàn, hình ảnh công trường và giàn giáo bao che",
+   "Công nhật: tính người, ngày theo tháng và kiểm soát thực tế",
+   "Cẩu thùng, thiết bị phục vụ và các dịch vụ theo tháng",
+   "Giá tham khảo, tháo dỡ và thu hồi, giữ ngân sách suốt dự án"
+  ]
+ },
+ "G32": {
+  "name": "Gói 32 – Quản lý và đối soát hao hụt thép",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-27T07:00:00+07:00",
+  "items": [
+   "G32"
+  ],
+  "lessons": [
+   "Hao hụt thép là gì và vì sao nó quyết định hiệu quả công trình",
+   "Sổ kho thép, đơn trọng và cái cân",
+   "Năm loại phiếu: nhập, xuất, chuyển giữa đội, hoàn kho, thanh lý",
+   "Thép phi tiêu chuẩn, thép tận dụng, thép cuộn và thép vụn",
+   "Thép biện pháp: duyệt trước, tách khỏi hao hụt",
+   "Tổ hợp cắt và bản vẽ gia công: giảm hao hụt trước khi bật máy",
+   "Năm lỗ thủng ngoài bãi gia công: bó thiếu cây, trộm cắp, vùi lấp, khối lượng sai, đặt hàng lệch",
+   "Đối soát hao hụt với từng đội: công thức và bảng tính",
+   "Điều chỉnh, làm rõ, trừ tiền, và mở rộng sang bê tông"
+  ]
+ },
+ "G33": {
+  "name": "Gói 33 – Theo dõi và đánh giá nhà thầu phụ tại công trường",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G33"
+  ],
+  "lessons": [
+   "Vì sao phải có chỉ tiêu: ba loại đối tác, ba thời điểm đánh giá",
+   "Mười tiêu chí và mốc điểm từ 1 đến 4",
+   "Trọng số theo loại đối tác và cách gộp điểm của hai người chấm",
+   "Chỉ tiêu theo dõi hằng tuần tại công trường: bằng chứng cho từng điểm số",
+   "Xếp loại A, B, C, D: họp đánh giá và phản hồi cho thầu phụ",
+   "Dùng kết quả đánh giá: chia việc, đặt điều kiện, chọn đội cho dự án sau"
+  ]
+ },
+ "G34": {
+  "name": "Gói 34 – Quy trình quản lý đầu tư xây dựng nhìn từ chủ đầu tư",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G34"
+  ],
+  "lessons": [
+   "Bản đồ 14 bước của một dự án và ai quyết định ở từng bước",
+   "Từ nhu cầu đầu tư đến bản vẽ sơ bộ, khái toán và phiếu yêu cầu kỹ thuật",
+   "Khảo sát năng lực và phân cấp nhà thầu",
+   "Chào thầu: so sánh kỹ thuật song song với đàm phán giá",
+   "Điều khoản thương mại, điều khoản kỹ thuật và ranh giới phạm vi trong hợp đồng",
+   "Chuẩn bị và kiểm soát thi công: tiến độ, khối lượng, thiết bị, phiếu không phù hợp",
+   "Ba cấp nghiệm thu: công việc, giai đoạn, hoàn thành",
+   "Hồ sơ thanh toán, quyết toán: bốn nhóm hồ sơ, thời gian kiểm và cách xử lý khi khai sai khối lượng",
+   "Phát sinh, bảo hành, xác nhận hoàn thành và thanh toán tiền bảo hành"
+  ]
+ },
+ "G35": {
+  "name": "Gói 35 – Vận thăng: từ chọn máy đến tháo dỡ",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-24T07:00:00+07:00",
+  "items": [
+   "G35"
+  ],
+  "lessons": [
+   "Các loại vận thăng, cấu tạo, đọc catalogue và bảng tải",
+   "Tính số lồng cần thiết theo lượt người, vật tư và giờ cao điểm",
+   "Chọn vị trí: mặt bằng, cửa tầng, quan hệ với cẩu tháp, gangform và đường xe",
+   "Cộng tải trọng xuống chân máy và hệ số động, ví dụ tính từng dòng",
+   "Tính móng: áp lực đất, chọc thủng, cốt thép, độ lún",
+   "Đặt vận thăng trên sàn tầng hầm: kiểm tra sàn và quyết định chống phụ",
+   "Giằng vào dầm, sàn: khoảng cách giằng, lực giằng, kiểm tra bu lông và cấu kiện",
+   "Lắp dựng, nối thân, thử rơi, kiểm định và tháo dỡ",
+   "Vận hành và bảo dưỡng: kiểm tra hằng ngày, định kỳ theo giờ máy, sự cố thường gặp"
+  ]
+ },
+ "G36": {
+  "name": "Gói 36 – Dự trù chi phí thiết bị",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-27T07:00:00+07:00",
+  "items": [
+   "G36"
+  ],
+  "lessons": [
+   "Khung dự trù: ba nhóm thiết bị và sáu cột chi phí",
+   "Lấy số tháng dùng từ tiến độ: ngày cấp, ngày trả và những tháng hay bị quên",
+   "Thiết bị nâng hạ: cẩu tháp, vận thăng, xe cẩu, cần bơm, sàn tiếp liệu, gondola",
+   "Cốp pha, giàn giáo: số bộ, số lần luân chuyển, hệ số hao hụt và hệ số không đồng thời",
+   "Phân tích đơn giá 1 m² cốp pha theo chiều cao chống và số lần dùng",
+   "Dự trù cho công trình công nghiệp: đi từ khối lượng từng cấu kiện ra trọng lượng thiết bị",
+   "Thuê hay mua: tìm điểm hòa vốn",
+   "Theo dõi khi thi công: ngân sách, thực chi, phần còn lại và cách báo sớm khi vượt"
+  ]
+ },
+ "G37": {
+  "name": "Gói 37 – Gangform: cốp pha tấm lớn mặt ngoài nhà cao tầng",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-24T07:00:00+07:00",
+  "items": [
+   "G37"
+  ],
+  "lessons": [
+   "Gangform gồm những gì, khi nào nên dùng, phối hợp với cốp pha nhôm bên trong",
+   "Chia tấm trên mặt bằng: khối lượng tấm, sức cẩu, góc và khe tiếp giáp",
+   "Đọc bản vẽ chế tạo: tôn mặt, xương, móc cẩu, sàn thao tác, lỗ neo",
+   "Kiểm tra tại xưởng: sáu bảng kiểm và yêu cầu đường hàn",
+   "Tính tải trọng: hoạt tải sàn thao tác, gió khi làm việc và gió bão",
+   "Kiểm khung, chuyển vị và bu lông neo trong bê tông còn non",
+   "Trình tự lắp, chỉnh, đổ bê tông, tháo và nâng lên tầng trên",
+   "An toàn khi nâng, chuẩn bị trước bão và checklist nghiệm thu từng tầng",
+   "Các sự cố nguy hiểm dễ xảy ra: đứt bu lông neo, rơi tấm khi nâng, nhiễm điện, vật rơi"
+  ]
+ },
+ "G38": {
+  "name": "Gói 38 – Cọc khoan nhồi chuyên sâu",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-22T07:00:00+07:00",
+  "items": [
+   "G38"
+  ],
+  "lessons": [
+   "Đọc bộ biện pháp cọc: loại cọc, địa tầng, thiết bị và chọn phương pháp khoan",
+   "Mặt bằng thi công: đường cẩu, bãi lồng thép, trạm dung dịch, bể lắng, đường xe bê tông",
+   "Chia giai đoạn, thứ tự khoan cho hai máy và cách tránh ảnh hưởng tới cọc mới đổ",
+   "Định vị, hạ ống vách và kiểm tra tim cọc",
+   "Khoan tuần hoàn ngược và dung dịch polymer: chỉ số phải đo, đo lúc nào, xử lý ra sao",
+   "Lồng thép: chế tạo, tính cáp và móc cẩu, kiểm mối hàn thanh treo, nối lồng",
+   "Làm sạch đáy bằng khí nén, đổ bê tông, rút ống vách, lấp đầu cọc",
+   "Năng suất một cọc, tiến độ cả bãi cọc và các sự cố chất lượng hay gặp",
+   "Các sự cố nguy hiểm mất an toàn trong thi công cọc khoan nhồi"
+  ]
+ },
+ "G39": {
+  "name": "Gói 39 – Đọc hồ sơ địa chất",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-22T07:00:00+07:00",
+  "items": [
+   "G39"
+  ],
+  "lessons": [
+   "Báo cáo địa chất gồm những gì và đọc theo thứ tự nào",
+   "Hình trụ hố khoan và mặt cắt: chỗ nào là số đo, chỗ nào là suy đoán",
+   "Chỉ tiêu vật lý của đất và ý nghĩa của chúng trên công trường",
+   "Thí nghiệm xuyên tiêu chuẩn và cắt cánh: đọc biểu đồ, nhận ra số bất thường",
+   "Thí nghiệm trong phòng: cắt trực tiếp, nén cố kết, nén ba trục",
+   "Đá: tỷ lệ thu hồi lõi, RQD, cường độ, hóa mềm và cách chọn cao độ mũi cọc",
+   "Nước ngầm và hệ số thấm: dùng thế nào cho đào hố và hạ nước",
+   "So hai báo cáo cùng một khu đất: vì sao khác, tin số nào, khi nào khoan thêm"
+  ]
+ },
+ "G40": {
+  "name": "Gói 40 – Làm việc với nhà thầu phụ, tổ đội",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G40"
+  ],
+  "lessons": [
+   "Phân biệt nhà thầu phụ, đội thi công, nhóm khoán, nhà cung cấp và bốn mô hình tổ chức lực lượng",
+   "Chọn đội: bốn bước và cách khảo sát năng lực thật",
+   "Kế hoạch ký hợp đồng và luồng duyệt để không chậm ngày vào công trường",
+   "Giao việc và kiểm soát an toàn, tiến độ, chất lượng tại hiện trường",
+   "Tài chính của tổ đội: xác nhận khối lượng, lịch thanh toán tháng và dấu hiệu đội sắp hụt tiền",
+   "Đội kêu đúng, đội kêu sai: cách kiểm chứng và giải quyết vướng mắc",
+   "Huy động thêm quân, giữ quân dịp Tết và phương án thay đội",
+   "Vai trò của giám sát chính và sáu tình huống thực hành"
+  ]
+ },
+ "G41": {
+  "name": "Gói 41 – Hệ thống hồ sơ lưu trữ",
+  "price": 299000,
+  "giaMo": 199000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G41"
+  ],
+  "lessons": [
+   "Vì sao phải dựng hệ thống hồ sơ trước khi khởi công",
+   "Cây thư mục bảy nhóm, bốn cấp và người chịu trách nhiệm",
+   "Quy tắc đặt tên, đánh mã và quản lý phiên bản bản vẽ",
+   "Hồ sơ với chủ đầu tư, tư vấn: sổ theo dõi trình duyệt, công văn, chỉ thị",
+   "Hồ sơ hợp đồng, nhân sự, an toàn, thiết bị, chất lượng, tiến độ",
+   "Phân quyền, sao lưu, kiểm tra định kỳ và bàn giao khi kết thúc"
+  ]
+ },
+ "G42": {
+  "name": "Gói 42 – Chỉ huy phó văn phòng",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G42"
+  ],
+  "lessons": [
+   "Chỉ huy phó văn phòng làm gì: bản đồ công việc và bảng phân vai",
+   "Tài chính: ngân sách, thanh toán tháng, phát sinh, gia hạn, thu hồi công nợ",
+   "Bản vẽ, biện pháp và chất lượng",
+   "Thiết bị, an toàn, phần mềm, lưu trữ: văn phòng là trung tâm thông tin",
+   "Xây dựng đội văn phòng: năm bước phát triển người và kiểm tra nội bộ",
+   "Lộ trình từ kỹ sư văn phòng lên chỉ huy phó"
+  ]
+ },
+ "COMBO17": {
+  "name": "Combo 17 gói đợt 4 và 5 (Gói 26–42)",
+  "price": 3990000,
+  "mo": "2027-01-29T07:00:00+07:00",
+  "items": [
+   "G26",
+   "G27",
+   "G28",
+   "G29",
+   "G30",
+   "G31",
+   "G32",
+   "G33",
+   "G34",
+   "G35",
+   "G36",
+   "G37",
+   "G38",
+   "G39",
+   "G40",
+   "G41",
+   "G42"
   ]
  },
  "XV": {

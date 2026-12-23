@@ -269,6 +269,8 @@ GROUPS = [
     ('Combo Tân kỹ sư: cho người mới ra trường', ['G17', 'G18', 'G19']),
     ('Gói nghề và chuyên sâu', ['G7', 'G8', 'G9', 'G10', 'G11', 'G12', 'G13', 'G14', 'G15', 'G16']),
     ('Gói chuyên đề nâng cao', ['G20', 'G21', 'G22', 'G23', 'G24', 'G25']),
+    ('Kết cấu, thiết bị và công trình đặc biệt', ['G26', 'G27', 'G28', 'G29', 'G35', 'G37', 'G38', 'G39']),
+    ('Chi phí, quản lý và hồ sơ', ['G30', 'G31', 'G32', 'G33', 'G34', 'G36', 'G40', 'G41', 'G42']),
     ('Đi làm', ['XV']),
 ]
 
@@ -381,7 +383,7 @@ def build_goi(P):
     sections = ''
     for title, codes in GROUPS:
         sections += f'<h2>{e(title)}</h2><div class="cards">' + ''.join(goi_card(P[c]) for c in codes) + '</div>'
-    combos = [P[c] for c in ['FULL', 'COMBO3', 'COMBO10', 'FULL16', 'HV', 'SOTAY', 'STHV', 'STXV'] if c in P]
+    combos = [P[c] for c in ['FULL', 'COMBO3', 'COMBO10', 'COMBO17', 'FULL16', 'HV', 'SOTAY', 'STHV', 'STXV'] if c in P]
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
     body = f'''<section class="wrap">
 <h1>Các gói học</h1>
@@ -473,7 +475,7 @@ def build_static_pages(P, arts):
 <section class="wrap"><h2>Bài mới</h2><div class="cards">{"".join(article_card(a) for a in latest)}</div>
 <p><a href="/bai-viet/">Xem tất cả bài viết ›</a></p></section>
 <section class="wrap"><h2>Công cụ tính miễn phí</h2><div class="cards">{tools}</div></section>
-<section class="wrap"><h2>Gói học nổi bật</h2><div class="cards">{feat}</div><p><a href="/goi/">Xem cả 26 gói ›</a></p></section>
+<section class="wrap"><h2>Gói học nổi bật</h2><div class="cards">{feat}</div><p><a href="/goi/">Xem cả 43 gói ›</a></p></section>
 <section class="wrap">{gift_box("trang-chu")}</section>
 <section class="wrap why"><h2>Vì sao học ở Site Note CC</h2><div class="cards">
 <div class="card"><b>Thực tế, không lý thuyết suông</b><span class="sub">Nội dung đi từ việc thật ở công trường: biện pháp, số liệu, biểu mẫu, lỗi hay gặp.</span></div>
