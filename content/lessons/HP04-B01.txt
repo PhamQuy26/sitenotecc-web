@@ -11,7 +11,7 @@ sub: Sai một li ở móng, đi một dặm ở mái
 
 ## quote
 icon: tape 100
-text: Lệch mỗi tầng vài milimét, lên tầng hai mươi lệch cả gang tay
+text: Lệch mỗi tầng vài milimét, đến tầng 20 lệch gần 5 cm
 sub: Sai số không tự mất đi, nó cộng dồn
 > Có một tòa nhà, đội trắc đạc mỗi tầng chỉ dẫn trục từ tầng ngay bên dưới lên, không kiểm tra lại với lưới gốc.
 > Mỗi tầng lệch một chút, vài milimét, không ai để ý. Đến tầng hai mươi, vách thang máy lệch so với tầng trệt gần năm centimét. Nhà thầu thang máy không lắp được ray, phải xử lý rất tốn kém.
