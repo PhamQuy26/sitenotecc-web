@@ -28,7 +28,7 @@
 
     if (kiem || navigator.webdriver || /bot|crawl|spider|headless|lighthouse/i.test(u) || location.hostname !== 'sitenotecc.com') return;
     var url = SHOP + '?dem=1&t=' + encodeURIComponent(location.pathname) + '&n=' + encodeURIComponent(ng) +
-      '&c=' + encodeURIComponent(src || ref) + '&m=' + (moi ? 1 : 0) + '&d=' + (/Mobi|Android/i.test(u) ? 1 : 0);
+      '&ct=' + encodeURIComponent(src || ref) + '&m=' + (moi ? 1 : 0) + '&d=' + (/Mobi|Android/i.test(u) ? 1 : 0);
     fetch(url, { mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(function () {});
   } catch (e) {}
 })();
