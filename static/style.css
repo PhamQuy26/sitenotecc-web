@@ -124,3 +124,5 @@ footer .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr
 footer a{color:#fff}
 footer b{color:#fff}
 footer .copy{display:block;margin-top:16px;color:#8fa3ba}
+.clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.clips video{width:100%;aspect-ratio:9/16;border-radius:12px;background:#132747;display:block}

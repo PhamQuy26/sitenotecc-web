@@ -1,0 +1,74 @@
+{
+  "bat": true,
+  "mo": "2027-01-10T07:00:00+07:00",
+  "clip": [
+    [
+      "Bóc bê tông một tầng nhà: 3 lỗi làm thừa 13%",
+      "cam-tay-1"
+    ],
+    [
+      "Cột cao 3600, sao ván khuôn chỉ tính 3480?",
+      "cam-tay-2"
+    ],
+    [
+      "Lập tiến độ phần móng chỉ với 3 cột",
+      "cam-tay-3"
+    ],
+    [
+      "Thép chậm 3 ngày, móng chậm mấy ngày?",
+      "cam-tay-4"
+    ]
+  ],
+  "goi": [
+    {
+      "ma": "C2",
+      "ten": "Khối lượng và thanh toán",
+      "video": 7,
+      "phut": 35,
+      "ly_thuyet": "G2",
+      "gia_mo": 499000,
+      "gia": 699000,
+      "lam_duoc": [
+        "Tự bóc bê tông, cốp pha, cốt thép của một tầng",
+        "Lập hồ sơ thanh toán một kỳ",
+        "Tính bill tổ đội",
+        "Đối chiếu bê tông, thép giữa bản vẽ và thực tế",
+        "Tính giá một phát sinh"
+      ],
+      "kem": "2 tài liệu PDF, bản vẽ ví dụ, 2 bộ Excel: một bộ trống để tự làm, một bộ đã điền để so lại."
+    },
+    {
+      "ma": "C15",
+      "ten": "Tiến độ trên MS Project",
+      "video": 3,
+      "phut": 30,
+      "ly_thuyet": "G15",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập tiến độ 51 dòng từ một file trống",
+        "Lưu kế hoạch gốc, cập nhật 2 kỳ",
+        "Đọc ngày bàn giao dự báo và thử phương án lấy lại tiến độ",
+        "Viết báo cáo tuần"
+      ],
+      "kem": "2 tài liệu PDF, tệp tiến độ XML mở bằng Microsoft Project, biểu mẫu Excel.",
+      "luu_y": "Bạn cần có sẵn Microsoft Project trên máy tính; gói không kèm phần mềm."
+    },
+    {
+      "ma": "C13",
+      "ten": "Ngân sách và kiểm soát chi phí",
+      "video": 8,
+      "phut": 36,
+      "ly_thuyet": "G13",
+      "gia_mo": 999000,
+      "gia": 1199000,
+      "lam_duoc": [
+        "Lập ngân sách công trình, tính giá của một tháng chậm",
+        "Đặt thép theo lũy kế, lập lịch mua sắm",
+        "Thanh toán đội, theo dõi tạm ứng",
+        "Dự báo lợi nhuận, xử lý phát sinh"
+      ],
+      "kem": "Tài liệu PDF, Excel 16 trang tính: bản trống và bản đã điền."
+    }
+  ]
+}
