@@ -126,3 +126,8 @@ footer b{color:#fff}
 footer .copy{display:block;margin-top:16px;color:#8fa3ba}
 .clips{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
 .clips video{width:100%;aspect-ratio:9/16;border-radius:12px;background:#132747;display:block}
+.card.game{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:18px;align-items:center}
+.card.game img{width:100%;height:auto;border-radius:10px;display:block}
+@media(max-width:760px){.card.game{grid-template-columns:1fr}}
+.card.game b,.card.game .sub{display:block}
+.card.game b{font-size:1.2rem;margin-bottom:4px}
