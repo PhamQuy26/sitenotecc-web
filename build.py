@@ -276,9 +276,15 @@ GROUPS = [
     ('Đi làm', ['XV']),
 ]
 
+# Hai nhóm gói (anh chốt 26/12/2026): gói mã G… và XV là "Lý thuyết", gói mã C… là "Cầm tay chỉ việc".
+# Công tắc: content/nhom-goi.json, "bat": true. Khi tắt, hoặc chưa có gói C nào, trang không đổi gì.
+# "cam_tay": danh sách [tiêu đề nhóm con, [mã gói]], mã phải có trong products.json và ảnh xem thử static/xem-thu/<mã>-0N.jpg.
+NHOM = json.load(open(os.path.join(ROOT, 'content', 'nhom-goi.json'), encoding='utf-8'))
+NHOM_C = [(t, codes) for t, codes in NHOM['cam_tay'] if codes] if NHOM['bat'] else []
+
 
 def short_name(p):
-    return re.sub(r'^Gói \d+ – ', '', p['name'])
+    return re.sub(r'^Gói C?\d+ – ', '', p['name'])
 
 
 def goi_path(p):
@@ -377,14 +383,17 @@ def article_card(a):
 def goi_card(p):
     n = len(p.get('lessons') or [])
     return (f'<a class="card goi" href="{goi_path(p)}"><img src="/static/xem-thu/{p["code"]}-01.jpg" alt="" loading="lazy">'
-            f'<div><span class="kick">{"Gói " + p["code"][1:] if p["code"].startswith("G") else "Gói Xin việc"}'
+            f'<div><span class="kick">{"Gói Xin việc" if p["code"] == "XV" else "Cầm tay chỉ việc" if p["code"].startswith("C") else "Gói " + p["code"][1:]}'
             f'{" · " + str(n) + " bài" if n else ""}</span><b>{e(short_name(p))}</b>{status_html(p)}</div></a>')
 
 
 def build_goi(P):
-    sections = ''
-    for title, codes in GROUPS:
-        sections += f'<h2>{e(title)}</h2><div class="cards">' + ''.join(goi_card(P[c]) for c in codes) + '</div>'
+    def khoi(groups, h):
+        return ''.join(f'<{h}>{e(title)}</{h}><div class="cards">' + ''.join(goi_card(P[c]) for c in codes) + '</div>'
+                       for title, codes in groups)
+    sections = khoi(GROUPS, 'h2') if not NHOM_C else (
+        f'<h2 id="cam-tay">{e(NHOM["ten_cam_tay"])}</h2><p>{e(NHOM["mo_ta_cam_tay"])}</p>' + khoi(NHOM_C, 'h3') +
+        f'<h2 id="ly-thuyet">{e(NHOM["ten_ly_thuyet"])}</h2><p>{e(NHOM["mo_ta_ly_thuyet"])}</p>' + khoi(GROUPS, 'h3'))
     combos = [P[c] for c in ['FULL', 'COMBO3', 'COMBO10', 'COMBO17', 'FULL16', 'HV', 'SOTAY', 'STHV', 'STXV'] if c in P]
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
     body = f'''<section class="wrap">
@@ -399,7 +408,7 @@ def build_goi(P):
 </section>'''
     page('/goi/', 'Các gói học cho kỹ sư xây dựng', 'Gói video, ebook và biểu mẫu Excel cho kỹ sư hiện trường: hồ sơ nghiệm thu, khối lượng, tiến độ, biện pháp thi công, an toàn, BIM, đấu thầu, AI.', body)
 
-    for title, codes in GROUPS:
+    for title, codes in NHOM_C + GROUPS:
         for c in codes:
             p = P[c]
             lessons = ''.join(f'<li>{e(x)}</li>' for x in p.get('lessons') or [])
