@@ -15,7 +15,8 @@ VN = timezone(timedelta(hours=7))
 NOW = datetime.now(VN)
 PREVIEW = '--preview' in sys.argv
 
-SHOP = 'https://script.google.com/macros/s/AKfycbyliWlcDRLfeXxYPNK1Sm4p81Dbu2sky34iD8-AdiM23XrvZHSrToqMuSLrhrxR1O3jvA/exec'
+SHOP = '/dang-ky/'  # trang đăng ký trên chính sitenotecc.com
+MAY_CHU = 'https://script.google.com/macros/s/AKfycbyliWlcDRLfeXxYPNK1Sm4p81Dbu2sky34iD8-AdiM23XrvZHSrToqMuSLrhrxR1O3jvA/exec'
 FB = 'https://www.facebook.com/profile.php?id=61597671902713'
 YT = 'https://www.youtube.com/channel/UCauI-uJtUb3J-vColF3mBog'
 TT = 'https://www.tiktok.com/@site.note.cc'
@@ -83,7 +84,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
 <link rel="stylesheet" href="/static/style.css?v=2">
-<script src="/static/dem.js?v=2" defer></script>
+<script src="/static/dem.js?v=3" defer></script>
 {ld}{extra_head}
 </head>
 <body>
@@ -545,6 +546,11 @@ def main():
         shutil.rmtree(OUT)
     os.makedirs(OUT)
     shutil.copytree(os.path.join(ROOT, 'static'), os.path.join(OUT, 'static'))
+    with open(os.path.join(ROOT, 'tools', 'dang-ky.html'), encoding='utf-8') as f:
+        dk = f.read().replace('@@SHOP@@', MAY_CHU)
+    os.makedirs(os.path.join(OUT, 'dang-ky'))
+    with open(os.path.join(OUT, 'dang-ky', 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(dk)
     rootdir = os.path.join(ROOT, 'root')  # file xác minh Google Search Console, chép thẳng vào gốc trang
     for fn in os.listdir(rootdir):
         shutil.copy(os.path.join(rootdir, fn), OUT)

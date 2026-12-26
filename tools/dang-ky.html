@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Đăng ký học | Site Note CC</title>
+<meta name="description" content="Chọn gói, điền thông tin và quét mã QR để học cùng Site Note CC.">
+<link rel="canonical" href="https://sitenotecc.com/dang-ky/">
+<link rel="icon" href="/static/favicon.png">
+<style>
+body{margin:0;font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;background:#13294b;color:#fff}
+.b{max-width:560px;margin:0 auto;padding:22vh 20px 40px}
+.l{font-weight:800;font-size:22px;margin-bottom:12px}.l span{color:#f28c28}
+button{border:0;border-radius:10px;background:#f28c28;color:#fff;font:600 16px/1 inherit;font-family:inherit;padding:0 20px;min-height:48px;cursor:pointer}
+a{color:#f5c400}[hidden]{display:none}
+</style>
+</head>
+<body>
+<div class="b"><div class="l">SITE NOTE <span>•</span> CC</div>
+<p id="cho" role="status">Đang mở trang đăng ký…</p>
+<div id="loi" hidden><p>Chưa mở được trang đăng ký. Bạn kiểm tra mạng rồi thử lại nhé.</p><button type="button" id="lai">Thử lại</button></div>
+<noscript><p>Trang này cần bật JavaScript để đăng ký.</p></noscript>
+<p><a href="/">Về trang chủ</a></p></div>
+<script>
+// Trang đăng ký chạy trên sitenotecc.com; máy chủ Apps Script chỉ được gọi ở phía sau, không kèm đăng nhập Google,
+// nên khách có nhiều tài khoản Google vẫn mua được.
+(function () {
+  function cau() {
+    var API = '@@SHOP@@?api=1';
+    window.goiSN = function (f, a) {
+      return fetch(API, { method: 'POST', credentials: 'omit', body: JSON.stringify({ f: f, a: a }) })
+        .then(function (r) { return r.json(); })
+        .catch(function () { throw new Error('Mạng chập chờn, bạn thử lại nhé.'); })
+        .then(function (d) { if (!d.ok) throw new Error(d.e); return d.r; });
+    };
+    var ten = ['createOrder', 'checkOrder', 'guiHoi', 'demBan', 'dangKyQua', 'dangKyTang', 'guiGopY', 'guiTuVan', 'guiTraLoi'];
+    window.google = { script: { get run() {
+      var s, l, o = { withSuccessHandler: function (x) { s = x; return o; }, withFailureHandler: function (x) { l = x; return o; } };
+      ten.forEach(function (n) { o[n] = function (a) { goiSN(n, a).then(function (r) { if (s) s(r); }, function (e) { if (l) l(e); }); }; });
+      return o;
+    } } };
+  }
+  cau();
+  var q = {}, u = new URLSearchParams(location.search);
+  u.forEach(function (v, k) { q[k] = v; });
+  try { if (!q.ng && !q.src) q.ng = sessionStorage.getItem('ng') || ''; } catch (e) {}
+  try { if (localStorage.getItem('kiem') === '1') q.kiem = '1'; } catch (e) {}
+  if (!q.ng && !q.src && q.fbclid) q.src = 'facebook';
+  function mo() {
+    document.getElementById('cho').hidden = false; document.getElementById('loi').hidden = true;
+    goiSN('trang', q).then(function (r) {
+      var dau = '<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/static/favicon.png"><script>(' + cau + ')()</scr' + 'ipt>';
+      var h = r.html.replace(/<head>/i, function (m) { return m + dau; });
+      document.open(); document.write(h); document.close();
+      if (r.title) document.title = r.title;
+    }).catch(function () { document.getElementById('cho').hidden = true; document.getElementById('loi').hidden = false; });
+  }
+  document.getElementById('lai').addEventListener('click', mo);
+  mo();
+})();
+</script>
+</body>
+</html>

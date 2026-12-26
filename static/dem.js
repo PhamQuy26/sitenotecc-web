@@ -21,11 +21,6 @@
     var ng = cu || (src && (doan(src) || src)) || doan(ref) || ung || (ref ? 'Trang khác' : 'Gõ thẳng');
     if (S) S.setItem('ng', ng);
 
-    // Giữ nguồn khách khi bấm sang trang bán
-    [].forEach.call(document.querySelectorAll('a[href^="' + SHOP + '"]'), function (a) {
-      a.href += (a.href.indexOf('?') < 0 ? '?' : '&') + (kiem ? 'kiem=1' : 'ng=' + encodeURIComponent(ng));
-    });
-
     if (kiem || navigator.webdriver || /bot|crawl|spider|headless|lighthouse/i.test(u) || location.hostname !== 'sitenotecc.com') return;
     var url = SHOP + '?dem=1&t=' + encodeURIComponent(location.pathname) + '&n=' + encodeURIComponent(ng) +
       '&ct=' + encodeURIComponent(src || ref) + '&m=' + (moi ? 1 : 0) + '&d=' + (/Mobi|Android/i.test(u) ? 1 : 0);
