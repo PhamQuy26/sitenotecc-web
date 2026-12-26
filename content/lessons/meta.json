@@ -50,61 +50,61 @@
  "HP04-B01": {
   "hook": "LỆCH MỖI TẦNG VÀI MILIMÉT, ĐẾN TẦNG 20 LỆCH GẦN 5 CM",
   "story": "Có một tòa nhà, đội trắc đạc mỗi tầng chỉ dẫn trục từ tầng ngay bên dưới lên, không kiểm tra lại với lưới gốc. Mỗi tầng lệch một chút, vài milimét, không ai để ý. Đến tầng hai mươi, vách thang máy lệch so với tầng trệt gần năm centimét. Nhà thầu thang máy không lắp được ray, phải xử lý rất tốn kém. Sai số trong trắc đạc không tự mất đi. Nếu em không chủ động khép lưới, nó sẽ cộng dồn lên từng tầng.",
-  "youtube": "1cGAaxnLSCs",
+  "youtube": "HgBP3rKsOZc",
   "date": "2026-12-27"
  },
  "HP05-B01": {
   "hook": "CỌC ĐẠT LỰC ÉP, NHƯNG DỪNG Ở LỚP KẸP",
   "story": "Chị kể em nghe. Một dự án ép cọc, nhiều cọc đạt lực ép dừng khi mới xuống được hai phần ba chiều dài dự kiến. Đội ép mừng vì nhanh, đề nghị cắt cọc. Bạn giám sát trẻ mở hồ sơ địa chất ra xem, thấy ở độ sâu đó có một lớp cát kẹp mỏng, rất chặt, bên dưới lại là lớp sét dẻo mềm. Cọc dừng trên lớp kẹp sẽ đạt lực lúc ép, nhưng về lâu dài có thể lún vì lớp yếu bên dưới. Bạn ấy báo thiết kế, và thiết kế yêu cầu xử lý để cọc xuống tới lớp mũi đúng. Một bạn giám sát không đọc địa chất sẽ không bao giờ nhận ra điều này.",
-  "youtube": "R2zP22dpXIk",
+  "youtube": "yofBatPdADk",
   "date": "2026-12-28"
  },
  "HP06-B01": {
   "hook": "ĐÀO VƯỢT CAO ĐỘ GIAI ĐOẠN KHI CHƯA LẮP CHỐNG",
   "story": "Có một dự án hầm ba tầng, biện pháp quy định đào đến cao độ giai đoạn một thì dừng, lắp tầng chống thứ nhất, rồi mới đào tiếp. Đội đào thấy đất dễ, đào luôn thêm gần hai mét cho kịp tiến độ, trong khi thép hình làm chống chưa về đủ. Quan trắc báo chuyển vị tường vây tăng nhanh, mặt đường bên ngoài xuất hiện vết nứt. Phải lấp đất trở lại để cân bằng, mất thêm hơn một tuần. Bạn giám sát khu vực đó không đọc kỹ biện pháp, nên không biết đó là một điểm dừng bắt buộc.",
-  "youtube": "QvBKtDAI3t0",
+  "youtube": "7dJULzjAbLM",
   "date": "2026-12-30"
  },
  "HP07-B01": {
   "hook": "THÉP THỪA ĐẦY BÃI, BAN CHỈ HUY LỖ PHẦN THÉP",
   "story": "Một dự án, khi quyết toán phần thép với tổ đội, ban chỉ huy phát hiện hao hụt vượt định mức gần gấp đôi. Đi kiểm tra bãi gia công mới thấy: thép đầu mẩu chất thành đống, vì đội cắt không theo bảng tối ưu. Một số bó thép đặt hàng quá sớm, nằm bãi mấy tháng, gỉ phải loại bỏ. Không có một lỗi lớn nào, chỉ là nhiều lỗi nhỏ cộng lại. Người giám sát hiểu trọn vòng đời cây thép sẽ chặn được những lỗi nhỏ đó.",
-  "youtube": "QYTqj9wfS9k",
+  "youtube": "VJHYaG4gHSY",
   "date": "2026-12-31"
  },
  "HP08-B01": {
   "hook": "CẨU THÁP PHỤC VỤ AI GỌI TRƯỚC",
   "story": "Có một dự án đặt mục tiêu năm ngày một sàn, nhưng thực tế toàn bảy, tám ngày. Nguyên nhân chính không phải thiếu thợ, mà là cẩu tháp. Tổ thép gọi, tổ cốp pha gọi, tổ điện gọi, cẩu phục vụ ai gọi trước. Kết quả là ai cũng phải chờ. Khi ban chỉ huy lập lịch cẩu theo giờ cho từng tổ, và dùng sàn tiếp liệu để giảm số lần cẩu, chu kỳ rút về sáu ngày chỉ sau hai tuần. Giờ cẩu là tài nguyên hiếm nhất của công trường cao tầng.",
-  "youtube": "C-DgfGi56AM",
+  "youtube": "Q4eYStRId54",
   "date": "2027-01-02"
  },
  "HP09-B01": {
   "hook": "LÁT GẠCH CẢ TẦNG TRƯỚC KHI CHỦ ĐẦU TƯ DUYỆT MẪU",
   "story": "Có một dự án căn hộ, để kịp tiến độ, tổ ốp lát được cho lát gạch cả một tầng trong khi phòng mẫu chưa được chủ đầu tư chốt. Khi chủ đầu tư xem, họ không đồng ý màu ron và cách chia gạch ở cửa vệ sinh. Cả tầng phải cạy lên lát lại. Ở phần hoàn thiện, cái đẹp là thứ chủ đầu tư quyết định, và phòng mẫu là nơi họ quyết định. Làm đại trà trước khi mẫu được duyệt là đánh bạc với tiền của công ty.",
-  "youtube": "WoEZzfqGWbg",
+  "youtube": "CBCixqkhOq0",
   "date": "2027-01-03"
  },
  "HP10-B01": {
   "hook": "CÙNG MỘT LỖI, LẶP LẠI MƯỜI TẦNG",
   "story": "Có một dự án, tầng nào cũng bị lỗi lớp bê tông bảo vệ cốt thép không đủ ở mép sàn. Tầng nào cũng có phiếu không phù hợp, tầng nào cũng sửa, rồi đóng phiếu. Đến tầng thứ mười, có người hỏi: tại sao cứ lặp lại? Hóa ra con kê ở mép sàn bị đặt sai loại ngay từ đầu, mà không ai sửa quy trình. Sửa sản phẩm mười lần, không bằng sửa nguyên nhân một lần.",
-  "youtube": "EtZDvyNZmVw",
+  "youtube": "LIJ0sDIvFUo",
   "date": "2027-01-05"
  },
  "HP11-B01": {
   "hook": "TỔ ĐỘI ĐẾN, ĐỨNG CHỜ CẢ BUỔI SÁNG",
   "story": "Có một công trường, kế hoạch tuần ghi thứ hai buộc thép vách tầng tám. Sáng thứ hai, hai mươi thợ đến, nhưng thép chưa về, bản vẽ vách còn đang chờ sửa. Cả tổ đứng chờ đến trưa, rồi chuyển sang việc khác không có trong kế hoạch. Kế hoạch ấy không sai về thứ tự, nó chỉ thiếu một bước: kiểm tra ràng buộc trước khi giao việc.",
-  "youtube": "PUrsrCgbmkQ",
+  "youtube": "FbU5eH-1xmc",
   "date": "2027-01-06"
  },
  "HP12-B01": {
   "hook": "QUÊN MỘT ỐNG CHỜ, KHOAN CẮT CẢ DẦM",
   "story": "Có một công trường, đổ bê tông sàn xong mới phát hiện thiếu ống chờ cho đường ống thoát nước đi xuyên dầm. Muốn đi ống, phải khoan qua dầm. Khoan dầm là đụng vào kết cấu, phải xin ý kiến thiết kế, chờ gần hai tuần. Trong khi chỉ cần một ống nhựa đặt đúng chỗ trước khi đổ, mất năm phút. Phối hợp không tốt thì năm phút trở thành hai tuần.",
-  "youtube": "P-HbV4TvbSc",
+  "youtube": "qmlY9vp2-5g",
   "date": "2027-01-08"
  },
  "HP12-B05": {
   "hook": "CHỜ ĐƯỢC ĐỀ BẠT, NHIỀU NĂM ĐỨNG YÊN",
   "story": "Chị từng biết một kỹ sư rất giỏi kỹ thuật, làm giám sát năm, sáu năm. Anh ấy chờ được đề bạt, nhưng chưa từng làm khối lượng, chưa từng kèm ai, chưa từng đứng ra báo cáo với chủ đầu tư. Mỗi lần xét, hồ sơ đều thiếu một vài tiêu chí. Thăng tiến không tự đến theo thời gian. Nó đến khi em chủ động chuẩn bị đủ điều kiện.",
-  "youtube": "QhQyn9TKSpk",
+  "youtube": "EHzfA91UV9Y",
   "date": "2027-01-10"
  }
 }
