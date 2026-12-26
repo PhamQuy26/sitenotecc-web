@@ -198,7 +198,7 @@ $('f').addEventListener('submit',e=>{
 const SAP=<?!= JSON.stringify(sapMo) ?>;
 const gia=c=>{const p=P.find(x=>x.c===c);return p?vnd(price(p)):''};
 const dsBan=()=>'<ul>'+P.map(p=>`<li>${esc(p.n)}: <b>${vnd(price(p))}</b>${price(p)<p.p?` (giá niêm yết ${vnd(p.p)})`:''}</li>`).join('')+'</ul>';
-const dsSap=()=>SAP.length?'<ul>'+SAP.map(s=>`<li>${esc(s.ngay)}: ${esc(s.name)}, ${vnd(s.price)}</li>`).join('')+'</ul>':'<p>Hiện chưa có gói nào sắp mở.</p>';
+const dsSap=()=>{if(!SAP.length)return '<p>Hiện chưa có gói nào sắp mở.</p>';const g=SAP.filter(s=>s.t<Date.now()+16*864e5),l=g.length?g:SAP.slice(0,8),c=SAP.length-l.length;return '<ul>'+l.map(s=>`<li>${esc(s.ngay)}: ${esc(s.name)}, ${vnd(s.price)}</li>`).join('')+'</ul>'+(c?`<p style="margin-top:6px">Còn ${c} sản phẩm mở sau đó, đến ngày ${esc(SAP[SAP.length-1].ngay)}. <a href="https://sitenotecc.com/goi/" target="_blank" rel="noopener">Xem tất cả</a></p>`:'')};
 const HD=[
  {k:'mua',q:'Mua và thanh toán thế nào?',r:/(cach|lam sao|the nao|huong dan).*(mua|dang ky|thanh toan|tra tien)|thanh toan|chuyen khoan|tra tien|ma qr|momo|the tin dung/,
   a:()=>'<p>Bạn bấm chọn gói, điền họ tên, số điện thoại và Gmail, rồi bấm "Đăng ký và lấy mã QR". Trang hiện mã QR để chuyển khoản ngân hàng.</p><p>Chuyển đúng số tiền và giữ nguyên nội dung chuyển khoản. Tiền về thì trang tự xác nhận, thường dưới 1 phút.</p>'},
