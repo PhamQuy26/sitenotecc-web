@@ -533,7 +533,7 @@ def build_static_pages(P, arts):
 <h2>Thời hạn</h2><p>Video gói học xem được 12 tháng kể từ ngày mua. Ebook và biểu mẫu Excel tải về giữ mãi. Trước khi hết hạn 7 ngày, hệ thống gửi email nhắc.</p>
 <h2>Đổi, trả</h2><p>Gói học là sản phẩm số giao ngay, nên không hoàn tiền và không đổi gói. Mỗi gói đều cho xem thử 5 trang đầu ebook và đủ danh sách bài để em cân nhắc trước khi mua.</p>
 <h2>Bảo mật</h2><p>Site Note CC không bao giờ hỏi mật khẩu, mã OTP hay thông tin thẻ. Chỉ chuyển khoản theo mã QR hiện trên trang đăng ký.</p>
-<h2>Cần hỏi thêm</h2><p>Dùng <a href="{SHOP}?p=HOI">hộp hỏi đáp</a>: câu thường gặp có trả lời ngay, câu khác được trả lời qua email, thường trong 2 ngày.</p>
+<h2>Cần hỏi thêm</h2><p>Dùng <a href="{SHOP}?p=HOI">hộp hỏi đáp</a>: câu thường gặp có trả lời ngay, câu khác được trả lời qua email trong 24 giờ.</p>
 </section>''')
 
     page('/404.html', 'Không tìm thấy trang', 'Trang không tồn tại.',
