@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<base target="_top">
+<title>Site Note CC – Đăng ký học</title>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#13294b;--or:#f28c28;--y:#f5c400;--bg:light-dark(#ffffff,#0d1a30);--card:light-dark(#f3f6fa,#16284a);--ink:light-dark(#16202f,#eef2f8);--mut:light-dark(#566175,#a9b5c8);--line:light-dark(#d9e0ea,#2a3d60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+.demo{background:var(--y);color:#13294b;text-align:center;font-size:14px;font-weight:600;padding:6px 12px}
+header{background:var(--navy);color:#fff;background-image:linear-gradient(#ffffff10 1px,transparent 1px),linear-gradient(90deg,#ffffff10 1px,transparent 1px);background-size:28px 28px}
+.wrap{max-width:1100px;margin:0 auto;padding:0 18px}
+.top{display:flex;align-items:center;gap:12px;padding:14px 0}
+.top img{width:44px;height:44px;border-radius:10px}
+.top b{font-size:18px;letter-spacing:.5px}.top b span{color:var(--or)}
+.hero{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;padding:26px 0 40px;align-items:center}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:0 0 14px;font-weight:800}
+.hero p{font-size:17px;opacity:.92;margin:0 0 18px;max-width:34em}
+.facts{display:flex;flex-wrap:wrap;gap:10px}
+.facts div{background:#ffffff14;border:1px solid #ffffff30;border-radius:10px;padding:8px 12px;font-size:14px}
+.facts strong{display:block;font-size:20px;color:var(--y)}
+.price-box{background:#fff;color:#13294b;border-radius:16px;padding:20px;box-shadow:0 10px 30px #0004}
+.price-box h3{margin:0 0 4px;font-size:15px;color:#566175;font-weight:600}
+.price-box .big{font-size:40px;font-weight:800;color:var(--or);line-height:1.1}
+.price-box s{color:#8a93a3;margin-left:8px}
+.price-box ul{padding-left:18px;margin:12px 0;font-size:15px}
+.btn{display:inline-block;border:0;border-radius:10px;background:var(--or);color:#fff;font:600 16px/1 inherit;padding:14px 18px;min-height:44px;cursor:pointer;text-decoration:none;width:100%;text-align:center}
+.btn.alt{background:var(--navy)}.btn:focus-visible,input:focus-visible,.pk:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+section{padding:34px 0}
+h2{font-size:clamp(24px,3.5vw,32px);line-height:1.15;margin:0 0 6px}
+.sub{color:var(--mut);margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:14px}
+.pk{background:var(--card);border:2px solid transparent;border-radius:14px;padding:16px;cursor:pointer;text-align:left;color:inherit;font:inherit}
+.pk.sel{border-color:var(--or)}
+.pk h3{margin:0 0 6px;font-size:17px;line-height:1.3}
+.pk .pr{font-weight:800;color:var(--or);font-size:20px}.pk .pr s{color:var(--mut);font-size:14px;font-weight:400;margin-left:6px}
+.pk details{margin-top:8px;font-size:14px;color:var(--mut)}.pk summary{cursor:pointer;color:var(--ink)}
+.pk ol{margin:6px 0 0;padding-left:20px}
+.tag{display:inline-block;background:var(--y);color:#13294b;border-radius:6px;font-size:12px;font-weight:600;padding:2px 8px;margin-left:6px;vertical-align:middle}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:0 0 20px}
+.steps div{border-top:4px solid var(--line);padding-top:8px;font-size:14px;color:var(--mut)}
+.steps div.on{border-color:var(--or);color:var(--ink);font-weight:600}
+.panel{background:var(--card);border-radius:14px;padding:20px;max-width:560px}
+label{display:block;font-size:14px;margin:12px 0 4px}
+input{width:100%;padding:12px;border:1px solid var(--line);border-radius:8px;font:16px inherit;background:var(--bg);color:var(--ink)}
+.chosen{font-weight:600}
+.err{color:#d23b2e;margin-top:8px;font-size:14px}
+.note{font-size:13px;color:var(--mut);margin-top:12px}
+.pay{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.qr{background:#fff;padding:10px;border-radius:12px;position:relative;width:200px}
+.qr svg{display:block;width:180px;height:180px}
+.qr i{position:absolute;inset:0;display:grid;place-items:center;font:800 26px/1 inherit;color:#d23b2e;font-style:normal;transform:rotate(-18deg)}
+.cp{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:8px;font:600 14px/1 inherit;padding:0 12px;min-height:44px;cursor:pointer}.cr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px;padding:4px 0}
+.kv{font-size:15px}.kv b{color:var(--or)}
+.wait{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mut);margin:12px 0}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--or);animation:p 1s infinite alternate}
+@keyframes p{to{opacity:.2}}@media(prefers-reduced-motion:reduce){.dot{animation:none}}
+.ok{color:#1e8a4c;font-weight:700;font-size:18px}
+.mail,.drive{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:14px;margin-top:14px;font-size:14px}
+.mail .h{color:var(--mut);font-size:13px;border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:8px}
+.drive .f{display:flex;gap:10px;align-items:center;padding:6px 0;border-bottom:1px solid var(--line)}
+.drive .f:last-child{border:0}.ic{width:22px;height:16px;border-radius:3px;background:var(--y);flex:none}.ic.v{background:#d23b2e}.ic.p{background:#3a6fd8}.ic.x{background:#1e8a4c}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.flow div{background:var(--card);border-radius:12px;padding:14px;font-size:15px}
+.flow b{display:block;color:var(--or);font-size:15px;margin-bottom:4px}
+footer{background:var(--navy);color:#cfd8e6;font-size:14px;padding:22px 0;margin-top:30px}
+.hd-nut{position:fixed;right:16px;bottom:16px;z-index:20;border:2px solid #fff;border-radius:28px;background:var(--navy);color:#fff;font:600 16px/1 inherit;padding:0 20px;min-height:52px;cursor:pointer;box-shadow:0 4px 16px #0005}
+.hd{position:fixed;right:16px;bottom:16px;z-index:21;width:min(390px,calc(100vw - 24px));height:min(600px,calc(100vh - 32px));height:min(600px,calc(100dvh - 32px));display:flex;flex-direction:column;background:var(--bg);border:1px solid var(--line);border-radius:14px;box-shadow:0 10px 40px #0006;overflow:hidden}
+.hd button,.hd input,.hd textarea,.hd-nut{font-family:inherit!important}
+.hd[hidden],.hd-nut[hidden]{display:none}
+.hd-top{background:var(--navy);color:#fff;padding:10px 8px 10px 16px;display:flex;align-items:center;justify-content:space-between;gap:8px;font-weight:600}
+.hd-top button{border:0;background:none;color:#fff;font:600 15px/1 inherit;min-width:44px;min-height:44px;cursor:pointer}
+.hd-ds{flex:1;overflow-y:auto;overscroll-behavior:contain;padding:14px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.hd-ds>*{flex:none}
+.hd-a,.hd-q{padding:10px 12px;border-radius:12px;max-width:92%;overflow-wrap:anywhere}
+.hd-a{background:var(--card);align-self:flex-start}.hd-q{background:var(--navy);color:#fff;align-self:flex-end}
+.hd-a ul{margin:6px 0 0;padding-left:18px}.hd-a p{margin:0 0 6px}.hd-a p:last-child{margin:0}
+.hd-g{display:flex;flex-wrap:wrap;gap:8px}
+.hd-g button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;font:14px/1.25 inherit;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.hd-go{display:flex;gap:8px;padding:10px;border-top:1px solid var(--line)}
+.hd-go button{border:0;border-radius:8px;background:var(--navy);color:#fff;font:600 15px/1 inherit;padding:0 16px;min-height:46px;cursor:pointer}
+.hd textarea{width:100%;min-height:90px;padding:10px;border:1px solid var(--line);border-radius:8px;font:16px/1.4 inherit;background:var(--bg);color:var(--ink)}
+.hd-f{align-self:stretch;max-width:none}.hd button:focus-visible,.hd-nut:focus-visible,.hd textarea:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+@media(max-width:760px){footer{padding-bottom:84px}.hero{grid-template-columns:minmax(0,1fr)}.pay{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style></head><body>
+<header><div class="wrap">
+ <div class="top"><span style="width:44px;height:44px;border-radius:10px;background:#f5c400;display:grid;place-items:center;color:#13294b;font-weight:800">SN</span><b>SITE NOTE <span>•</span> CC</b></div>
+ <div class="hero">
+  <div>
+   <h1>Học nghề công trường từ người đi trước</h1>
+   <p>Bộ video và sổ tay nghề cho kỹ sư xây dựng mới ra trường: con số, tiêu chuẩn, biểu mẫu và những lỗi phải trả giá, để em tự tin từ ngày đầu xuống công trường.</p>
+   <div class="facts"><div><strong>60 bài</strong>lộ trình GS lên GSC</div><div><strong>6 gói</strong>chuyên đề chuyên sâu</div><div><strong>18 bài</strong>xem miễn phí trên YouTube</div></div>
+  </div>
+  <div class="price-box">
+   <h3>Ưu đãi mở bán đến hết 10/01/2027</h3>
+   <div class="big">199.000đ<s>299–499k</s></div>
+   <div>mỗi gói chuyên sâu</div>
+   <ul><li>10 video, mỗi video 3–9 phút, tổng 46–72 phút</li><li>Ebook PDF và biểu mẫu Excel có công thức</li><li>Tặng 1 tài liệu thực hành theo chủ đề gói</li></ul>
+   <button class="btn" type="button" id="toi-mua">Chọn gói và đăng ký</button>
+  </div>
+ </div>
+</div></header>
+
+<main class="wrap">
+<section id="mua">
+ <h2>Chọn gói phù hợp</h2>
+ <p class="sub">Bấm vào một gói để chọn. Mở danh sách để xem từng bài trong gói.</p>
+ <div class="grid" id="grid"></div>
+</section>
+
+<section>
+ <div class="steps" id="steps"><div class="on">1. Chọn gói</div><div>2. Điền thông tin</div><div>3. Quét QR thanh toán</div><div>4. Nhận quyền xem</div></div>
+ <div class="panel" id="p-form">
+  <div>Gói đã chọn: <span class="chosen" id="chosen">chưa chọn</span></div>
+  <form id="f" novalidate>
+   <label for="name">Họ và tên</label><input id="name" name="name" maxlength="80" autocomplete="name">
+   <label for="phone">Số điện thoại</label><input id="phone" name="phone" inputmode="tel" autocomplete="tel">
+   <label for="email">Gmail (dùng để xem video)</label><input id="email" name="email" type="email" placeholder="ten@gmail.com" autocomplete="email">
+   <div class="err" id="err"></div>
+   <button class="btn alt" type="submit" style="margin-top:14px">Đăng ký và lấy mã QR</button>
+  </form>
+  <p class="note">Quyền xem video 12 tháng kể từ ngày thanh toán; ebook và biểu mẫu bạn giữ lại. Sản phẩm số nên không hoàn tiền.</p>
+ </div>
+ <div class="panel" id="p-pay" hidden>
+  <div class="pay">
+   <div class="qr"><img id="qrimg" alt="Mã QR thanh toán" style="width:180px;height:180px;display:block"></div>
+   <div class="kv" id="kv"></div>
+  </div>
+  <div class="wait"><span class="dot"></span>Đang chờ thanh toán. Trang tự cập nhật khi tiền về, thường dưới 1 phút.</div>
+ </div>
+ <div class="panel" id="p-done" hidden>
+  <div class="ok">Đã nhận thanh toán. Cảm ơn bạn!</div>
+  <p style="margin:6px 0 0">Mở tài liệu ngay tại đây (đăng nhập đúng Gmail bạn vừa nhập):</p>
+  <div id="links" style="margin:8px 0"><span class="dot"></span> Đang chuẩn bị thư mục của bạn…</div>
+  <p class="note">Video của gói được dựng riêng cho bạn (có mã QR đơn hàng), sẽ có trong thư mục sau khoảng 15–30 phút. Bạn cũng nhận 2 thư: thư xác nhận từ <b id="sender">Site Note CC</b> kèm ebook, và thư của Google Drive báo đã chia sẻ thư mục. Không thấy thư, bạn xem mục Spam hoặc Quảng cáo rồi bấm "Không phải thư rác".</p>
+ </div>
+</section>
+
+</main>
+<footer><div class="wrap">Site Note CC · Ghi chép công trường cho kỹ sư trẻ · Theo dõi trang Facebook và kênh YouTube Site Note CC</div></footer>
+
+<button class="hd-nut" type="button" id="hd-nut">Hỏi trước khi mua</button>
+<div class="hd" id="hd" role="dialog" aria-label="Hỏi đáp trước khi mua" hidden>
+ <div class="hd-top"><span>Hỏi đáp trước khi mua</span><button type="button" id="hd-dong">Đóng</button></div>
+ <div class="hd-ds" id="hd-ds" aria-live="polite"></div>
+ <form class="hd-go" id="hd-go"><input id="hd-o" maxlength="300" aria-label="Câu hỏi của bạn" placeholder="Gõ câu hỏi của bạn" autocomplete="off"><button type="submit">Hỏi</button></form>
+</div>
+
+<script>
+{
+const T={"1": ["Hệ thống hồ sơ chất lượng: ITP, điểm dừng và dòng chảy chữ ký", "Nghị định 207/2026: những điều khoản người hiện trường phải thuộc", "Vật liệu đầu vào: trình duyệt, lấy mẫu, đọc phiếu thí nghiệm thép", "Bê tông: lấy mẫu, đánh giá cường độ và khi kết quả không đạt", "Nghiệm thu cốp pha và cốt thép bằng con số", "Đổ bê tông: những gì phải kiểm và ghi lại trong một mẻ đổ", "Nghiệm thu cọc ép và cọc khoan nhồi", "Công việc khuất lấp: chống thấm, cơ điện chôn ngầm, hoàn thiện", "Nhật ký thi công, bản vẽ hoàn công và phiếu không phù hợp", "Nghiệm thu hoàn thành, kiểm tra của nhà nước và bàn giao"], "2": ["Đọc BOQ và quy tắc đo của hợp đồng", "Bóc khối lượng bê tông: giao nhau, lỗ rỗng và ví dụ tính", "Bóc khối lượng cốt thép: trọng lượng, nối chồng và hao hụt cắt", "Bóc cốp pha và công tác hoàn thiện", "Kiểm soát vật tư thực tế và hao hụt", "Bill tổ đội và thầu phụ: tách BOQ, nghiệm thu, tạm ứng", "Hồ sơ thanh toán với chủ đầu tư", "Phát sinh: nhận diện, lập hồ sơ và theo dõi", "Đơn giá: cấu tạo, phân tích và đơn giá mới", "Quyết toán, dòng tiền và vùng lợi nhuận dự án"], "3": ["Đọc tiến độ tổng: WBS, mốc, liên kết và đường găng", "Lập tiến độ chi tiết từ khối lượng và năng suất", "Chu kỳ sàn nhà cao tầng", "Luân chuyển cốp pha và chống tầng", "Nhân lực, cẩu tháp, vận thăng: tính năng lực thiết bị", "Kế hoạch 3 tuần và kế hoạch tuần", "Theo dõi tiến độ: phần trăm hoàn thành, đường cong S và dự báo", "Khi chậm tiến độ: tìm nguyên nhân và rút ngắn", "Giãn tiến độ: ghi nhận sự kiện chậm và hồ sơ gia hạn", "Giai đoạn hoàn thiện, cơ điện và bàn giao"], "4": ["Đọc hồ sơ địa chất trước khi làm cọc", "Cọc ép: lực ép, thiết bị và nhật ký ép", "Cọc ép: mối nối, sự cố và cách xử lý", "Cọc khoan nhồi: ống vách, khoan và dung dịch", "Cọc khoan nhồi: lồng thép và đổ bê tông dưới nước", "Thí nghiệm kiểm tra cọc và đọc kết quả", "Tường vây barrette: từ tường dẫn đến mối nối chống thấm", "Đào đất tầng hầm và hệ chống shoring", "Thi công tầng hầm theo phương pháp top-down", "Đáy hầm: cắt đầu cọc, đài móng khối lớn và chống thấm"], "5": ["Từ kỹ sư đến người quản lý: lộ trình lên giám sát chính", "Quản lý tổ đội và thầu phụ", "Giao việc, ủy quyền và quản lý thời gian", "Điều hành giao ban và giải quyết xung đột", "Tổ chức mặt bằng và set-up đầu công trường", "Định biên nhân sự và ngân sách ban chỉ huy", "Quản lý vật tư và thiết bị", "Hệ thống an toàn công trường", "Đào tạo kế cận và đánh giá nhân sự", "Báo cáo, làm việc với chủ đầu tư, tư vấn và đàm phán"], "6": ["Đọc hợp đồng xây dựng trong hai giờ", "Tạm ứng, bảo lãnh và bảo đảm", "Thanh toán: hồ sơ, thời hạn và chậm trả", "Điều chỉnh khối lượng và đơn giá mới", "Điều chỉnh giá khi vật liệu biến động", "Thay đổi và phát sinh: quy trình đúng", "Khiếu nại theo FIDIC 2017", "Gia hạn, chi phí kéo dài và bồi thường", "Tạm dừng, chấm dứt và sự kiện bất thường", "Tranh chấp, quyết toán và thanh lý"]};
+const T2={"G26":["Sàn cáp dự ứng lực là gì, khác sàn thường ở đâu, hồ sơ phải có trước khi làm","Vật tư: cáp, neo, ống ghen, con kê, van bơm vữa; kiểm tra khi nhập và lưu kho","Đọc bản vẽ cáp: đường cáp, cao độ con kê, neo kéo và neo chết","Lắp đặt: đánh dấu đường cáp, lắp đầu neo, rải cáp và cân cao độ","Phối hợp với cốt thép, cơ điện và đổ bê tông sàn cáp","Căng kéo: điều kiện cường độ, năm cấp lực, đo và tính độ giãn dài","Báo cáo căng kéo và xử lý khi độ giãn lệch, tuột nêm, đứt sợi","Bơm vữa: cấp phối, độ chảy, tách nước, trương nở, trình tự bơm và mẫu thử","An toàn đặc thù cáp dự ứng lực: vùng cấm sau kích, sàn thao tác, ứng phó sự cố","Kế hoạch kiểm tra, thí nghiệm cả gói và checklist nghiệm thu từng khu"],"G27":["Bộ ba thiết bị và chu kỳ một sàn điển hình","Cấu kiện cốp pha nhôm: gọi đúng tên từng tấm, từng phụ kiện","Đọc bản vẽ lắp dựng và danh sách tấm","Lắp dựng: cao độ, mực, và trình tự vách, dầm, sàn, lõi thang","Kiểm tra trước và trong khi đổ: chống rò vữa, ống chờ cơ điện, chi tiết đặt sẵn","Tháo theo cường độ, chống lại, và quản lý vệ sinh tấm","Hệ bao che trượt: cấu tạo và khi nào chọn","Bố trí bao che theo tầng, cắt đuôi tránh cẩu tháp và vận thăng","Tải khung và tải cẩu, trình tự nâng, kiểm gối neo","Cần phân phối bê tông: vị trí đặt, lỗ mở sàn và thép gia cường","Lắp, nâng theo tầng và tháo cần phân phối","Rủi ro nâng hạ của ba thiết bị và checklist cho kỹ sư"],"G28":["Công trình tháp cao công nghiệp: đặc điểm và vì sao dùng cốp pha trượt","Trình tự tổng thể một ống khói: cừ, đào, móng, tổ hợp thiết bị trượt, trượt thân","Cốp pha trượt: mâm sàn, kích, tốc độ trượt và kiểm tra thẳng đứng","Cấp vật liệu khi trượt: cẩu ở đoạn thấp, tháp nâng trên mâm sàn, vận thăng lồng","Silo: trượt thân, làm dầm sàn trên cao bằng giáo chống, bao che","Tháp nước: móng, hạ mực nước ngầm, bầu nước bằng kết cấu thép","Hoàn thiện thân ống khói: vệ sinh, quét xi măng, sơn bằng thang treo","An toàn làm việc trên cao ở công trình tháp và checklist nghiệm thu"],"G29":["Giàn giáo bao che nhà phố: cấu tạo và khi nào phải tính","Tải trọng và tổ hợp: bản thân, người, vật liệu và gió","Mô hình tính và đọc kết quả: tuýp, thép V, cáp giằng","Kiểm liên kết: đường hàn, tắc kê nở, xà gồ sàn thao tác","Hồ sơ thẩm tra: tư vấn kiểm gì và cách trả lời ý kiến","Lắp dựng, nghiệm thu và những lỗi thường gặp"],"G30":["Vì sao lập ngân sách khi bắt đầu dự án: tám khối chi phí và lãi gộp","Khối A: ngân sách nhân công giao khoán","Khối B: ngân sách cho phần giao thầu trọn gói","Khối C và D: vật tư chính, vật tư phụ và hao hụt","Khối E: ngân sách thiết bị thi công","Khối F, G, H: ban chỉ huy, công tác tạm và dự phòng","Ngân sách theo tháng: tiến độ, dòng tiền và kịch bản xấu","Giữ ngân sách: theo dõi thực chi, dự báo và điều chỉnh"],"G31":["Khung ngân sách công tác tạm: cây mã công việc và bảy cột","Văn phòng ban chỉ huy và văn phòng tư vấn","Kho bãi, lán trại, nhà nghỉ ca, vệ sinh, cổng và hàng rào","Điện và nước tạm phục vụ thi công","Cơ khí an toàn, hình ảnh công trường và giàn giáo bao che","Công nhật: tính người, ngày theo tháng và kiểm soát thực tế","Cẩu thùng, thiết bị phục vụ và các dịch vụ theo tháng","Giá tham khảo, tháo dỡ và thu hồi, giữ ngân sách suốt dự án"],"G32":["Hao hụt thép là gì và vì sao nó quyết định hiệu quả công trình","Sổ kho thép, đơn trọng và cái cân","Năm loại phiếu: nhập, xuất, chuyển giữa đội, hoàn kho, thanh lý","Thép phi tiêu chuẩn, thép tận dụng, thép cuộn và thép vụn","Thép biện pháp: duyệt trước, tách khỏi hao hụt","Tổ hợp cắt và bản vẽ gia công: giảm hao hụt trước khi bật máy","Năm lỗ thủng ngoài bãi gia công: bó thiếu cây, trộm cắp, vùi lấp, khối lượng sai, đặt hàng lệch","Đối soát hao hụt với từng đội: công thức và bảng tính","Điều chỉnh, làm rõ, trừ tiền, và mở rộng sang bê tông"],"G33":["Vì sao phải có chỉ tiêu: ba loại đối tác, ba thời điểm đánh giá","Mười tiêu chí và mốc điểm từ 1 đến 4","Trọng số theo loại đối tác và cách gộp điểm của hai người chấm","Chỉ tiêu theo dõi hằng tuần tại công trường: bằng chứng cho từng điểm số","Xếp loại A, B, C, D: họp đánh giá và phản hồi cho thầu phụ","Dùng kết quả đánh giá: chia việc, đặt điều kiện, chọn đội cho dự án sau"],"G34":["Bản đồ 14 bước của một dự án và ai quyết định ở từng bước","Từ nhu cầu đầu tư đến bản vẽ sơ bộ, khái toán và phiếu yêu cầu kỹ thuật","Khảo sát năng lực và phân cấp nhà thầu","Chào thầu: so sánh kỹ thuật song song với đàm phán giá","Điều khoản thương mại, điều khoản kỹ thuật và ranh giới phạm vi trong hợp đồng","Chuẩn bị và kiểm soát thi công: tiến độ, khối lượng, thiết bị, phiếu không phù hợp","Ba cấp nghiệm thu: công việc, giai đoạn, hoàn thành","Hồ sơ thanh toán, quyết toán: bốn nhóm hồ sơ, thời gian kiểm và cách xử lý khi khai sai khối lượng","Phát sinh, bảo hành, xác nhận hoàn thành và thanh toán tiền bảo hành"],"G35":["Các loại vận thăng, cấu tạo, đọc catalogue và bảng tải","Tính số lồng cần thiết theo lượt người, vật tư và giờ cao điểm","Chọn vị trí: mặt bằng, cửa tầng, quan hệ với cẩu tháp, gangform và đường xe","Cộng tải trọng xuống chân máy và hệ số động, ví dụ tính từng dòng","Tính móng: áp lực đất, chọc thủng, cốt thép, độ lún","Đặt vận thăng trên sàn tầng hầm: kiểm tra sàn và quyết định chống phụ","Giằng vào dầm, sàn: khoảng cách giằng, lực giằng, kiểm tra bu lông và cấu kiện","Lắp dựng, nối thân, thử rơi, kiểm định và tháo dỡ","Vận hành và bảo dưỡng: kiểm tra hằng ngày, định kỳ theo giờ máy, sự cố thường gặp"],"G36":["Khung dự trù: ba nhóm thiết bị và sáu cột chi phí","Lấy số tháng dùng từ tiến độ: ngày cấp, ngày trả và những tháng hay bị quên","Thiết bị nâng hạ: cẩu tháp, vận thăng, xe cẩu, cần bơm, sàn tiếp liệu, gondola","Cốp pha, giàn giáo: số bộ, số lần luân chuyển, hệ số hao hụt và hệ số không đồng thời","Phân tích đơn giá 1 m² cốp pha theo chiều cao chống và số lần dùng","Dự trù cho công trình công nghiệp: đi từ khối lượng từng cấu kiện ra trọng lượng thiết bị","Thuê hay mua: tìm điểm hòa vốn","Theo dõi khi thi công: ngân sách, thực chi, phần còn lại và cách báo sớm khi vượt"],"G37":["Gangform gồm những gì, khi nào nên dùng, phối hợp với cốp pha nhôm bên trong","Chia tấm trên mặt bằng: khối lượng tấm, sức cẩu, góc và khe tiếp giáp","Đọc bản vẽ chế tạo: tôn mặt, xương, móc cẩu, sàn thao tác, lỗ neo","Kiểm tra tại xưởng: sáu bảng kiểm và yêu cầu đường hàn","Tính tải trọng: hoạt tải sàn thao tác, gió khi làm việc và gió bão","Kiểm khung, chuyển vị và bu lông neo trong bê tông còn non","Trình tự lắp, chỉnh, đổ bê tông, tháo và nâng lên tầng trên","An toàn khi nâng, chuẩn bị trước bão và checklist nghiệm thu từng tầng","Các sự cố nguy hiểm dễ xảy ra: đứt bu lông neo, rơi tấm khi nâng, nhiễm điện, vật rơi"],"G38":["Đọc bộ biện pháp cọc: loại cọc, địa tầng, thiết bị và chọn phương pháp khoan","Mặt bằng thi công: đường cẩu, bãi lồng thép, trạm dung dịch, bể lắng, đường xe bê tông","Chia giai đoạn, thứ tự khoan cho hai máy và cách tránh ảnh hưởng tới cọc mới đổ","Định vị, hạ ống vách và kiểm tra tim cọc","Khoan tuần hoàn ngược và dung dịch polymer: chỉ số phải đo, đo lúc nào, xử lý ra sao","Lồng thép: chế tạo, tính cáp và móc cẩu, kiểm mối hàn thanh treo, nối lồng","Làm sạch đáy bằng khí nén, đổ bê tông, rút ống vách, lấp đầu cọc","Năng suất một cọc, tiến độ cả bãi cọc và các sự cố chất lượng hay gặp","Các sự cố nguy hiểm mất an toàn trong thi công cọc khoan nhồi"],"G39":["Báo cáo địa chất gồm những gì và đọc theo thứ tự nào","Hình trụ hố khoan và mặt cắt: chỗ nào là số đo, chỗ nào là suy đoán","Chỉ tiêu vật lý của đất và ý nghĩa của chúng trên công trường","Thí nghiệm xuyên tiêu chuẩn và cắt cánh: đọc biểu đồ, nhận ra số bất thường","Thí nghiệm trong phòng: cắt trực tiếp, nén cố kết, nén ba trục","Đá: tỷ lệ thu hồi lõi, RQD, cường độ, hóa mềm và cách chọn cao độ mũi cọc","Nước ngầm và hệ số thấm: dùng thế nào cho đào hố và hạ nước","So hai báo cáo cùng một khu đất: vì sao khác, tin số nào, khi nào khoan thêm"],"G40":["Phân biệt nhà thầu phụ, đội thi công, nhóm khoán, nhà cung cấp và bốn mô hình tổ chức lực lượng","Chọn đội: bốn bước và cách khảo sát năng lực thật","Kế hoạch ký hợp đồng và luồng duyệt để không chậm ngày vào công trường","Giao việc và kiểm soát an toàn, tiến độ, chất lượng tại hiện trường","Tài chính của tổ đội: xác nhận khối lượng, lịch thanh toán tháng và dấu hiệu đội sắp hụt tiền","Đội kêu đúng, đội kêu sai: cách kiểm chứng và giải quyết vướng mắc","Huy động thêm quân, giữ quân dịp Tết và phương án thay đội","Vai trò của giám sát chính và sáu tình huống thực hành"],"G41":["Vì sao phải dựng hệ thống hồ sơ trước khi khởi công","Cây thư mục bảy nhóm, bốn cấp và người chịu trách nhiệm","Quy tắc đặt tên, đánh mã và quản lý phiên bản bản vẽ","Hồ sơ với chủ đầu tư, tư vấn: sổ theo dõi trình duyệt, công văn, chỉ thị","Hồ sơ hợp đồng, nhân sự, an toàn, thiết bị, chất lượng, tiến độ","Phân quyền, sao lưu, kiểm tra định kỳ và bàn giao khi kết thúc"],"G42":["Chỉ huy phó văn phòng làm gì: bản đồ công việc và bảng phân vai","Tài chính: ngân sách, thanh toán tháng, phát sinh, gia hạn, thu hồi công nợ","Bản vẽ, biện pháp và chất lượng","Thiết bị, an toàn, phần mềm, lưu trữ: văn phòng là trung tâm thông tin","Xây dựng đội văn phòng: năm bước phát triển người và kiểm tra nội bộ","Lộ trình từ kỹ sư văn phòng lên chỉ huy phó"],"G7":["Bộ hồ sơ biện pháp thi công phần ngầm: viết sao cho được duyệt","Chọn phương án thi công tầng hầm","Địa chất thủy văn và tính hạ mực nước ngầm","Ổn định đáy hố đào: đẩy nổi, trồi đáy và cát chảy","Cừ Larsen và hệ chống thép: tính nhanh và kiểm hiện trường","Tường vây: dung dịch polymer, trình tự panel và phương án sự cố","Cọc khoan nhồi có phụt vữa thân cọc","Kingpost và top-down: tải trọng, sai số, môi trường dưới sàn","Nhân lực, thiết bị và tiến độ phần ngầm","Quan trắc, kế hoạch ứng phó sự cố và chống thấm tầng hầm"],"G8":["Tổng biện pháp phần thân nhà cao tầng: dựng bộ khung trước khi đổ tầng đầu","Cốp pha nhôm: hệ tấm, bản vẽ setting và cách duyệt","Cốp pha nhôm: lắp, tháo, chống lại và chu kỳ 4 ngày","Gangform: neo, tải trọng và nâng hạ an toàn","Giàn leo và giàn bao che tự leo","Chống sàn: Ringlock, tải cho phép và chống lại nhiều tầng","Tính cốp pha: áp lực bê tông tươi và cách đọc bảng tính","Cẩu tháp: chọn cẩu, móng, neo, nâng thân và vận hành","Vận thăng, sàn treo và bơm bê tông lên cao","Tháo dỡ thiết bị phần thân: cẩu tháp, vận thăng và giàn"],"G9":["Bê tông khối lớn: vì sao nứt và cách tính nhiệt sơ bộ","Đổ móng bè lớn liên tục: kế hoạch từng giờ","Sàn chuyển và dầm chuyển: chống đỡ hàng nghìn tấn","Sàn chịu tải xe thi công: kiểm trước khi cho xe lên","Hố pit, móng thang máy và cột vách tầng hầm","Xử lý vết nứt bê tông bằng bơm epoxy","Xử lý đầu cọc lỗi và nối cọc","Mái: bê tông bọt chống nóng và sàn thao tác hố thang"],"G10":["Hệ thống quản lý an toàn của một ban chỉ huy","Phân tích an toàn công việc JSA","Ngã cao: bài học từ các vụ tai nạn","Máy xây dựng: bị kẹp, bị đè, bị va","Sập đổ: cốp pha, giàn giáo, hố đào","Nâng hạ: cẩu lật, vật rơi, cáp tuột","Điện, cháy nổ và sức khỏe","Gần sự cố và huấn luyện dự đoán nguy hiểm","An ninh dự án khắt khe: người và thẻ ra vào","An ninh dự án khắt khe: vật tư, phương tiện, vi phạm"],"G11":["Kế hoạch site logistics: bản đồ sống của công trường","Cổng, hàng rào và kiểm soát ra vào","Rửa xe, bùn đất và môi trường quanh công trường","Văn phòng ban chỉ huy, lán trại và nhà vệ sinh","Lối đi, lan can và che chắn lỗ mở","Vận thăng: khung giờ, cửa tầng và mái che","Cẩu tháp trong mặt bằng logistics","Bãi gia công, bãi vật tư và kho","Trung tâm huấn luyện và dụng cụ tiện ích","An ninh công trường và vận hành logistics hằng ngày"],"G12":["BIM cho kỹ sư thi công: dùng để làm gì","Kế hoạch triển khai BIM: đọc một bản BEP","Chia mô hình, đặt tên file và worksets","Quy trình chia sẻ và kiểm tra mô hình","Kiểm tra xung đột và họp phối hợp","Bản vẽ thi công xuất từ mô hình","Thống kê cắt uốn thép và tiến độ 4D","Học từ một dự án BIM lớn ở nước ngoài"],"G13":["Bức tranh tài chính của một dự án nhà thầu","Quy trình ngân sách từ trúng thầu đến quyết toán","Bàn giao hồ sơ thầu và ngân sách đầu dự án","Ngân sách chính thức và kiểm soát khối lượng","Chi phí gián tiếp: ban chỉ huy, công nhật, công tác tạm","Chi phí thiết bị: cẩu tháp, vận thăng, cốp pha","Kế hoạch ký kết hợp đồng và mua sắm vật tư","Hợp đồng thầu phụ, nhà cung cấp, đội thi công","Thanh toán và kiểm soát lũy kế","File quản lý ngân sách và các lỗi thường gặp","Kiểm soát phát sinh với chủ đầu tư","Hợp đồng với chủ đầu tư, ngân sách cuối và bảo hành"],"G14":["Vì sao kỹ sư cần hiểu tài chính doanh nghiệp","Bảng cân đối kế toán nhìn từ công trường","Báo cáo kết quả kinh doanh và biên lợi nhuận","Lưu chuyển tiền tệ: tiền mặt là vua","Các chỉ số tài chính kỹ sư nên biết","Vốn lưu động và chu kỳ tiền mặt","Ví dụ: phần kết cấu, công ty phải ứng bao nhiêu tiền","Kỹ sư công trường làm gì cho dòng tiền"],"G15":["Ba loại tiến độ và cấu trúc một bảng tiến độ","Thiết lập file và lịch làm việc","Cây đầu mục và nhập thời gian","Liên kết công việc: FS, SS, FF, SF và độ trễ","Mốc hợp đồng và đường găng","Cập nhật tiến độ hằng tuần: tracking","Baseline và dự báo ngày hoàn thành","Lưu trữ, đặt tên file và báo cáo tiến độ"],"G16":["Định biên nhân sự là gì và vì sao phải lập đầu dự án","Định mức theo giá trị gói thầu cho từng vị trí","Yếu tố đặc thù: số tầng, D&B, thiết kế và chủ đầu tư","Quỹ lương và năng suất lao động","Biểu đồ nhân sự theo tháng","Đánh giá hiệu quả công việc và tiềm năng","Lộ trình nghề và chương trình đào tạo","Quyền lợi theo luật lao động","Phúc lợi và phụ cấp công trường: những gì nên biết","Đọc phiếu lương và thuế thu nhập cá nhân"],"G17":["Ngày đầu ra công trường: huấn luyện, thẻ an toàn và đồ bảo hộ","15 phút đi tuần an toàn buổi sáng","Dây an toàn toàn thân: đeo, móc ở đâu, tính khoảng rơi","Giàn giáo: kiểm trước khi cho người lên","Lỗ mở, mép sàn và lan can tạm","Điện tạm cho tổ đội: tủ điện, chống giật, dây dẫn","Máy cầm tay: cắt, mài, khoan, đầm dùi","Làm việc cạnh cẩu và xe máy: điểm mù, vùng cấm, xi nhan","Họp an toàn đầu ca và nhắc thợ không mất lòng","Khi có sự cố: sơ cứu, báo cáo, giữ hiện trường"],"G18":["Đọc bản vẽ kết cấu ra việc hiện trường","Kiểm bảng cắt uốn thép của tổ đội: neo, nối, móc","Lắp thép móng, cột, vách: thép chờ, đai, con kê","Lắp thép dầm sàn: thép mũ, gia cường lỗ mở, chân chó","Cốp pha cột, vách: định vị, ty, chống xiên, kiểm dọi","Cốp pha dầm sàn và hệ chống: cao độ, độ vồng, khoảng cách chống","Trước giờ đổ: phối hợp cơ điện, vệ sinh, đặt bê tông","Trong giờ đổ: kiểm xe, độ sụt, đầm, mạch ngừng, gặp mưa","Sau đổ: bảo dưỡng, tháo cốp pha, chống lại","Mười lỗi kết cấu hay gặp ở tuần đầu và cách tránh"],"G19":["Chuẩn bị hoàn thiện: mốc cao độ, đường trục, đi ống trước","Xây tường gạch: mạch vữa, râu thép, lanh tô, giằng","Xây gạch bê tông nhẹ: vữa chuyên dụng, cắt rãnh đi ống","Trát tường: ghém mốc, lưới chống nứt, kiểm thước 2 m","Cán nền: cao độ, độ dốc thoát nước, khe co giãn","Chống thấm vệ sinh, ban công: cổ ống, ngâm nước thử","Chống thấm mái, sân thượng, bể nước","Ốp lát: chia gạch, keo hay vữa, ron, gõ bộp","Sơn nước: độ ẩm tường, bả, lót, phủ","Kiểm tra trước bàn giao phòng: danh sách lỗi, bảo vệ thành phẩm"],"G20":["Tầng chuyển là gì, khó ở đâu và bộ hồ sơ phải có trước khi làm","Hệ chống, cốp pha đáy và chống phụ qua nhiều tầng","Đọc bản vẽ thép dầm chuyển: lớp, nút, cốt treo, thép chống cắt","Lắp thép và đổ hai đợt dầm chuyển: 14 bước từ con kê đến bê tông đợt 2","Nhân lực và tiến độ lắp 270 tấn thép trong 16 ngày","Cấp phối M600 cho dầm chuyển: bốn phương án và cách chọn","Khối thử đo nhiệt: bố trí đầu đo, ghi số và đọc đường cong","Làm mát bằng ống nước cho khối bê tông dày: móng thiết bị 3,7 m","Tổ chức ngày đổ 500 m³: người, bơm, xe và phương án sự cố","Sau khi đổ: bảo dưỡng, nghiệm thu, tháo chống và ba sự cố thường gặp"],"G21":["Neo đất làm việc thế nào và khi nào nên dùng","Đọc bản vẽ biện pháp neo: mặt cắt, bảng thống kê và trình tự đào","Vật liệu: cáp, đầu neo, bản đệm, vữa và ống chờ trong tường vây","Khoan tạo lỗ và lắp bó cáp","Bơm vữa ba lần và kiểm soát chất lượng bầu neo","Căng kéo neo đại trà và tính độ giãn dài","Thí nghiệm neo: cấp tải, tiêu chí đạt và xử lý khi không đạt","Sự cố khi đào, quan trắc, tháo neo và chống thấm lỗ neo"],"G22":["Trắc đạc trên công trường: việc gì, máy nào, ai chịu trách nhiệm","Nhận mốc và lập lưới khống chế thi công","Trắc đạc phần cọc và móng","Chuyền trục và cao độ lên các tầng","Mực cột, vách, sàn; dung sai và hồ sơ hoàn công","Khảo sát địa chất: đọc nhiệm vụ và phương án khảo sát","Khoan, lấy mẫu và đo mực nước ngầm","Thí nghiệm xuyên tiêu chuẩn: làm đúng và đọc đúng số N","Bàn nén hiện trường và đo điện trở suất của đất","Đọc báo cáo địa chất và dùng nó trên công trường"],"G23":["Một cuộc đấu thầu diễn ra thế nào và bộ hồ sơ gồm những gì","Đọc hồ sơ mời thầu, hỏi làm rõ và khảo sát hiện trường","Tiến độ dự thầu và biểu đồ nhân lực","Biện pháp thi công trong hồ sơ dự thầu","Mặt bằng tổ chức thi công, thiết bị và an toàn trong hồ sơ thầu","Hồ sơ tài chính: thư dự thầu, bảng tổng hợp và các biểu giá","Bóc lại khối lượng và lập đơn giá","Phỏng vấn thầu, điều kiện thương mại và dòng tiền"],"G24":["Các bên trong dự án và kênh thông tin","Trình duyệt bản vẽ thi công, biện pháp và đề xuất","Phê duyệt mẫu vật liệu và kiểm soát vật tư ra vào cổng","Yêu cầu thông tin và xử lý thiếu sót thiết kế","Nghiệm thu công việc: từ nội bộ tới biên bản","Báo cáo không phù hợp: nhận, sửa và đóng","Phát sinh: từ chỉ thị tới hồ sơ được duyệt","Tạm ứng và thanh toán: mười ngày của một bộ hồ sơ","An toàn, sự cố, thầu phụ và thẻ ra vào","Tiến độ, họp và bộ sổ theo dõi của kỹ sư"],"G25":["AI làm được gì và chưa làm được gì trên công trường","Chọn công cụ và gói: một trợ lý chính, một công cụ đọc tài liệu","Dữ liệu, bảo mật và pháp luật khi dùng AI","Viết lệnh năm phần: vai, việc, dữ liệu, khuôn, kiểm","Đọc tài liệu dài: chỉ dẫn kỹ thuật, hợp đồng, tiêu chuẩn","Bản vẽ và ảnh hiện trường: dùng đúng mức tin cậy","Excel và bảng tính với AI","Văn bản công trường: biên bản, nhật ký, thư, báo cáo","Khối lượng, tiến độ và tính toán: bắt AI tính bằng công cụ","Tra cứu tiêu chuẩn và pháp luật: nghiên cứu sâu và kiểm chứng nguồn","Tác tử AI: giao một việc nhiều bước","Trợ lý riêng của công trường: dự án, hướng dẫn cố định, thư viện lệnh","AI chuyên ngành xây dựng: sáu nhóm công cụ và câu hỏi cần đặt","Lộ trình 30 ngày và thư viện 30 lệnh mẫu"],"XV":["Bản đồ việc làm cho tân kỹ sư xây dựng","Chọn nơi làm việc đầu tiên","Viết CV kỹ sư xây dựng một trang","Hồ sơ năng lực cá nhân và email ứng tuyển","Tìm việc ở đâu, đọc tin tuyển dụng, tránh bẫy","Phong thái tự tin: hoạt bát, tự tin, lịch sự","Vượt bài test kỹ thuật","Phỏng vấn kỹ thuật: những câu hỏi thường gặp","Phỏng vấn nhân sự, thư mời nhận việc và thử việc","Vượt cú sốc từ gia đình, giảng đường ra công trường","Hòa nhập thật nhanh với ban chỉ huy và tổ đội","Chín mươi ngày đầu: qua thử việc","Kế hoạch 30 ngày tìm việc"]};
+const vnd=x=>x.toLocaleString('vi-VN')+'đ';
+const SV=<?!= JSON.stringify(products) ?>;
+const price=p=>{const x=SV.find(v=>v.code===p.c);return x?x.price:p.p};
+const rank=c=>/^G\d+$/.test(c)?+c.slice(1):({COMBO3:100,COMBO10:101,COMBO17:102,FULL:103,FULL16:104,XV:190,HV:200,SOTAY:201,STHV:202,STXV:203}[c]||150);
+const P=SV.map(v=>{const m=v.items.filter(i=>i!=='HV').length;return{c:v.code,n:v.name,p:v.list,m,hv:v.code==='HV',so:v.code==='SOTAY',kemhv:v.items.includes('HV'),st:v.code==='STHV'||v.code==='STXV',full:m>1&&!/^ST/.test(v.code),t:T[v.code.slice(1)]&&v.code.length<=2?T[v.code.slice(1)]:(T2[v.code]||null)}}).sort((a,b)=>rank(a.c)-rank(b.c));
+const big=P.filter(p=>p.full).reduce((a,p)=>!a||p.m>a.m?p:a,null);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let sel=null;
+const grid=document.getElementById('grid');
+grid.innerHTML=P.map(p=>`<div class="pk" tabindex="0" role="button" data-c="${p.c}">
+ <h3>${esc(p.n)}${big&&p.c===big.c?'<span class="tag">tiết kiệm nhất</span>':''}</h3>
+ <div class="pr">${vnd(price(p))}${price(p)<p.p?`<s>${vnd(p.p)}</s>`:''}</div>
+ <div style="font-size:14px;color:var(--mut)">${p.st?(p.c==='STXV'?'Sổ tay PDF + Gói Xin việc (13 video, ebook, biểu mẫu) + hội viên 42 bài':'Sổ tay PDF (đóng dấu tên bạn) + hội viên 42 bài, xem trên Drive'):p.hv?'42 bài còn lại của lộ trình 60 bài, xem trên Drive':p.so?(p.c==='XV'?'Ebook PDF: hồ sơ, CV, phỏng vấn cho kỹ sư mới, đóng dấu tên bạn':'Ebook PDF tóm tắt 60 bài, đóng dấu tên bạn'):p.full?p.m+' gói · ebook · biểu mẫu'+(p.kemhv?' · kèm hội viên':''):(p.t?p.t.length:(p.c==='XV'?13:10))+' video · ebook PDF · biểu mẫu Excel'+(p.kemhv?' · tặng hội viên':'')}</div>
+ ${p.t?`<details><summary>Xem ${p.t.length} bài trong gói</summary><ol>${p.t.map(x=>'<li>'+esc(x)+'</li>').join('')}</ol></details>`:''}
+</div>`).join('');
+const steps=[...document.querySelectorAll('#steps div')];
+const step=n=>steps.forEach((d,i)=>d.classList.toggle('on',i<n));
+const pick=c=>{sel=P.find(p=>p.c===c);document.querySelectorAll('.pk').forEach(e=>e.classList.toggle('sel',e.dataset.c===c));document.getElementById('chosen').textContent=sel.n+' – '+vnd(price(sel));step(2);document.getElementById('p-form').scrollIntoView({behavior:'smooth',block:'center'})};
+grid.addEventListener('click',e=>{if(e.target.closest('details'))return;const k=e.target.closest('.pk');if(k)pick(k.dataset.c)});
+grid.addEventListener('keydown',e=>{const k=e.target.closest('.pk');if(k&&(e.key==='Enter'||e.key===' ')){e.preventDefault();pick(k.dataset.c)}});
+const $=i=>document.getElementById(i);
+$('toi-mua').addEventListener('click',()=>$('mua').scrollIntoView({behavior:'smooth',block:'start'}));
+let order=null;
+$('f').addEventListener('submit',e=>{
+ e.preventDefault();const err=$('err');err.textContent='';
+ const n=$('name').value.trim(),ph=$('phone').value.replace(/[^0-9+]/g,''),em=$('email').value.trim().toLowerCase();
+ if(!sel){err.textContent='Bạn chọn một gói ở phía trên nhé.';return}
+ if(!n||ph.length<9){err.textContent='Bạn điền họ tên và số điện thoại.';return}
+ if(!/^[^@\s]+@(gmail\.com|googlemail\.com)$/.test(em)){err.textContent='Vui lòng dùng địa chỉ Gmail để xem video.';return}
+ const btn=e.target.querySelector('button');btn.disabled=true;
+ google.script.run.withSuccessHandler(o=>{
+  order=o.orderId;$('kv').innerHTML=`<div>${esc(o.product)}</div><div style="font-size:28px;font-weight:800;color:var(--or)">${vnd(o.amount)}</div>
+  <div>Ngân hàng: <b>${esc(o.bank)}</b></div><div class="cr"><span>Số tài khoản: <b>${esc(o.acc)}</b></span><button type="button" class="cp" data-v="${esc(o.acc)}">Chép</button></div><div>Chủ tài khoản: <b>${esc(o.accName)}</b></div>
+  <div class="cr"><span>Nội dung chuyển khoản: <b>${esc(o.orderId)}</b></span><button type="button" class="cp" data-v="${esc(o.orderId)}">Chép</button></div>
+  <div class="note"><b>Đang dùng điện thoại?</b> Nhấn giữ mã QR để lưu ảnh, mở app ngân hàng, chọn quét mã từ ảnh. Hoặc bấm Chép rồi chuyển khoản bằng tay.</div>
+  <div class="note">Dùng máy tính thì quét mã bằng app ngân hàng. Chuyển đúng số tiền và giữ nguyên nội dung chuyển khoản. Trả tiền xong, bạn quay lại trang này.</div>`;
+  $('kv').querySelectorAll('.cp').forEach(b=>b.addEventListener('click',()=>{const a=document.createElement('textarea');a.value=b.dataset.v;a.readOnly=true;a.style.cssText='position:fixed;top:0;left:0;opacity:0;font-size:16px';document.body.appendChild(a);a.select();a.setSelectionRange(0,99);let ok=false;try{ok=document.execCommand('copy')}catch(e){}a.remove();const m=y=>{b.textContent=y?'Đã chép':'Nhấn giữ số để chép';setTimeout(()=>b.textContent='Chép',2500)};if(!ok&&navigator.clipboard)navigator.clipboard.writeText(b.dataset.v).then(()=>m(true),()=>m(false));else m(ok)}));
+  $('qrimg').src=o.qr;$('p-form').hidden=true;$('p-pay').hidden=false;step(3);
+  const t=setInterval(()=>google.script.run.withSuccessHandler(st=>{if(st&&st.st==='DA_TT'){$('p-pay').hidden=true;$('p-done').hidden=false;step(4);if(st.sender)$('sender').textContent='Site Note CC <'+st.sender+'>';if(st.links&&st.links.length&&st.ready){clearInterval(t);$('links').innerHTML=st.links.map(l=>'<p style="margin:6px 0"><a class="btn" target="_blank" rel="noopener" href="'+l.url+'">'+l.name+'</a></p>').join('')}}}).checkOrder(o.orderId),5000);
+ }).withFailureHandler(x=>{err.textContent=x.message;btn.disabled=false})
+ .createOrder({name:n,phone:ph,email:em,product:sel.c});
+});
+/* ----- Hỏi đáp trước khi mua: câu có sẵn trả lời ngay, câu khác gửi về bảng "Hỏi đáp" và trả lời qua email ----- */
+const SAP=<?!= JSON.stringify(sapMo) ?>;
+const gia=c=>{const p=P.find(x=>x.c===c);return p?vnd(price(p)):''};
+const dsBan=()=>'<ul>'+P.map(p=>`<li>${esc(p.n)}: <b>${vnd(price(p))}</b>${price(p)<p.p?` (giá niêm yết ${vnd(p.p)})`:''}</li>`).join('')+'</ul>';
+const dsSap=()=>SAP.length?'<ul>'+SAP.map(s=>`<li>${esc(s.ngay)}: ${esc(s.name)}, ${vnd(s.price)}</li>`).join('')+'</ul>':'<p>Hiện chưa có gói nào sắp mở.</p>';
+const HD=[
+ {k:'mua',q:'Mua và thanh toán thế nào?',r:/(cach|lam sao|the nao|huong dan).*(mua|dang ky|thanh toan|tra tien)|thanh toan|chuyen khoan|tra tien|ma qr|momo|the tin dung/,
+  a:()=>'<p>Bạn bấm chọn gói, điền họ tên, số điện thoại và Gmail, rồi bấm "Đăng ký và lấy mã QR". Trang hiện mã QR để chuyển khoản ngân hàng.</p><p>Chuyển đúng số tiền và giữ nguyên nội dung chuyển khoản. Tiền về thì trang tự xác nhận, thường dưới 1 phút.</p>'},
+ {k:'nhan',q:'Bao lâu thì nhận được bài?',r:/(bao lau|khi nao|bao gio|lam sao|cach).*(nhan|co bai|co video|giao)|nhan (bai|video|tai lieu|hang)|xem o dau|giao hang/,
+  a:()=>'<p>Ngay khi tiền về, bạn nhận email xác nhận, ebook và quyền mở thư mục Google Drive.</p><p>Video của gói được làm riêng cho từng người, có trong thư mục sau khoảng 15 đến 30 phút. Mua trọn bộ thì lâu hơn.</p>'},
+ {k:'chuathay',q:'Đã chuyển tiền mà chưa nhận được?',r:/(da|roi|vua).*(chuyen|tra|mua|thanh toan).*(chua|khong|ko)|chua (nhan|thay|co) (duoc|bai|video|mail|email|thu|gi)|khong (nhan|thay|vao|mo) (duoc )?/,
+  a:()=>'<p>Bạn kiểm tra giúp 3 điểm: nội dung chuyển khoản có đúng mã đơn (SNCC và 6 số) không, thư có nằm trong mục Spam hoặc Quảng cáo không, và bạn có mở Drive bằng đúng Gmail đã đăng ký không.</p><p>Gõ mã đơn vào ô bên dưới để xem đơn đã nhận được tiền chưa. Vẫn vướng thì gửi câu hỏi kèm mã đơn.</p>',gui:1},
+ {k:'chon',q:'Tôi nên chọn gói nào?',r:/(nen|chon|hop|phu hop).*(goi|mua)|goi nao|bat dau tu dau|tu van goi/,
+  a:()=>{const g=(c,t)=>gia(c)?`<li>${t}: <b>${esc(P.find(x=>x.c===c).n)}</b>, ${gia(c)}</li>`:'';
+   return '<p>Bạn chọn theo việc đang làm:</p><ul>'+g('HV','Sinh viên hoặc mới đi làm, muốn học lần lượt từ đầu')+g('G17','Mới xuống công trường, cần nắm an toàn')+g('G1','Làm hồ sơ, nghiệm thu')+g('G2','Làm khối lượng, thanh toán')+g('G3','Lập và theo dõi tiến độ')+g('G4','Thi công cọc, tầng hầm')+g('G5','Sắp lên giám sát chính, chỉ huy phó')+g('G6','Làm hợp đồng, phát sinh')+'</ul><p>Bấm "Xem … bài trong gói" ở từng gói để xem danh sách trước khi mua.</p>'}},
+ {k:'gia',q:'Giá các gói đang bán?',r:/gia|bao nhieu|khuyen mai|uu dai|giam|re hon|chi phi/,a:()=>'<p>Các gói đang bán hôm nay:</p>'+dsBan()},
+ {k:'sap',q:'Gói nào sắp mở bán?',r:/sap (mo|ban|co|ra)|(khi nao|bao gio|ngay nao).*(mo|ban|ra|co goi)|chua (ban|mo)|goi moi/,a:()=>'<p>Các gói sắp mở, lúc 07:00:</p>'+dsSap()},
+ {k:'han',q:'Xem được trong bao lâu?',r:/thoi han|het han|vinh vien|tron doi|mai mai|may thang|xem (duoc )?(trong )?bao lau|12 thang|gia han/,
+  a:()=>'<p>Video xem được 12 tháng kể từ ngày thanh toán, trước khi hết hạn 7 ngày có email nhắc. Ebook và biểu mẫu Excel bạn tải về giữ luôn.</p>'},
+ {k:'thu',q:'Có được xem thử không?',r:/xem thu|hoc thu|dung thu|mien phi|free|demo|xem truoc/,
+  a:()=>'<p>Có. Trang sitenotecc.com cho xem 5 trang đầu ebook và danh sách bài của từng gói. Kênh YouTube Site Note CC có các bài miễn phí, xem trước để biết cách giảng.</p><p><a href="https://sitenotecc.com/goi/" target="_blank" rel="noopener">Xem thử các gói</a></p>'},
+ {k:'hoan',q:'Có hoàn tiền hoặc đổi gói không?',r:/hoan tien|tra lai|doi goi|doi tra|huy don|lay lai tien|refund/,
+  a:()=>'<p>Không. Đây là sản phẩm số giao ngay nên không hoàn tiền và không đổi gói. Bạn nên xem thử và đọc danh sách bài trước khi mua.</p>'},
+ {k:'gmail',r:/gmail|email khac|yahoo|outlook|doi (email|mail)|dien thoai|may tinh|iphone|android|ipad|tai (video|ve)|download/,
+  a:()=>'<p>Video xem trên Google Drive nên cần địa chỉ Gmail. Điện thoại và máy tính đều xem được, chỉ cần đăng nhập đúng Gmail đã đăng ký.</p><p>Gõ nhầm Gmail thì gửi câu hỏi kèm mã đơn để được kiểm tra.</p>',gui:1},
+ {k:'hv',r:/hoi vien|60 bai|42 bai|thanh vien/,
+  a:()=>`<p>Hội viên xem được 42 bài còn lại của lộ trình 60 bài trong 12 tháng${gia('HV')?', giá <b>'+gia('HV')+'</b>':''}. 18 bài kia miễn phí, đăng dần trên YouTube đến ngày 10/01/2027.</p><p>Hội viên bán riêng, các gói chuyên sâu không kèm Hội viên.</p>`},
+ {k:'tin',r:/lua dao|uy tin|tin duoc|an toan khong|mat khau|otp|co that/,
+  a:()=>'<p>Site Note CC không bao giờ hỏi mật khẩu, mã OTP hay thông tin thẻ. Bạn chỉ chuyển khoản theo mã QR hiện trên trang này. Bạn có thể xem thử ebook ở sitenotecc.com và các bài miễn phí trên YouTube trước khi quyết định.</p>'},
+ {k:'trong',r:/(trong goi|goi).*(co gi|gom|bao gom|nhung gi)|co (ebook|excel|bieu mau|tai lieu)|may (bai|video)|bao nhieu (bai|video)|noi dung/,
+  a:()=>'<p>Mỗi gói gồm video bài giảng, ebook PDF và biểu mẫu Excel, kèm 1 tài liệu thực hành tặng theo chủ đề. Bấm "Xem … bài trong gói" ở từng gói để xem đủ danh sách.</p>'}
+];
+const bd=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/\s+/g,' ').trim();
+const UT=['chuathay','hoan','thu','sap','han','trong','chon','hv','tin','nhan','gmail','mua','gia'];
+const timHD=s=>{const t=bd(s);if(/hoa don|nhieu nguoi|ca nhom|cho nhom|cho doi|\d+ (nguoi|suat|ban)\b|cong ty/.test(t))return null;for(const k of UT){const h=HD.find(x=>x.k===k);if(h.r.test(t))return h}return null};
+const ds=$('hd-ds');let hoiCuoi='',daMo=false;
+const them=(cls,html)=>{const d=document.createElement('div');d.className=cls;d.innerHTML=html;ds.appendChild(d);return d};
+const cuon=d=>{ds.scrollTop=Math.max(0,d.offsetTop-ds.offsetTop-10)};
+const goiY=(l)=>{const g=them('hd-g','');l.forEach(([t,f])=>{const b=document.createElement('button');b.type='button';b.textContent=t;b.addEventListener('click',f);g.appendChild(b)});return g};
+const nutCau=()=>HD.filter(h=>h.q).map(h=>[h.q,()=>traLoi(h,h.q)]);
+const traLoi=(h,cau)=>{hoiCuoi=cau;const q=them('hd-q',esc(cau));them('hd-a',h.a());
+ goiY([['Hỏi câu khác',()=>{const g=goiY(nutCau());cuon(g)}],['Chưa đúng ý, gửi câu hỏi',()=>moForm(h.q===cau?'':cau)]]);cuon(q)};
+const moForm=c=>{const cu=$('hd-form');if(cu)cu.closest('.hd-a').remove();
+ const d=them('hd-a hd-f',`<form id="hd-form" novalidate><b>Gửi câu hỏi cho Site Note CC</b>
+ <p>Câu này cần người đọc rồi mới trả lời, không có ngay. Câu trả lời gửi về email của bạn, thường trong 2 ngày.</p>
+ <label for="hd-nd">Câu hỏi</label><textarea id="hd-nd" maxlength="1500">${esc(c)}</textarea>
+ <label for="hd-em">Email nhận trả lời</label><input id="hd-em" type="email" maxlength="100" autocomplete="email" value="${esc($('email').value.trim())}">
+ <label for="hd-md">Mã đơn, nếu đã đăng ký</label><input id="hd-md" maxlength="12" placeholder="SNCC123456" autocomplete="off" value="${order?esc(order):''}">
+ <div class="err" id="hd-err" role="alert"></div><button class="btn alt" type="submit" style="margin-top:12px">Gửi câu hỏi</button></form>`);
+ cuon(d);
+ $('hd-form').addEventListener('submit',e=>{e.preventDefault();const er=$('hd-err'),b=e.target.querySelector('button'),nd=$('hd-nd').value.trim(),em=$('hd-em').value.trim();er.textContent='';
+  if(nd.length<5){er.textContent='Bạn viết câu hỏi giúp nhé.';return}
+  if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){er.textContent='Email chưa đúng, bạn kiểm tra lại nhé.';return}
+  b.disabled=true;b.textContent='Đang gửi…';
+  google.script.run.withSuccessHandler(()=>{d.remove();const x=them('hd-a','<p><b>Đã nhận câu hỏi.</b></p><p>Câu trả lời sẽ gửi về '+esc(em)+', thường trong 2 ngày. Bạn xem cả mục Spam nhé.</p>');goiY([['Hỏi câu khác',()=>{const g=goiY(nutCau());cuon(g)}]]);cuon(x)})
+  .withFailureHandler(x=>{b.disabled=false;b.textContent='Gửi câu hỏi';er.textContent=x&&x.message?x.message:'Chưa gửi được, bạn thử lại nhé.'})
+  .guiHoi({nd:nd,email:em,don:$('hd-md').value.trim(),goi:sel?sel.c:''})})};
+const xemDon=(ma,cau)=>{const q=them('hd-q',esc(cau)),a=them('hd-a','Đang xem đơn '+ma+'…');cuon(q);
+ const xong=t=>{a.innerHTML=t;goiY([['Gửi câu hỏi về đơn này',()=>moForm('Đơn '+ma+': ')],['Hỏi câu khác',()=>{const g=goiY(nutCau());cuon(g)}]]);cuon(q)};
+ google.script.run.withSuccessHandler(s=>xong(!s||s.st==='KHONG_CO'?'Không tìm thấy đơn '+ma+'. Bạn kiểm tra lại 6 số giúp nhé.':s.st==='DA_TT'?'Đơn '+ma+' đã nhận thanh toán. Bạn xem email (cả mục Spam) và mở thư mục Drive bằng đúng Gmail đã đăng ký. Video có sau khoảng 15 đến 30 phút, mua trọn bộ thì lâu hơn.':'Đơn '+ma+' chưa ghi nhận tiền về. Nếu vừa chuyển, bạn đợi vài phút rồi hỏi lại. Quá 15 phút thì gửi câu hỏi kèm mã đơn.'))
+ .withFailureHandler(()=>xong('Chưa xem được đơn lúc này, bạn thử lại sau ít phút.')).checkOrder(ma)};
+const moHD=()=>{$('hd').hidden=false;$('hd-nut').hidden=true;
+ if(!daMo){daMo=true;them('hd-a','<p>Chào bạn. Đây là hộp trả lời tự động về cách mua, giá và nội dung gói. Câu nào chưa có sẵn, bạn gửi lại để được trả lời qua email, thường trong 2 ngày.</p>');goiY(nutCau())}
+ $('hd-dong').focus({preventScroll:true})};
+const dongHD=()=>{$('hd').hidden=true;$('hd-nut').hidden=false;$('hd-nut').focus({preventScroll:true})};
+$('hd-nut').addEventListener('click',moHD);$('hd-dong').addEventListener('click',dongHD);
+$('hd').addEventListener('keydown',e=>{if(e.key==='Escape')dongHD()});
+$('hd-go').addEventListener('submit',e=>{e.preventDefault();const o=$('hd-o'),c=o.value.trim();if(!c)return;o.value='';
+ const m=c.toUpperCase().match(/SNCC\s*(\d{6})/);if(m){xemDon('SNCC'+m[1],c);return}
+ const h=timHD(c);if(h){traLoi(h,c);return}
+ const q=them('hd-q',esc(c));them('hd-a','Câu này chưa có sẵn câu trả lời. Bạn để lại email, câu trả lời sẽ gửi về đó.');moForm(c);cuon(q)});
+const sel0=<?!= JSON.stringify(selected) ?>;if(sel0&&P.find(p=>p.c===sel0))pick(sel0);if(sel0==='HOI')moHD();
+}
+</script>
+</body></html>
