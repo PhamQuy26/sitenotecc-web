@@ -58,7 +58,7 @@ def strip_br(s):
 
 # ---------------------------------------------------------------- layout
 NAV = [('/', 'Trang chủ'), ('/bai-viet/', 'Bài viết'), ('/cong-cu/', 'Công cụ tính'),
-       ('/goi/', 'Các gói học'), ('/ve-site-note-cc/', 'Về chúng tôi')]
+       ('/goi/', 'Các gói học'), ('/tro-choi/', 'Trò chơi'), ('/ve-site-note-cc/', 'Về chúng tôi')]
 
 
 def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra_head=''):
@@ -83,7 +83,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=4">
+<link rel="stylesheet" href="/static/style.css?v=5">
 <script src="/static/dem.js?v=3" defer></script>
 {ld}{extra_head}
 </head>

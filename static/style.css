@@ -131,3 +131,6 @@ footer .copy{display:block;margin-top:16px;color:#8fa3ba}
 @media(max-width:760px){.card.game{grid-template-columns:1fr}}
 .card.game b,.card.game .sub{display:block}
 .card.game b{font-size:1.2rem;margin-bottom:4px}
+/* menu sáu mục: máy tính bảng xuống dòng riêng, điện thoại xếp 3 cột để mục nào cũng thấy */
+@media(max-width:940px){header.top .wrap{flex-wrap:wrap;gap:6px;padding-top:6px;padding-bottom:6px}header nav{order:3;flex-basis:100%}header.top .btn{margin-left:auto}}
+@media(max-width:640px){header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}header nav a{text-align:center;padding:.3em .2em;font-size:.9rem}}
