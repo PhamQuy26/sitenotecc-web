@@ -58,7 +58,7 @@ def strip_br(s):
 
 # ---------------------------------------------------------------- layout
 NAV = [('/', 'Trang chủ'), ('/bai-viet/', 'Bài viết'), ('/cong-cu/', 'Công cụ tính'),
-       ('/goi/', 'Các gói học'), ('/tro-choi/', 'Trò chơi'), ('/ve-site-note-cc/', 'Về chúng tôi')]
+       ('/goi/', 'Các gói học'), ('/tro-choi/tat-ca/', 'Trò chơi'), ('/ve-site-note-cc/', 'Về chúng tôi')]
 
 
 def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra_head=''):
@@ -83,7 +83,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=5">
+<link rel="stylesheet" href="/static/style.css?v=6">
 <script src="/static/dem.js?v=3" defer></script>
 {ld}{extra_head}
 </head>
@@ -509,6 +509,30 @@ TOOLS = [
 ]
 
 
+GAMES = [
+    {'path': '/tro-choi/', 'img': 'og-game.png', 'ten': 'Kỹ sư du ký',
+     'mo_ta': '18 màn theo đời một kỹ sư: soi bản vẽ, ép cọc, giữ chu kỳ tầng, trực bão, đấu thầu.'},
+    {'path': '/tro-choi/an-toan/', 'img': 'og-ve-nha-an-toan.png', 'ten': 'Về nhà an toàn',
+     'mo_ta': '21 màn về an toàn công trường: đồ bảo hộ, vật rơi, giàn giáo, cẩu, điện, hố đào, sơ cứu.'},
+    {'path': '/tro-choi/nha-thuan-huong/', 'img': 'og-game.png', 'ten': 'Nhà thuận hướng',
+     'mo_ta': '24 màn để hiểu ngôn ngữ phong thủy của chủ nhà: la bàn, hướng cửa, đặt bếp, động thổ.'},
+]
+
+
+def game_cards():
+    return '<div class="cards">' + ''.join(
+        f'<a class="card game" href="{g["path"]}"><img src="{g["path"]}{g["img"]}" alt="Hình trong game {e(g["ten"])}" width="1200" height="630" loading="lazy">'
+        f'<b>{e(g["ten"])}</b><span class="sub">{e(g["mo_ta"])}</span></a>' for g in GAMES) + '</div>'
+
+
+def build_games():
+    page('/tro-choi/tat-ca/', 'Trò chơi cho kỹ sư xây dựng',
+         'Ba game miễn phí cho kỹ sư xây dựng: một đời kỹ sư, an toàn công trường và phong thủy nhà ở. Chơi ngay trên điện thoại.',
+         f'''<section class="wrap"><h1>Trò chơi</h1>
+<p class="lead">Học nghề bằng cách chơi. Miễn phí, chơi ngay trên điện thoại, không cần đăng ký.</p>
+{game_cards()}{gift_box("tro-choi")}</section>''', og_img='/tro-choi/og-game.png')
+
+
 def build_tools(P):
     cards = ''.join(f'<a class="card tool" href="/cong-cu/{s}/"><b>{e(t)}</b><span class="sub">{e(d)}</span></a>' for s, t, d, _ in TOOLS)
     page('/cong-cu/', 'Công cụ tính miễn phí cho kỹ sư xây dựng',
@@ -549,7 +573,7 @@ def build_static_pages(P, arts):
 </div></section>
 <section class="wrap"><h2>Bài mới</h2><div class="cards">{"".join(article_card(a) for a in latest)}</div>
 <p><a href="/bai-viet/">Xem tất cả bài viết ›</a></p></section>
-<section class="wrap"><h2>Chơi thử một đời kỹ sư</h2><a class="card game" href="/tro-choi/"><img src="/tro-choi/og-game.png" alt="Hình trong game Kỹ sư du ký" width="1200" height="630" loading="lazy"><div><b>Kỹ sư du ký</b><span class="sub">Game 18 màn: soi bản vẽ, ép cọc, giữ chu kỳ tầng, trực bão, đấu thầu. Chơi miễn phí ngay trên điện thoại, không cần đăng ký.</span></div></a></section>
+<section class="wrap"><h2>Vừa chơi vừa học nghề</h2>{game_cards()}</section>
 <section class="wrap"><h2>Công cụ tính miễn phí</h2><div class="cards">{tools}</div></section>
 {f'<section class="wrap"><h2>Cầm tay chỉ việc</h2><p>{e(NHOM["mo_ta_cam_tay"])}</p>{sap_mo_the()}<p><a href="{CAM_TAY_URL}">Xem video thử và nội dung ba gói ›</a></p></section>' if sap_mo_bat() else ""}
 <section class="wrap"><h2>Gói học nổi bật</h2><div class="cards">{feat}</div><p><a href="/goi/">Xem cả 43 gói ›</a></p></section>
@@ -624,15 +648,15 @@ def main():
     os.makedirs(os.path.join(OUT, 'dang-ky'))
     with open(os.path.join(OUT, 'dang-ky', 'index.html'), 'w', encoding='utf-8') as f:
         f.write(dk)
-    # Game "Kỹ sư du ký": tệp tự chứa, tự nạp dem.js nên không qua khuôn page(); chỉ bỏ thẻ claude:search
-    tc_src, tc_out = os.path.join(ROOT, 'tools', 'tro-choi'), os.path.join(OUT, 'tro-choi')
-    os.makedirs(tc_out)
-    with open(os.path.join(tc_src, 'index.html'), encoding='utf-8') as f:
-        game = re.sub(r'<meta name="claude:search"[^>]*>\n', '', f.read())
-    with open(os.path.join(tc_out, 'index.html'), 'w', encoding='utf-8') as f:
-        f.write(game)
-    shutil.copy(os.path.join(tc_src, 'og-game.png'), tc_out)
-    SITEMAP.append(SITE + '/tro-choi/')
+    # Mỗi game là một thư mục tự chứa, tự nạp dem.js nên không qua khuôn page(); chỉ bỏ thẻ claude:search
+    shutil.copytree(os.path.join(ROOT, 'tools', 'tro-choi'), os.path.join(OUT, 'tro-choi'))
+    for g in GAMES:
+        fp = os.path.join(OUT, g['path'].strip('/'), 'index.html')
+        with open(fp, encoding='utf-8') as f:
+            game = re.sub(r'<meta name="claude:search"[^>]*>\n', '', f.read())
+        with open(fp, 'w', encoding='utf-8') as f:
+            f.write(game)
+        SITEMAP.append(SITE + g['path'])
     rootdir = os.path.join(ROOT, 'root')  # file xác minh Google Search Console, chép thẳng vào gốc trang
     for fn in os.listdir(rootdir):
         shutil.copy(os.path.join(rootdir, fn), OUT)
@@ -643,6 +667,7 @@ def main():
     build_cam_tay(P)
     build_goi(P)
     build_tools(P)
+    build_games()
     build_static_pages(P, arts)
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
