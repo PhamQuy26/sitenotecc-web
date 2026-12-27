@@ -518,6 +518,8 @@ GAMES = [
      'mo_ta': '24 màn để hiểu ngôn ngữ phong thủy của chủ nhà: la bàn, hướng cửa, đặt bếp, động thổ.'},
     {'path': '/tro-choi/lap-thep/', 'img': 'og-game.png', 'ten': 'Lắp thép đúng bản vẽ',
      'mo_ta': '4 màn đọc bản vẽ rồi tự tay lắp cốt thép cột, vách, dầm, sàn, đúng trình tự ngoài công trường.'},
+    {'path': '/tro-choi/lap-cop-pha/', 'img': 'og-game.png', 'ten': 'Lắp cốp pha',
+     'mo_ta': '2 màn lên khuôn cột, dầm, sàn: cốp pha ván với giàn Ringlock, rồi cốp pha nhôm.'},
 ]
 
 
@@ -529,7 +531,7 @@ def game_cards():
 
 def build_games():
     page('/tro-choi/tat-ca/', 'Trò chơi cho kỹ sư xây dựng',
-         'Bốn game miễn phí cho kỹ sư xây dựng: một đời kỹ sư, an toàn công trường, phong thủy nhà ở và lắp cốt thép. Chơi ngay trên điện thoại.',
+         'Năm game miễn phí cho kỹ sư xây dựng: một đời kỹ sư, an toàn công trường, phong thủy nhà ở, lắp cốt thép và cốp pha. Chơi ngay trên điện thoại.',
          f'''<section class="wrap"><h1>Trò chơi</h1>
 <p class="lead">Học nghề bằng cách chơi. Miễn phí, chơi ngay trên điện thoại, không cần đăng ký.</p>
 {game_cards()}{gift_box("tro-choi")}</section>''', og_img='/tro-choi/og-game.png')

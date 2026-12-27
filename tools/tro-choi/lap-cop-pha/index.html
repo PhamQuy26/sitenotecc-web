@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lắp cốp pha</title>
+<meta name="description" content="Chơi miễn phí: đọc bản vẽ rồi tự tay lắp cốp pha cột, dầm, sàn bằng ván phủ phim và bằng nhôm, đúng vị trí, đúng trình tự như ngoài công trường.">
+<link rel="canonical" href="https://sitenotecc.com/tro-choi/lap-cop-pha/">
+<link rel="icon" href="https://sitenotecc.com/static/favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Site Note CC">
+<meta property="og:title" content="Lắp cốp pha: đọc bản vẽ, lắp từng món, lên cả hệ cột dầm sàn">
+<meta property="og:description" content="Hai màn, cốp pha ván và cốp pha nhôm. Bạn lắp đúng được bao nhiêu món? Chơi miễn phí trên Site Note CC.">
+<meta property="og:url" content="https://sitenotecc.com/tro-choi/lap-cop-pha/">
+<meta property="og:image" content="https://sitenotecc.com/tro-choi/lap-cop-pha/og-game.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#13345a">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap">
+<style>
+:root{color-scheme:light;--navy:#13345a;--navy2:#0d2540;--yel:#ffd166;--org:#f7a01c;--ink:#1d2733;--mut:#556273;--line:#d5dde8;--ok:#1f7f47;--bad:#a32c1c;--paper:#fffdf6}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--navy2);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden;-webkit-text-size-adjust:100%}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid #1b7fd6;outline-offset:2px}
+h1,h2,h3,p,ul,ol{margin:0}ul,ol{padding-left:20px}li+li{margin-top:4px}
+a{color:#1b5fa8}
+[hidden]{display:none!important}
+#app{height:100%;display:flex;flex-direction:column;max-width:1360px;margin:0 auto;background:var(--navy)}
+#hud{flex:none;display:flex;align-items:center;gap:10px;padding:6px 12px;color:#fff;min-height:54px}
+#hud .who{flex:1;overflow:hidden}
+#hud b{display:block;line-height:1.25;font-size:15.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#pb{height:8px;border-radius:4px;background:#ffffff2b;overflow:hidden;margin-top:5px;max-width:460px}
+#pb i{display:block;height:100%;width:0;background:var(--yel);transition:width .3s}
+#hs{font-weight:800;color:var(--yel);white-space:nowrap;font-size:15px}
+.ib{width:44px;height:44px;border-radius:12px;border:1px solid #ffffff3d;background:#ffffff14;color:#fff;flex:none;display:grid;place-items:center;padding:0}
+.ib svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#bar{flex:none;display:flex;gap:10px;padding:0 12px 8px;justify-content:space-between}
+.seg{display:flex;background:var(--navy2);border-radius:12px;padding:3px;gap:3px}
+.seg button{border:0;background:none;color:#d5e0ee;border-radius:9px;min-height:42px;padding:4px 16px;font-weight:600;font-size:15px;white-space:nowrap}
+.seg button[aria-pressed=true]{background:#fff;color:var(--navy)}
+#m1 button{padding:4px 22px;font-weight:800}#m1 button[aria-pressed=true]{background:var(--org);color:#111}
+#stage{position:relative;flex:1;overflow:hidden;background:#cfe3ef}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block;touch-action:none}
+#sheet{position:absolute;inset:0;overflow:auto;background:#f4f7fb;padding:14px;color:var(--navy)}
+#sheet h2{font-size:21px;line-height:1.2;font-weight:800}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,460px),1fr));gap:14px;margin-top:10px}.vs figure:last-child:nth-child(odd){grid-column:1/-1}
+.vs figure{margin:0;background:#fff;border:2px solid var(--navy);padding:6px}
+.vs canvas{display:block;width:100%}
+.vs figcaption{border-top:2px solid var(--navy);padding:5px 4px 0;font-weight:800;font-size:14.5px}
+.gc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin-top:14px;font-size:15px;color:var(--ink)}
+.gc b{color:var(--navy)}
+.kt{margin-top:14px;border:2px solid var(--navy);display:flex;flex-wrap:wrap;font-size:13.5px;background:#fff}.kt span{padding:5px 12px;border-right:2px solid var(--navy);flex:1 1 auto}
+#ui.home{background:none}#ui.home #title>div:first-child{background:#fffdf6e6;border-radius:16px;padding:18px 22px}
+#ui{position:absolute;inset:0;overflow:auto;display:flex;flex-direction:column;padding:12px}
+#ui.thru{pointer-events:none;justify-content:flex-end;overflow:hidden}#ui.thru>*{pointer-events:auto}
+#modal{position:absolute;inset:0;background:#0d2540a8;display:none;z-index:8;padding:10px;overflow:auto}
+#modal.on{display:flex}
+.card{background:var(--paper);border-radius:16px;padding:18px;box-shadow:0 10px 30px #0d254055;margin:auto;width:min(640px,100%)}
+.card h2{font-size:26px;line-height:1.18;color:var(--navy);font-weight:800;margin-bottom:8px}
+.card p+p,.card ul+p,.card p+ul{margin-top:9px}
+.tag{display:inline-block;background:var(--navy);color:#fff;border-radius:8px;padding:2px 10px;font-size:14px;font-weight:600;margin-bottom:8px}
+.how{background:#e9f0f8;border-radius:12px;padding:12px 14px;margin-top:12px}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.btn{flex:1 1 130px;background:var(--org);color:#111;font-weight:800;border:0;border-radius:12px;padding:10px 16px;min-height:48px;line-height:1.2;box-shadow:0 3px 0 #b8720a;display:grid;place-items:center;text-align:center;text-decoration:none}
+.btn:active{transform:translateY(2px);box-shadow:0 1px 0 #b8720a}
+.btn.g{background:#fff;color:var(--navy);box-shadow:0 3px 0 #b9c5d4}
+.btn.fb{background:#1768d8;color:#fff;box-shadow:0 3px 0 #0d448f}
+.btn:disabled{opacity:.45;cursor:default}
+.stars{font-size:46px;line-height:1;letter-spacing:6px;color:#d3d9e1}.stars i{font-style:normal;color:var(--org)}
+.goi{display:block;margin-top:12px;border:2px solid var(--org);background:#fff6e2;border-radius:12px;padding:10px 14px;color:var(--ink);text-decoration:none}.goi b{color:#1b5fa8;text-decoration:underline}
+.gift{margin-top:14px;background:var(--navy);color:#fff;border-radius:14px;padding:14px}.gift b{font-size:18px;color:var(--yel)}.gift .btn{margin-top:12px}
+.src{font-size:14px;color:var(--mut);margin-top:10px}
+/* thanh vật tư */
+#dock{flex:none;background:var(--paper);border-top:4px solid var(--org);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+#say{display:flex;gap:10px;align-items:center;height:62px}
+#msg{flex:1;height:100%;overflow:auto;display:flex;border-radius:10px;padding:2px 10px;font-size:15px;line-height:1.38}#msg span{margin:auto 0}
+#msg.ok{background:#e2f4e9;color:#14552f}#msg.bad{background:#fde6e1;color:#7d1f12}#msg.tip{background:#fff1cf}
+#say .btn{flex:none;min-height:46px;padding:8px 16px}
+#tray{display:flex;gap:8px;overflow-x:auto;padding:8px 0 4px;scrollbar-width:thin}
+.pt{flex:none;width:112px;border:2px solid var(--line);border-radius:12px;background:#fff;padding:4px 5px 6px;font-size:13px;line-height:1.22;font-weight:600;display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px}
+.pt canvas{width:84px;height:46px;flex:none}
+.pt[aria-pressed=true]{border-color:var(--org);background:#fff1cf;box-shadow:0 0 0 2px var(--org)}
+/* tựa */
+#title{margin:auto;width:min(1000px,100%);display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:center}
+#title h1{font-size:clamp(42px,6vw,74px);line-height:.98;font-weight:800;color:var(--navy);letter-spacing:-.02em}
+#title .lead{font-size:18px;font-weight:600;color:var(--navy2);margin-top:12px;max-width:30em}
+.lvs{display:grid;gap:12px}
+.lvb{display:grid;grid-template-columns:120px 1fr;gap:14px;align-items:center;text-align:left;background:var(--paper);border:0;border-radius:16px;padding:12px;box-shadow:0 5px 0 #0d25403d}
+.lvb canvas{width:120px;height:92px;background:#dfeaf3;border-radius:10px}
+.lvb b{display:block;font-size:20px;line-height:1.2;color:var(--navy)}.lvb small{display:block;font-size:14.5px;color:var(--mut);margin-top:3px}
+.lvb em{font-style:normal;color:#b45f00;font-weight:800}
+.lvb:disabled{opacity:.72;cursor:default}
+/* học vật tư */
+.ln{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:center}
+.ln canvas{width:100%;aspect-ratio:4/3;background:#e4edf5;border-radius:12px}
+.ln dl{margin:0}.ln dt{font-weight:800;color:var(--navy);font-size:14.5px;margin-top:8px}.ln dd{margin:0}
+.opt{display:block;width:100%;text-align:left;background:#fff;border:2px solid var(--line);border-radius:12px;padding:10px 14px;min-height:48px;margin-top:9px;font-weight:600}
+.opt.y{border-color:var(--ok);background:#e6f6ec}.opt.n{border-color:var(--bad);background:#fdebe8}
+/* chỉnh kích */
+#adj{background:var(--paper);border-radius:16px;padding:14px;margin:0 auto;width:min(520px,100%);box-shadow:0 10px 30px #0d254055}
+#adj .g{position:relative;height:42px;border-radius:21px;background:#cfe39a;margin:10px 0;overflow:hidden;border:2px solid #6c8130}
+#adj .g:before{content:"";position:absolute;left:calc(50% - 32px);width:64px;top:0;bottom:0;border:solid #40521a;border-width:0 2px}
+#adj .g i{position:absolute;top:4px;width:44px;height:30px;border-radius:16px;background:#f7fce4;border:2px solid #8aa04a;transform:translateX(-50%);transition:left .15s}
+#adj .row{margin-top:8px}
+@media(max-width:700px){#title{grid-template-columns:1fr;gap:16px}#title .lead{font-size:16px}.ln{grid-template-columns:1fr;gap:8px}.ln canvas{aspect-ratio:2/1}.card{padding:14px}.card h2{font-size:23px}#bar{padding:0 8px 6px;gap:6px}.seg button{padding:4px 9px;font-size:14px}#m1 button{padding:4px 11px}#say{height:auto;flex-wrap:wrap;gap:6px}#msg{flex:1 1 100%;height:74px;font-size:14.5px}#say .btn{flex:1;min-height:44px}#dock{padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}.pt{width:98px;font-size:12.5px}.lvb{grid-template-columns:92px 1fr}.lvb canvas{width:92px;height:74px}}
+@media(max-height:560px){#hud{min-height:46px;padding:1px 12px}#bar{padding-bottom:4px}.seg button{min-height:36px}#say{height:48px}.pt{width:auto;flex-direction:row;max-width:190px}.pt canvas{width:56px;height:32px}#tray{padding:4px 0 2px}}
+@media(max-width:480px){#bar{gap:6px;padding:0 8px 8px}.seg{padding:3px;gap:2px}#m2{flex:1}.seg button,#m1 button{padding:4px 7px;font-size:13px;letter-spacing:-.01em}#m2 button{flex:1 1 auto}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="hud" hidden>
+    <button class="ib" id="bP" aria-label="Tạm dừng"><svg viewBox="0 0 24 24"><path d="M9 5v14M15 5v14"/></svg></button>
+    <div class="who"><b id="hT"></b><div id="pb"><i></i></div></div>
+    <span id="hs"></span>
+    <button class="ib" id="bS" aria-label="Âm thanh"></button>
+  </div>
+  <div id="bar" hidden>
+    <div class="seg" id="m1" role="group" aria-label="Chế độ"><button data-m="bv">Bản vẽ</button><button data-m="ld">Lắp đặt</button></div>
+    <div class="seg" id="m2" role="group" aria-label="Góc nhìn"><button data-v="E">Mặt đứng</button><button data-v="P">Mặt bằng</button><button id="bZ" aria-label="Đổi cận cảnh và toàn cảnh">Toàn cảnh</button></div>
+  </div>
+  <div id="stage">
+    <canvas id="cv" tabindex="0" aria-label="Khung lắp đặt. Chọn vật tư, dùng phím mũi tên để dời, Enter để lắp."></canvas>
+    <div id="sheet" hidden></div>
+    <div id="ui"></div>
+    <div id="modal"></div>
+  </div>
+  <div id="dock" hidden>
+    <div id="say"><div id="msg" role="status"><span></span></div><button class="btn g" id="bH">Gợi ý</button><button class="btn" id="bL" hidden>Lắp vào đây</button></div>
+    <div id="tray" role="group" aria-label="Kho vật tư"></div>
+  </div>
+</div>
+<script>
+{
+'use strict';
+/* ===== Cấu hình: đổi chỗ đặt game thì sửa GAME và các thẻ og ở đầu tệp ===== */
+const SITE='https://sitenotecc.com/',GAME=SITE+'tro-choi/lap-cop-pha/',QUA=SITE+'dang-ky/?p=qua&src=web-game-lap-cop-pha';
+const FBS='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(GAME);
+/* Bộ đếm lượt xem sẵn có của trang, chỉ nạp khi game chạy trên sitenotecc.com */
+if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=3';s.defer=true;document.head.append(s)}
+const KEY='sncc-lap-cop-pha-v1',OPEN=/[?&]mo=1/.test(location.search); /* ?mo=1 mở sẵn cả hai màn khi duyệt */
+const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const fresh=()=>({stars:[0,0],mute:false,run:[null,null]});
+let S=fresh();
+try{const o=JSON.parse(localStorage.getItem(KEY));if(o&&Array.isArray(o.stars)&&Array.isArray(o.run))S=Object.assign(fresh(),o)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+
+/* ===== Âm thanh ===== */
+let ac;
+function beep(f,t,d,g,ty){const o=ac.createOscillator(),q=ac.createGain();o.type=ty;o.frequency.value=f;q.gain.setValueAtTime(g,t);q.gain.exponentialRampToValueAtTime(.0008,t+d);o.connect(q).connect(ac.destination);o.start(t);o.stop(t+d)}
+function snd(k){if(S.mute)return;try{ac=ac||new(window.AudioContext||window.webkitAudioContext)();if(ac.state==='suspended')ac.resume();const t=ac.currentTime;
+  if(k==='ok'){beep(1250,t,.05,.07,'square');beep(620,t+.05,.16,.08,'triangle')}else if(k==='bad'){beep(150,t,.25,.08,'sawtooth')}else if(k==='win')[392,523,659,784].forEach((f,i)=>beep(f,t+i*.12,.4,.08,'triangle'));else beep(430,t,.06,.05,'triangle')}catch(e){}}
+
+/* ===== Mô hình: mọi chi tiết là khối theo mm. x dọc trục ngang, y từ trục A ra trước, z cao độ.
+   Mặt đứng nhìn từ trước vào (x,z). Mặt bằng nhìn từ trên xuống (x,y). Hai góc nhìn luôn cùng một sản phẩm. ===== */
+const B=(m,x0,x1,y0,y1,z0,z1)=>({k:'b',m,x:[x0,x1],y:[y0,y1],z:[z0,z1]});
+const Cz=(m,x,y,z0,z1,r=24)=>({k:'c',a:'z',m,r,x:[x-r,x+r],y:[y-r,y+r],z:[z0,z1]});
+const Cx=(m,x0,x1,y,z,r=24)=>({k:'c',a:'x',m,r,x:[x0,x1],y:[y-r,y+r],z:[z-r,z+r]});
+const Cy=(m,x,y0,y1,z,r=24)=>({k:'c',a:'y',m,r,x:[x-r,x+r],y:[y0,y1],z:[z-r,z+r]});
+const L=(m,p,q,w=40)=>({k:'l',m,p,q,w,x:[Math.min(p[0],q[0]),Math.max(p[0],q[0])],y:[Math.min(p[1],q[1]),Math.max(p[1],q[1])],z:[Math.min(p[2],q[2]),Math.max(p[2],q[2])]});
+const MAT={ply:['#4b362c','#1e130d'],h50:['#bdb7a9','#5f594c'],h100:['#8f9da3','#3f4a50'],ring:['#c6cfd3','#5b6870'],jack:['#aab3b3','#4b5557'],alu:['#d9dfe2','#75838c'],ca:['#c0cbd2','#596a76'],xg:['#cbd4d8','#566773'],ph:['#b3c2cc','#475a68'],sc:['#d2d6cb','#666f5c'],la:['#8d989f','#3e484f'],tie:['#a39a72','#4a4428'],nut:['#d2b250','#6b5313'],nem:['#c79a3a','#5c420f'],conc:['#bcbdb8','#7c7d78'],re:['#9a5638','#5e2f1b'],oil:['#e8d9a0','#8b7430'],red:['#c9543c','#7e2416'],do:['#cf3d2e','#6f1a12'],go:['#cfa56a','#7a5729'],vang:['#ecc92f','#7f6908'],trang:['#e9ebe6','#80847c'],den:['#33363a','#15171a'],phuy:['#2f6fa8','#173c5e'],prop:['#4d8ab8','#214c6d'],nhua:['#5e9a72','#2c5238'],muc:['#1b4fa0','#1b4fa0'],trong:['#3a4249','#22282d']};
+const SH=(h,k)=>{const n=parseInt(h.slice(1),16),f=v=>clamp(Math.round(v*k),0,255);return`rgb(${f(n>>16)},${f(n>>8&255)},${f(n&255)})`};
+
+const YR=[500,1700,2300,3500]; /* hàng chống dọc dầm */
+const Gl=(g,m,x0,x1,y0,y1,z0,z1,e)=>({...B(m,x0,x1,y0,y1,z0,z1),g,...e}),Ren=o=>({...o,ren:1});
+const chan=(x,y,h)=>[Gl('bd','jack',x-75,x+75,y-75,y+75,0,10),Ren(Cz('jack',x,y,10,h,19)),Gl('tv','nut',x-95,x+95,y-16,y+16,h-40,h-8)];
+const dia=(x,y,z)=>Gl('dia','ring',x-60,x+60,y-60,y+60,z-5,z+5);
+const dung=(x,z,n)=>YR.flatMap(y=>[Cz('ring',x,y,z,z+n*500),Cz('ring',x,y,z,z+75,31),...Array.from({length:n},(_,i)=>dia(x,y,z+250+i*500))]);
+const kichU=(x,z,h)=>YR.flatMap(y=>[Ren(Cz('jack',x,y,z,z+h-8,19)),Gl('tv','nut',x-95,x+95,y-16,y+16,z+4,z+36),Gl('bd','jack',x-75,x+75,y-60,y+60,z+h-8,z+h),B('jack',x-75,x-67,y-60,y+60,z+h,z+h+50),B('jack',x+67,x+75,y-60,y+60,z+h,z+h+50)]);
+/* giằng ngang: ống và hai đầu kẹp có nêm */
+const gX=(x0,x1,y,z)=>[Cx('ring',x0+16,x1-16,y,z,22),Gl('dk','ring',x0,x0+36,y-18,y+18,z-62,z+62),Gl('dk','ring',x1-36,x1,y-18,y+18,z-62,z+62)];
+const gY=(x,y0,y1,z)=>[Cy('ring',x,y0+16,y1-16,z,22),Gl('dk','ring',x-18,x+18,y0,y0+36,z-62,z+62),Gl('dk','ring',x-18,x+18,y1-36,y1,z-62,z+62)];
+/* bát và tán chuồn ở đầu ty: a trục ty, f mặt gông, k phía */
+const dauTy=(a,f,k,u,v)=>{const b=[Math.min(f,f+k*16),Math.max(f,f+k*16)],t=[Math.min(f+k*16,f+k*46),Math.max(f+k*16,f+k*46)];return a==='x'?[Gl('bat','nut',...b,u-58,u+58,v-58,v+58,{a}),Gl('tc','nut',...t,u-60,u+60,v-60,v+60,{a})]:[Gl('bat','nut',u-58,u+58,...b,v-58,v+58,{a}),Gl('tc','nut',u-60,u+60,...t,v-26,v+26,{a})]};
+/* cây chống SPP: đế, ống ngoài, ren và đai vặn, ống trong, bản đầu */
+const chongS=(x,y,z,r)=>[Gl('bd','ring',x-75,x+75,y-75,y+75,0,8),Cz('ring',x,y,8,r-90,31),Ren(Cz('ring',x,y,r-90,r,33)),Gl('tv','nut',x-95,x+95,y-18,y+18,r-60,r-24),Cz('ring',x,y,r,z-8,23),Gl('bd','ring',x-75,x+75,y-75,y+75,z-8,z)];
+/* ván cắt từ tấm 1220×2440: chia đoạn dài hơn 2440 tại mối nối */
+const vanY=(x0,x1,noi,z0,z1)=>[B('ply',x0,x1,250,noi,z0,z1),B('ply',x0,x1,noi,3750,z0,z1)],vanZ=(x0,x1,y0,y1)=>[B('ply',x0,x1,y0,y1,0,2440),B('ply',x0,x1,y0,y1,2440,2600)];
+const doiX=(x0,x1,y,z0,h)=>[B('h100',x0,x1,y-60,y-10,z0,z0+h),B('h100',x0,x1,y+10,y+60,z0,z0+h)];
+const cx1=(p,q)=>{const m=t=>p.map((v,i)=>v+(q[i]-v)*t);return[Ren(L('ring',p,q,30)),L('do',m(.12),m(.88),56)]};
+/* tấm đáy dầm DE và hai thanh V bắt thành dầm */
+const daD=(a,b)=>[{...B('alu',-150,150,a,b,2536,2600),rib:1},...[-1,1].flatMap(k=>[B('ca',k>0?150:-214,k>0?214:-150,a,b,2592,2600),B('ca',k>0?150:-157,k>0?157:-150,a,b,2536,2592)])];
+const xienCot=(z,hx,fx)=>[-1,1].flatMap(s=>[...cx1([s*hx,0,z],[s*fx,0,60]),Gl('bd','ring',s*fx-80,s*fx+80,-60,60,0,20),...cx1([0,s*hx,z],[0,s*fx*.8,60])]);
+const thepCot=[-190,-65,65,190].flatMap(x=>[-190,190].map(y=>Cz('re',x,y,0,3500,11))).concat(Array.from({length:12},(_,i)=>({...B('re',-205,205,-205,205,150+i*200,158+i*200),dai:1})));
+const COT=B('conc',-250,250,-250,250,0,2600),C2={...B('conc',-250,250,3750,4250,0,2600),noE:1};
+/* ===== Hình vật tư: mỗi món là một mô hình ba chiều đúng tiết diện, tô sáng rồi vẽ ra canvas.
+   Trục: x sang phải, y ra trước, z lên. Chiều dài có thể rút ngắn cho dễ nhìn, tiết diện giữ đúng dáng thật. ===== */
+function khoi3(fn){const F=[];let X=p=>p;const q=(m,p,tx)=>F.push({m,p:p.map(X),tx});
+  const uv=(a,u,v,l)=>a==='z'?[u,v,l]:a==='x'?[l,u,v]:[u,l,v];
+  const cat=P=>{const I=P.map((_,i)=>i),R=[],cr=(a,b,d)=>(b[0]-a[0])*(d[1]-a[1])-(b[1]-a[1])*(d[0]-a[0]);let ar=0;P.forEach((p,i)=>{const r=P[(i+1)%P.length];ar+=p[0]*r[1]-r[0]*p[1]});if(ar<0)I.reverse();
+    let g=0;while(I.length>2&&g++<400){let ok=false;for(let i=0;i<I.length;i++){const n=I.length,a=P[I[(i+n-1)%n]],b=P[I[i]],d=P[I[(i+1)%n]],k=cr(a,b,d);if(Math.abs(k)<1e-9){I.splice(i,1);ok=true;break}if(k<0)continue;if(I.some(j=>{const p=P[j];return p!==a&&p!==b&&p!==d&&cr(a,b,p)>=0&&cr(b,d,p)>=0&&cr(d,a,p)>=0}))continue;R.push([a,b,d]);I.splice(i,1);ok=true;break}if(!ok)break}return R};
+  const k={q,
+    ext(m,a,P,l0,l1){P.forEach((p,i)=>{const r=P[(i+1)%P.length];q(m,[uv(a,...p,l0),uv(a,...r,l0),uv(a,...r,l1),uv(a,...p,l1)])});for(const t of cat(P)){q(m,t.map(p=>uv(a,...p,l0)));q(m,t.map(p=>uv(a,...p,l1)))}},
+    box(m,x0,x1,y0,y1,z0,z1){k.ext(m,'z',[[x0,y0],[x1,y0],[x1,y1],[x0,y1]],z0,z1)},
+    /* dải giữa hai đường kính: ống rỗng, đĩa, vành */
+    band(m,a,cu,cv,ra,rb,l0,l1,a0=0,a1=Math.PI*2,n=28){const at=(r,t)=>{const R=typeof r==='function'?r(t):r;return[cu+Math.cos(t)*R,cv+Math.sin(t)*R]};
+      for(let i=0;i<n;i++){const t=a0+(a1-a0)*i/n,w=a0+(a1-a0)*(i+1)/n,A=at(ra,t),B2=at(ra,w),C=at(rb,w),D=at(rb,t);for(const l of[l0,l1])q(m,ra?[uv(a,...A,l),uv(a,...B2,l),uv(a,...C,l),uv(a,...D,l)]:[uv(a,cu,cv,l),uv(a,...C,l),uv(a,...D,l)]);q(m,[uv(a,...D,l0),uv(a,...C,l0),uv(a,...C,l1),uv(a,...D,l1)]);if(ra)q(m,[uv(a,...A,l0),uv(a,...B2,l0),uv(a,...B2,l1),uv(a,...A,l1)])}
+      if(a1-a0<6.2)for(const t of[a0,a1]){const A=at(ra,t),D=at(rb,t);q(m,[uv(a,...A,l0),uv(a,...D,l0),uv(a,...D,l1),uv(a,...A,l1)])}},
+    cyl(m,a,cu,cv,r,l0,l1,r2=0){k.band(m,a,cu,cv,r2,r,l0,l1)},
+    con(m,a,cu,cv,r0,r1,l0,l1,n=24){for(let i=0;i<n;i++){const t=i/n*6.2832,w=(i+1)/n*6.2832,p=(r,b,l)=>uv(a,cu+Math.cos(b)*r,cv+Math.sin(b)*r,l);q(m,[p(r0,t,l0),p(r0,w,l0),p(r1,w,l1),p(r1,t,l1)]);q(m,[uv(a,cu,cv,l0),p(r0,t,l0),p(r0,w,l0)]);q(m,[uv(a,cu,cv,l1),p(r1,t,l1),p(r1,w,l1)])}},
+    ren(m,a,cu,cv,r,l0,l1,st=12){for(let l=l0;l<l1-1;l+=st){const e=Math.min(l1,l+st),h=(l+e)/2;k.con(m,a,cu,cv,r*.84,r,l,h,14);k.con(m,a,cu,cv,r,r*.84,h,e,14)}},
+    /* thép hộp rỗng, bo góc */
+    hop(m,a,cu,cv,w,h,l0,l1,t=5){const vien=(w,h,r)=>[[1,1,0],[-1,1,1],[-1,-1,2],[1,-1,3]].flatMap(([sx,sy,j])=>[0,1,2,3].map(i=>{const g=(j+i/3)*Math.PI/2;return[cu+sx*(w/2-r)+Math.cos(g)*r,cv+sy*(h/2-r)+Math.sin(g)*r]}));const A=vien(w,h,8),I=vien(w-2*t,h-2*t,4);A.forEach((p,i)=>{const j=(i+1)%A.length,r=A[j],s=I[i],u=I[j];for(const l of[l0,l1])q(m,[uv(a,...p,l),uv(a,...r,l),uv(a,...u,l),uv(a,...s,l)]);q(m,[uv(a,...p,l0),uv(a,...r,l0),uv(a,...r,l1),uv(a,...p,l1)]);q('trong',[uv(a,...s,l0),uv(a,...u,l0),uv(a,...u,l1),uv(a,...s,l1)])})},
+    /* lỗ: đĩa tối nằm sát mặt */
+    lo(a,cu,cv,l,r=9,m='trong'){const P=[];for(let i=0;i<14;i++)P.push(uv(a,cu+Math.cos(i/14*6.2832)*r,cv+Math.sin(i/14*6.2832)*r,l));q(m,P)},
+    ve(f,g){const o=X;X=p=>o(f(p));g();X=o},
+    rot(a,deg,g,c=[0,0,0]){const r=deg*Math.PI/180,C=Math.cos(r),S2=Math.sin(r);k.ve(p=>{const[x,y,z]=[p[0]-c[0],p[1]-c[1],p[2]-c[2]];const n=a==='x'?[x,y*C-z*S2,y*S2+z*C]:a==='y'?[x*C+z*S2,y,-x*S2+z*C]:[x*C-y*S2,x*S2+y*C,z];return[n[0]+c[0],n[1]+c[1],n[2]+c[2]]},g)},
+    doi(x,y,z,g){k.ve(p=>[p[0]+x,p[1]+y,p[2]+z],g)},
+    /* ván phủ phim: hai mặt phim nâu sẫm, bốn cạnh lộ lớp gỗ. d: trục bề dày */
+    van(x0,x1,y0,y1,z0,z1,d='z'){const b=[[x0,x1],[y0,y1],[z0,z1]],i=d==='x'?0:d==='y'?1:2,[j,h]=[0,1,2].filter(e=>e!==i),f=(ax,vl)=>{const[o1,o2]=[0,1,2].filter(e=>e!==ax);q('ply',[[0,0],[1,0],[1,1],[0,1]].map(([s,t])=>{const p=[];p[ax]=vl;p[o1]=b[o1][s];p[o2]=b[o2][t];return p}),ax===i?'phim':['lop',i,b[i][0],b[i][1]])};for(const e of[0,1,2])for(const v of b[e])f(e,v)},
+    /* đĩa hoa thị Ringlock: tám cạnh, tám lỗ */
+    dia(a,cu,cv,l){const R=t=>{const u=((t%(Math.PI/4))+Math.PI/4)%(Math.PI/4)-Math.PI/8;return 60/Math.cos(u)*.94};k.band('ring',a,cu,cv,24,33,l-5,l+5);k.band('ring',a,cu,cv,49,R,l-5,l+5,0,Math.PI*2,32);for(let i=0;i<8;i++){const t=i*Math.PI/4;k.band('ring',a,cu,cv,32,50,l-5,l+5,t-.13,t+.13,1)}},
+    /* tay vặn hai tai của kích */
+    tay(a,cu,cv,l){k.cyl('nut',a,cu,cv,32,l-16,l+16);for(const s of[-1,1])k.ext('nut',a,[[cu+s*24,cv-15],[cu+s*92,cv-10],[cu+s*100,cv],[cu+s*92,cv+10],[cu+s*24,cv+15]],l-8,l+8)},
+    /* tán chuồn hai tai và bát vuông dập gân, ty chạy theo x; s: phía ngoài */
+    tan(x,s=1){k.con('nut','x',0,0,24,17,x,x+s*30);for(const t of[-1,1])k.ext('nut','x',[[t*10,-15],[t*44,6],[t*62,34],[t*50,42],[t*30,24],[t*10,17]],x+s*7,x+s*20)},
+    bat(x,s=1){const f=(r,c)=>[[-r,-r+c],[-r+c,-r],[r-c,-r],[r,-r+c],[r,r-c],[r-c,r],[-r+c,r],[-r,r-c]];k.ext('nut','x',f(58,12),x,x+s*6);const A=f(44,20),D=f(20,8);A.forEach((p,i)=>{const j=(i+1)%8;q('nut',[[x+s*6,...p],[x+s*6,...A[j]],[x+s*22,...D[j]],[x+s*22,...D[i]]])});q('nut',D.map(p=>[x+s*22,...p]))},
+    /* tấm nhôm nằm ngửa: mặt dưới phẳng, mặt trên lộ khung và gân; lỗ chốt cách đều trên thành khung */
+    tam(l,w,o={}){const h=63,t=9,g=o.g||300;k.box('alu',0,l,0,w,0,5);k.box('alu',0,l,0,t,0,h);k.box('alu',0,l,w-t,w,0,h);k.box('alu',0,t,0,w,0,h);k.box('alu',l-t,l,0,w,0,h);for(let x=g;x<l-60;x+=g){k.box('alu',x-4,x+4,t,w-t,4,46);k.box('alu',x-17,x+17,t,w-t,46,51)}
+      for(let x=50;x<l-20;x+=o.b||100)k.lo('y',x,38,w+.8,9);for(let y=50;y<w-20;y+=50)k.lo('x',y,38,l+.8,9);if(o.nhan!==0)k.box('vang',l*.5-50+g*.4,l*.5+20+g*.4,w*.35,w*.35+45,5,6.5)},
+    /* tiết diện dầm xương, đầu chống: mặt trên phẳng rộng 150, sườn có gờ, cao 125 */
+    xg(m,x0,x1){k.ext(m,'x',[[-75,125],[75,125],[75,84],[62,78],[62,14],[75,10],[75,0],[42,0],[42,9],[-42,9],[-42,0],[-75,0],[-75,10],[-62,14],[-62,78],[-75,84]],x0,x1)},
+    ledger(x,s){k.ext('ring','y',[[x-s*30,-28],[x-s*30,28],[x,40],[x+s*34,40],[x+s*34,10],[x+s*12,7],[x+s*12,-7],[x+s*34,-10],[x+s*34,-40],[x,-40]],-17,17);k.ext('nem','y',[[x+s*16,74],[x+s*34,74],[x+s*27,-72],[x+s*19,-72]],-5,5)}
+  };fn(k);return F}
+const TXC=[[218,186,138],[150,104,62]];
+function anh3(cv2,F,W,H,goc=[38,26]){const d=2,ss=W>150?1.5:2,w=Math.ceil(W*d*ss),h=Math.ceil(H*d*ss),a=goc[0]*Math.PI/180,b=goc[1]*Math.PI/180,ca=Math.cos(a),sa=Math.sin(a),cb=Math.cos(b),sb=Math.sin(b);
+  const R=[ca,-sa,0],U=[-sa*sb,-ca*sb,cb],D=[sa*cb,ca*cb,sb],dot=(p,q)=>p[0]*q[0]+p[1]*q[1]+p[2]*q[2];let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;
+  const G2=F.map(f=>{const p=f.p.map(v=>{const x=dot(R,v),y=dot(U,v);x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y);return[x,y,dot(D,v)]});let n=[0,0,0];for(let i=0;i<p.length;i++){const u=p[i],v=p[(i+1)%p.length];n[0]+=(u[1]-v[1])*(u[2]+v[2]);n[1]+=(u[2]-v[2])*(u[0]+v[0]);n[2]+=(u[0]-v[0])*(u[1]+v[1])}const l=Math.hypot(...n)||1,s=n[2]<0?-1/l:1/l;n=n.map(v=>v*s);return{p,n,m:f.m,tx:f.tx}});
+  const pad=(W>150?20:3)*d*ss,s=Math.min((w-2*pad)/(x1-x0),(h-2*pad)/(y1-y0)),ox=w/2-(x0+x1)/2*s,oy=h/2+(y0+y1)/2*s,Z=new Float32Array(w*h).fill(-1e9),I=new Int32Array(w*h).fill(-1);
+  G2.forEach((f,id)=>{const P=f.p.map(v=>[ox+v[0]*s,oy-v[1]*s,v[2]]);for(let i=1;i<P.length-1;i++){const[A,B2,C]=[P[0],P[i],P[i+1]],ar=(B2[0]-A[0])*(C[1]-A[1])-(B2[1]-A[1])*(C[0]-A[0]);if(Math.abs(ar)<1e-6)continue;
+    const ax=Math.max(0,Math.floor(Math.min(A[0],B2[0],C[0]))),bx=Math.min(w-1,Math.ceil(Math.max(A[0],B2[0],C[0]))),ay=Math.max(0,Math.floor(Math.min(A[1],B2[1],C[1]))),by=Math.min(h-1,Math.ceil(Math.max(A[1],B2[1],C[1])));
+    for(let y=ay;y<=by;y++)for(let x=ax;x<=bx;x++){const e=((B2[0]-x)*(C[1]-y)-(B2[1]-y)*(C[0]-x))/ar,g=((C[0]-x)*(A[1]-y)-(C[1]-y)*(A[0]-x))/ar,t=1-e-g;if(e<-.001||g<-.001||t<-.001)continue;const z=e*A[2]+g*B2[2]+t*C[2],k=y*w+x;if(z>Z[k]){Z[k]=z;I[k]=id}}}});
+  const co=G2.map(f=>{const c=parseInt((MAT[f.m]||MAT.ring)[0].slice(1),16),rgb=[c>>16,c>>8&255,c&255],n=f.n,l=Math.max(0,n[0]*-.42+n[1]*.66+n[2]*.62),sp=Math.pow(Math.max(0,n[0]*-.24+n[1]*.38+n[2]*.89),14)*(BONG[f.m]??.28);return{rgb,k:.5+.58*l,sp:sp*255}});
+  const im=new ImageData(w,h),q=im.data,far=(x1-x0+y1-y0)*.011;
+  for(let y=0;y<h;y++)for(let x=0;x<w;x++){const k=y*w+x,i=I[k];if(i<0)continue;const f=G2[i],c=co[i];let[r,g,bl]=c.rgb,kk=c.k,sp=c.sp;
+    if(f.tx){const sx=(x-ox)/s,sy=(oy-y)/s,z=Z[k],at=j=>R[j]*sx+U[j]*sy+D[j]*z;if(f.tx==='phim'){const v=at(0)+at(1)*.8+at(2)*.6,t=.5+.5*Math.sin(v*.0045);r+=26*t;g+=20*t;bl+=16*t;if(((at(0)*.7+at(1))%260+260)%260<5)r+=16,g+=11,bl+=6}else{const u=(at(f.tx[1])-f.tx[2])/(f.tx[3]-f.tx[2]),e=Math.floor(u*7)%2;[r,g,bl]=u<.08||u>.92?[62,42,33]:TXC[e]}}
+    let ed=0;const cmp=(X,Y)=>{if(X<0||Y<0||X>=w||Y>=h)return 1;const j=I[Y*w+X];if(j<0)return 1;if(j===i)return 0;const m=G2[j];if(Z[k]-Z[Y*w+X]>far)return 1;return f.n[0]*m.n[0]+f.n[1]*m.n[1]+f.n[2]*m.n[2]<.82||f.m!==m.m&&f.m==='trong'?.6:0};ed=Math.max(cmp(x+1,y),cmp(x-1,y),cmp(x,y+1),cmp(x,y-1));
+    const v=kk*(1-ed*.55);q[k*4]=Math.min(255,r*v+sp);q[k*4+1]=Math.min(255,g*v+sp);q[k*4+2]=Math.min(255,bl*v+sp);q[k*4+3]=255}
+  const t=document.createElement('canvas');t.width=w;t.height=h;t.getContext('2d').putImageData(im,0,0);cv2.width=W*d;cv2.height=H*d;const c=cv2.getContext('2d');c.imageSmoothingQuality='high';c.drawImage(t,0,0,W*d,H*d)}
+const BONG={ply:.3,conc:0,red:.05,go:.05,trong:0,alu:.35,oil:.1};
+const kho3=new Map();
+function iso(cv2,key){const W=cv2.clientWidth||+cv2.dataset.w||84,H=cv2.clientHeight||+cv2.dataset.h||46,v=V[key];if(v&&v.cat){catVe(cv2,W,H,v.cat);return}
+  const id=key+W+'x'+H;let a=kho3.get(id);if(!a){a=document.createElement('canvas');const h=HINH[key];anh3(a,khoi3(h.f||h),W,H,h.goc);kho3.set(id,a)}cv2.width=a.width;cv2.height=a.height;cv2.getContext('2d').drawImage(a,0,0)}
+
+const lan=(k,x,y)=>k.doi(x,y,0,()=>{k.cyl('trang','x',0,38,37,0,235);k.cyl('trong','x',0,38,10,235,238);k.cyl('ring','x',0,38,5,235,268);k.box('ring',263,273,-4,4,36,120);k.box('ring',110,273,-4,4,112,121);k.box('ring',110,120,-4,4,112,170);k.cyl('red','z',115,0,15,165,320)});
+const ongRing=n=>({goc:[30,30],f:k=>{const L=n*190;k.cyl('ring','x',0,0,24,0,L,20);k.cyl('ring','x',0,0,31,L-8,L+75,24);k.lo('y',L+38,0,31.5,7);for(let i=0;i<n;i++)k.dia('x',0,0,95+i*190)}});
+const giang=L=>({goc:[24,24],f:k=>{k.cyl('ring','x',0,0,24,26,L-26,20);k.ledger(0,-1);k.ledger(L,1)}});
+const hopGay=(k,w,h,y,z,L=760)=>{k.hop('h50','x',y,z,w,h,L*.5+22,L);k.hop('h50','x',y,z,w,h,0,L*.5-22)};
+const tyMoc=(k,L)=>{k.ren('tie','x',0,0,10,0,L,11);k.bat(110,-1);k.tan(86,-1);k.bat(L-110,1);k.tan(L-86,1)};
+const scP=(H,t=7)=>[[0,0],[0,H],[100,H],[100,H-52],[88,H-60],[88,H-52],[93,H-46],[93,H-t],[t,H-t],[t,t],[34,t],[34,0]];
+const scH=H=>({goc:[52,18],f:k=>{k.ve(p=>[p[0],100-p[1],p[2]],()=>k.ext('sc','x',scP(H),0,560));for(let x=50;x<560;x+=75)k.lo('y',x,H-28,100.8,8)}});
+const HINH={
+ van:{goc:[30,34],f:k=>{for(let i=0;i<4;i++)k.van(i*8,2440+i*8,-i*10,1220-i*10,i*52,i*52+40)}},
+ cu:{goc:[36,30],f:k=>{k.box('conc',0,520,0,360,-70,0);k.q('muc',[[60,176,.8],[470,176,.8],[470,184,.8],[60,184,.8]]);for(const x of[150,370]){k.cyl('re','z',x,150,9,0,120);for(let z=12;z<118;z+=16)k.cyl('re','z',x,150,11,z,z+5)}k.cyl('re','x',165,34,9,70,450)}},
+ dau:{goc:[34,24],f:k=>{k.cyl('phuy','z',0,0,115,0,260);for(const z of[0,86,172,250])k.cyl('phuy','z',0,0,121,z,z+10);k.cyl('ring','z',50,30,22,260,282);k.cyl('oil','z',-20,-10,60,260,262);lan(k,190,120)}},
+ dau2:{goc:[34,24],f:k=>{k.ext('trang','y',[[-110,0],[110,0],[110,220],[60,262],[20,262],[20,236],[-60,236],[-60,262],[-110,250]],-70,70);k.cyl('prop','z',40,0,26,262,296);k.box('prop',-70,70,70,72,60,170);lan(k,190,120)}},
+ nhot:{goc:[34,24],f:k=>{k.cyl('den','z',0,0,112,0,240);for(const z of[0,118,230])k.cyl('red','z',0,0,118,z,z+10);k.cyl('den','z',0,0,96,240,241);k.ext('den','z',[[60,90],[180,70],[290,110],[330,170],[250,220],[150,200],[80,190]],0,3)}},
+ v500:{goc:[26,38],f:k=>{k.van(0,2440,0,500,0,30);k.van(2540,2700,0,500,0,30)}},
+ v536:{goc:[26,38],f:k=>{k.van(0,2440,0,536,0,30);k.van(2540,2700,0,536,0,30)}},
+ vd:{goc:[24,40],f:k=>{k.van(0,2440,0,300,0,30);k.van(2540,3600,0,300,0,30)}},
+ vt:{goc:[18,20],f:k=>{k.van(0,2440,0,30,0,368,'y');k.van(2540,3600,0,30,0,368,'y')}},
+ vn:{goc:[18,20],f:k=>{k.van(0,2440,0,30,0,518,'y');k.van(2540,3600,0,30,0,518,'y')}},
+ vs:{goc:[30,36],f:k=>k.van(0,2440,0,1220,0,36)},
+ h50:{goc:[44,24],f:k=>hopGay(k,50,50,0,0,470)},
+ h100:{goc:[44,22],f:k=>hopGay(k,50,100,0,0,520)},
+ g100:{goc:[44,24],f:k=>{hopGay(k,50,100,0,0,560);hopGay(k,50,100,72,0,560);for(const x of[90,440])k.box('ring',x,x+40,-24,96,-56,-50)}},
+ h50d:{goc:[44,26],f:k=>{hopGay(k,50,50,0,0,480);hopGay(k,50,50,72,0,480);for(const x of[80,370])k.box('ring',x,x+40,-24,96,-31,-25)}},
+ ty:{goc:[36,22],f:k=>tyMoc(k,560)},
+ tyb:{goc:[36,22],f:k=>{tyMoc(k,560);k.cyl('trang','x',0,0,19,190,370,13);for(const x of[172,370])k.con('nhua','x',0,0,x<200?30:20,x<200?20:30,x,x+18)}},
+ xien:{goc:[14,14],f:k=>k.rot('y',-24,()=>{k.cyl('do','x',0,0,30,130,760,25);k.ren('ring','x',0,0,17,40,135,12);k.ren('ring','x',0,0,17,755,850,12);k.cyl('nut','x',0,0,36,118,146);k.cyl('nut','x',0,0,36,744,772);k.cyl('nut','z',600,0,7,-70,70);k.box('ring',0,46,-26,26,-22,22);k.cyl('ring','y',14,0,11,-44,44);k.rot('y',24,()=>{k.box('ring',-70,80,-65,65,-62,-52);k.box('ring',-22,48,-44,-34,-54,26);k.box('ring',-22,48,34,44,-54,26);for(const x of[-50,60])for(const y of[-48,48])k.lo('z',x,y,-51,9)});k.box('ring',850,888,-26,26,-22,22);k.box('ring',886,900,-60,60,-62,62);for(const y of[-42,42])for(const z of[-42,42])k.lo('x',y,z,900.8,8)})},
+ doi:{goc:[24,14],f:k=>{k.box('go',-20,150,-16,16,430,470);k.cyl('trang','x',0,450,24,30,100);k.cyl('trang','z',65,24,2.5,120,430);k.cyl('nut','z',65,24,13,104,122);k.cyl('nut','z',65,24,34,56,104);k.con('nut','z',65,24,3,34,-20,56);k.doi(230,0,0,()=>{k.box('vang',0,46,-14,14,-20,470);for(const z of[60,225,390]){k.q('nhua',[[9,14.8,z-16],[37,14.8,z-16],[37,14.8,z+16],[9,14.8,z+16]])}})}},
+ de:{goc:[34,28],f:k=>{k.box('jack',-75,75,-75,75,0,9);for(const x of[-54,54])for(const y of[-54,54])k.lo('z',x,y,9.8,9);k.ren('jack','z',0,0,19,9,330,11);k.tay('z',0,0,120)}},
+ u:{goc:[34,24],f:k=>{k.ren('jack','z',0,0,19,0,280,11);k.tay('z',0,0,110);k.box('jack',-78,78,-55,55,280,288);k.box('jack',-78,-70,-55,55,280,360);k.box('jack',70,78,-55,55,280,360);for(const s of[-1,1])k.ext('jack','y',[[s*18,280],[s*62,280],[s*18,236]],-4,4)}},
+ gach:{goc:[44,24],f:k=>{k.box('red',0,180,0,80,0,80);for(const y of[24,56])for(const z of[24,56])k.lo('x',y,z,180.8,12);for(const z of[14,27,40,53,66])k.box('red',2,178,80,82,z-3,z+3)}},
+ c10:ongRing(2),c15:ongRing(3),c25:ongRing(5),ng6:giang(420),ng12:giang(780),
+ gx:{goc:[16,18],f:k=>k.rot('y',-38,()=>{k.cyl('ring','x',0,0,17,30,770,13);for(const[x,s]of[[0,-1],[800,1]]){k.box('ring',x-(s>0?44:-4),x+(s>0?-4:44),-8,8,-20,20);k.cyl('ring','y',x,0,22,-14,14);k.cyl('nut','y',x,0,10,-22,22);k.doi(x,0,0,()=>k.rot('y',38,()=>{k.ledger(s*34,s)}))}})},
+ tb:{goc:[30,16],f:k=>{for(const g of[90,215,335])k.rot('z',g,()=>k.rot('y',22,()=>{k.box('go',-12,12,-14,14,-430,-10);k.con('ring','z',0,0,4,14,-470,-430)}));k.cyl('vang','z',0,0,58,-10,4);k.cyl('den','z',0,0,42,4,30);for(const g of[0,2.1,4.2])k.cyl('den','z',Math.cos(g)*40,Math.sin(g)*40,12,4,26);k.ext('vang','x',[[-46,30],[46,30],[46,96],[28,124],[-28,124],[-46,96]],-62,58);k.cyl('trang','x',0,80,31,58,112);k.cyl('trong','x',0,80,25,112,113);k.cyl('den','x',0,80,17,-100,-62);k.cyl('den','y',10,76,15,46,62);k.doi(270,-60,-470,()=>{k.box('trang',0,64,0,16,0,720);for(let z=20;z<700;z+=60){k.box('do',4,34,16,17,z,z+30);k.box('den',34,60,16,17,z+30,z+45)}})}},
+ keo:{goc:[34,24],f:k=>{k.band('oil','y',0,64,38,64,0,48);k.band('go','y',0,64,32,38,0,48);k.band('oil','y',95,46,28,46,-60,-20);k.doi(220,0,0,()=>{k.box('red',0,190,-22,22,70,105);for(let x=4;x<184;x+=15)k.ext('oil','x',[[-20,70],[20,70],[32,0],[-32,0]],x,x+11);k.rot('y',12,()=>k.cyl('go','z',95,0,11,100,330),[95,0,100])})}},
+ go:{goc:[34,28],f:k=>{for(const[y,s]of[[0,1],[130,-1]])k.ve(p=>[s>0?p[0]:420-p[0],p[1]+y,p[2]],()=>k.ext('go','y',[[0,0],[420,0],[420,78],[0,12]],0,95))}},
+ w25:{goc:[30,40],f:k=>{k.tam(1500,250);k.box('alu',1500,1550,0,250,0,7);k.box('alu',1500,1508,0,250,0,63);for(const x of[300,600,900,1200])k.box('trong',x+130,x+158,249.5,251,2,14)}},
+ w30:{goc:[30,40],f:k=>{k.tam(1500,300);k.box('alu',1500,1550,0,300,0,7);for(const x of[300,600,900,1200])k.box('trong',x+130,x+158,299.5,301,2,14)}},
+ ws:{goc:[34,42],f:k=>{k.tam(350,250);k.doi(430,0,0,()=>k.tam(300,250,{nhan:0}))}},
+ b20:{goc:[32,42],f:k=>k.tam(600,200,{g:200})},b30:{goc:[32,42],f:k=>k.tam(600,300,{g:200})},b30x:{goc:[32,42],f:k=>k.tam(600,650,{g:200})},
+ d:{goc:[32,44],f:k=>k.tam(1200,600)},
+ ca:{goc:[42,34],f:k=>{k.ext('ca','x',[[0,0],[64,0],[64,7],[7,7],[7,64],[0,64]],0,560);for(let x=40;x<560;x+=50){k.lo('z',x,38,7.8,8);k.lo('y',x,38,7.8,8)}}},
+ la:{goc:[28,46],f:k=>{for(const y of[0,95]){k.ext('la','z',[[0,y],[58,y],[66,y+7],[78,y+7],[86,y],[494,y],[502,y+7],[514,y+7],[522,y],[580,y],[580,y+38],[522,y+38],[514,y+31],[502,y+31],[494,y+38],[86,y+38],[78,y+31],[66,y+31],[58,y+38],[0,y+38]],0,5);for(const x of[24,556])k.lo('z',x,y+19,5.6,10)}}},
+ chot:{goc:[40,24],f:k=>{k.con('nut','x',0,0,17,29,0,10);k.cyl('nut','x',0,0,29,10,17);k.cyl('nut','x',0,0,16,17,92);k.con('nut','x',0,0,16,11,92,104);k.box('trong',48,82,-4,4,-16.6,16.6);k.ext('nem','y',[[52,74],[80,74],[70,-52],[54,-52]],-3.5,3.5);k.lo('y',66,62,4,5);k.doi(150,0,-40,()=>k.rot('y',90,()=>{k.ext('nem','y',[[-60,0],[-60,32],[64,20],[64,4]],-3.5,3.5);k.lo('y',-48,17,4,5)},[0,0,16]))}},
+ gong:{goc:[38,26],f:k=>{k.hop('h50','x',0,0,50,50,0,620);for(const x of[150,430]){k.box('nut',x,x+60,-34,-26,-40,44);k.box('nut',x,x+60,-34,34,-36,-28);k.ext('nut','x',[[26,-36],[34,-36],[34,52],[26,60]],x+4,x+56);k.cyl('nut','y',x+30,-52,13,-60,60);k.ext('nem','x',[[42,30],[48,30],[48,-84],[42,-84]],x+18,x+42)}}},
+ bi:{goc:[50,16],f:k=>{k.ve(p=>[p[0],100-p[1],p[2]],()=>{k.ext('sc','x',[[0,0],[0,150],[100,150],[100,87],[93,87],[93,143],[7,143],[7,7],[64,7],[64,0]],0,300)});for(const x of[0,293])k.ve(p=>[p[0],100-p[1],p[2]],()=>k.ext('sc','x',[[0,0],[64,0],[64,87],[100,87],[100,150],[0,150]],x,x+7));for(let x=50;x<300;x+=50)k.lo('y',x,115,100.8,9);for(const z of[30,60])k.lo('x',70,z,300.8,8);for(const y of[30,65])k.lo('x',y,118,300.8,8)}},
+ sc:scH(150),sc10:scH(100),
+ de105:{goc:[32,42],f:k=>{k.tam(1050,300,{g:350});for(const s of[0,1])k.ve(p=>[p[0],s?300+p[1]:-p[1],p[2]],()=>{k.ext('ca','x',[[0,0],[64,0],[64,7],[7,7],[7,63],[0,63]],0,1050);for(let x=50;x<1050;x+=100)k.lo('z',x,38,7.8,9)})}},
+ de90:{goc:[32,42],f:k=>{k.tam(900,300,{g:300});for(const s of[0,1])k.ve(p=>[p[0],s?300+p[1]:-p[1],p[2]],()=>{k.ext('ca','x',[[0,0],[64,0],[64,7],[7,7],[7,63],[0,63]],0,900);for(let x=50;x<900;x+=100)k.lo('z',x,38,7.8,9)})}},
+ ph:{goc:[28,16],f:k=>{k.ve(p=>[p[0]*(.45+.55*p[2]/125),p[1],p[2]],()=>k.xg('ph',-150,150));k.cyl('ph','z',0,0,25,-115,8,19);for(const x of[-95,-50,50,95])k.lo('y',x,104,75.8,8)}},
+ phs:{goc:[28,16],f:k=>{k.xg('ph',-150,150);k.cyl('ph','z',0,0,25,-115,8,19);for(const x of[-120,-70,-20,30,80,125])k.lo('y',x,104,75.8,8)}},
+ mb:{goc:[28,18],f:k=>{k.ve(p=>[p[0]+(p[0]>450?1:-1)*(1-p[2]/125)*58,p[1],p[2]],()=>k.xg('xg',0,900));for(let x=40;x<900;x+=75)k.lo('y',x,104,75.8,8);for(const x of[110,790])k.lo('y',x,46,62.8,13)}},
+ eb:{goc:[28,18],f:k=>{k.ve(p=>[p[0]+(1-p[2]/125)*58,p[1],p[2]],()=>k.xg('xg',0,450));for(let x=40;x<450;x+=60)k.lo('y',x,104,75.8,8);k.lo('y',400,46,62.8,13)}},
+ jb:{goc:[34,28],f:k=>{for(const y of[0,110]){k.ext('ca','x',[[y,0],[y+46,0],[y+46,9],[y+12,9],[y+12,50],[y,50]],0,420);for(const x of[60,360])k.lo('y',x,32,y+12.8,10)}for(const x of[60,360]){k.con('nut','y',x,32,14,20,-52,-44);k.cyl('nut','y',x,32,9,-44,210);k.ext('nem','y',[[x-9,62],[x+9,62],[x+5,-4],[x-5,-4]],186,192)}}},
+ spp:{goc:[26,22],f:k=>{const ban=x=>{const P=[];for(let i=0;i<40;i++){const t=i/40*6.2832,r=62+20*Math.cos(4*t-Math.PI);P.push([Math.cos(t)*r,Math.sin(t)*r])}k.ext('ring','x',P,x-4,x+4);for(const y of[-1,1])for(const z of[-1,1])k.lo('x',y*44,z*44,x+4.8,8)};ban(0);k.cyl('ring','x',0,0,30,4,410,26);k.ren('ring','x',0,0,32,390,470,11);k.cyl('nut','x',0,0,42,430,456);k.box('nut',436,450,-78,78,-8,8);k.cyl('ring','x',0,0,23,410,820,19);for(let x=500;x<810;x+=52)k.lo('y',x,0,23.8,7);k.cyl('nut','y',500,0,6,-56,56);ban(824)}},
+ son:{goc:[34,22],f:k=>{k.cyl('do','z',0,0,42,0,170);k.con('trang','z',0,0,42,18,170,192);k.cyl('trang','z',0,0,13,192,212);k.lo('y',0,204,13.8,3);k.box('trang',-30,30,41,43,50,120);k.doi(90,-10,0,()=>k.rot('x',90,()=>{k.tam(300,220,{g:150,nhan:0});},[0,0,0]))}}
+};
+HINH.man0=HINH.man1=null;
+HINH.man0={goc:[38,20],f:k=>{k.van(0,500,0,26,0,900,'y');for(const x of[40,250,460])k.hop('h50','z',x,52,50,50,0,900);for(const z of[120,440,770])for(const e of[-32,32])k.hop('h50','x',128,z+e,100,50,-110,610);for(const z of[120,440,770])for(const x of[-70,570]){k.cyl('tie','y',x,z,9,60,250);k.ve(p=>[x+p[1],182+(p[0]),z+p[2]],()=>{k.bat(0,1);k.tan(24,1)})}}};
+HINH.man1={goc:[38,20],f:k=>{for(const x of[0,254])k.ve(p=>[x+250-p[1],p[2],p[0]],()=>k.tam(900,250,{nhan:x?1:0}));for(const z of[150,450,750])k.ve(p=>[252+p[1],64+p[0]*.6,z+p[2]],()=>{k.cyl('nut','x',0,0,20,0,12);k.ext('nem','x',[[-10,44],[14,44],[8,-60],[-8,-60]],12,18)});for(const z of[230,690]){k.hop('h50','x',90,z,50,50,-60,570);for(const x of[110,380]){k.box('nut',x,x+44,112,120,z-40,z+52)}}}};
+
+/* sơ đồ cắt từ tấm nguyên 1220×2440: mỗi tấm là danh sách [x,y,dài,rộng,chữ] */
+function catVe(cn,W,H,ds){const d=2;cn.width=W*d;cn.height=H*d;const c=cn.getContext('2d');c.scale(d,d);c.fillStyle='#fff';c.fillRect(0,0,W,H);const nho=H<260,n=nho?1:ds.length,z=W<420?10.5:12,L=nho?20:34,Tp=nho?16:20,gap=26,s=Math.min((W-L-10)/2440,(H-Tp-10-gap*(n-1))/(1220*n)),ox=L+(W-L-10-2440*s)/2;
+  const vua=(ch,w,h)=>{let k=Math.min(z,h*.8);c.font='600 '+k+'px "Be Vietnam Pro",sans-serif';const m=c.measureText(ch).width;if(m>w-6)k*=(w-6)/m;return k};
+  ds.slice(0,n).forEach((t,i)=>{const y0=Tp+i*(1220*s+gap);c.fillStyle='#e9e2d6';c.fillRect(ox,y0,2440*s,1220*s);c.save();c.beginPath();c.rect(ox,y0,2440*s,1220*s);c.clip();c.strokeStyle='#b9a98e';c.lineWidth=1;c.beginPath();for(let x=-1300;x<2440;x+=90){c.moveTo(ox+x*s,y0+1220*s);c.lineTo(ox+(x+1220)*s,y0)}c.stroke();c.restore();
+    for(const[x,y,w,h,ch]of t.r){c.fillStyle='#4b362c';c.fillRect(ox+x*s,y0+y*s,w*s,h*s);c.strokeStyle='#f3e4cb';c.lineWidth=1.6;c.strokeRect(ox+x*s,y0+y*s,w*s,h*s);let q=ch,k=vua(q,w*s,h*s);if(k<8){q=ch.split(',')[0];k=vua(q,w*s,h*s)}if(k>=6.5)txt(c,q,ox+(x+w/2)*s,y0+(y+h/2)*s,k,'#fff')}
+    c.strokeStyle='#13345a';c.lineWidth=1.4;c.strokeRect(ox,y0,2440*s,1220*s);if(!nho)txt(c,t.t,ox,y0-10,z,'#13345a','left');nho?txt(c,'2440',ox+1220*s,y0-8,z,'#13345a'):txt(c,'2440',ox+2440*s,y0-10,z,'#13345a','right');c.save();c.translate(ox-(nho?9:13),y0+610*s);c.rotate(-Math.PI/2);txt(c,'1220',0,0,z,'#13345a');c.restore()})}
+const CATCOT=[{t:'Tấm 1 và 2, cắt như nhau',r:[[0,0,2440,500,'500×2440'],[0,504,2440,536,'536×2440'],[0,1044,500,160,'500×160'],[504,1044,536,160,'536×160']]}],
+ CATDAM=[{t:'Tấm 1',r:[[0,0,2440,518,'518×2440, thành ngoài'],[0,522,2440,368,'368×2440, thành trong'],[0,894,2440,300,'300×2440, đáy']]},{t:'Tấm 2',r:[[0,0,1060,518,'518×1060'],[0,522,1060,368,'368×1060'],[0,894,1060,300,'300×1060']]}];
+
+/* ===== Vật tư: n tên, q quy cách, f dùng để làm gì, w lắp ở đâu, no: vì sao không dùng ===== */
+const V={
+ van:{n:'Ván phủ phim 18',q:'Khổ bán ngoài thị trường 1220×2440, dày 18',f:'Tấm nguyên để cắt ra mọi ván cột, dầm, sàn. Hai mặt phủ phim nâu bóng, cạnh thấy các lớp gỗ dán chéo.',w:'Bãi gia công. Cắt xong phải sơn lại cạnh cho nước không ngấm vào ruột ván.'},
+ cat:{n:'Cắt ván cho đỡ hao',q:'Cột 2 tấm, dầm 2 tấm',f:'Không tấm nào dài quá 2440. Cột cao 2600 nên nối thêm 160, dầm dài 3500 nên nối thêm 1060.',w:'Mối nối phải có hộp chạy qua sau lưng. Mối nối đáy dầm và thành dầm đặt so le.',cat:[...CATCOT,...CATDAM]},
+ cu:{n:'Cữ định vị chân',q:'Thép neo xuống sàn',f:'Giữ chân tấm đúng mép cột, không cho xê dịch khi đổ bê tông.',w:'Bốn cạnh chân cột, đúng đường mực đã bật.'},
+ dau:{n:'Dầu chống dính',q:'Dầu tách khuôn và con lăn',f:'Lăn một lớp mỏng lên mặt tấm để bê tông không bám, tháo ra mặt còn đẹp.',w:'Mặt tiếp xúc bê tông, làm trước khi dựng tấm.'},
+ nhot:{n:'Nhớt thải',q:'Nhớt máy cũ',no:'Nhớt thải làm đen mặt bê tông và khó tô trát sau này. Dùng dầu tách khuôn chuyên dụng.'},
+ v500:{n:'Ván cột 500',q:'Ván phủ phim 18, cắt 500×2440 và đoạn nối 500×160',f:'Tạo mặt bê tông cho hai cạnh trước và sau của cột.',w:'Lọt lòng giữa hai tấm 536.'},
+ v536:{n:'Ván cột 536',q:'Ván phủ phim 18, cắt 536×2440 và đoạn nối 536×160',f:'Tạo mặt bê tông cho hai cạnh bên. Rộng hơn 36 vì ôm mép hai tấm 500 (18 + 500 + 18).',w:'Hai cạnh bên của cột.'},
+ h50:{n:'Hộp 50×50',q:'Thép hộp []50×50×1.8',f:'Xà gồ phụ, đỡ trực tiếp sau lưng ván để ván không phình.',w:'Đứng ở cột, dọc đáy và thành dầm, lớp trên của sàn.'},
+ g100:{n:'Hộp đôi 2[]50×100',q:'Hai thép hộp 50×100×1.8 đi cặp',f:'Gông ngang cột, và xà gồ chính đỡ đáy dầm. Khe giữa hai hộp để luồn ty.',w:'Ôm quanh cột theo từng cao độ, ngang dưới đáy dầm.'},
+ ty:{n:'Ty ren D16, bát, tán',q:'Ty D16, bát vuông, tán chuồn',f:'Kéo hai mặt cốp pha lại với nhau, chịu áp lực ngang của bê tông.',w:'Qua khe hộp đôi của gông.'},
+ xien:{n:'Cây chống xiên',q:'Chống tăng đưa hai đầu ren',f:'Giữ và chỉnh cột cho thẳng đứng, chống xô ngang khi đổ.',w:'Từ gông cột xuống sàn, mỗi phía hai cây: cao và thấp.'},
+ doi:{n:'Dây dọi, thước đo',q:'Quả dọi hoặc máy laser đứng',f:'Kiểm tra cốp pha cột có thẳng đứng không.',w:'Dọi từ đỉnh xuống chân, đo ở hai phương.'},
+ de:{n:'Kích chân đế',q:'Đế 150×150, ren điều chỉnh',f:'Truyền tải từ chân chống xuống sàn và tinh chỉnh cao độ từ dưới lên.',w:'Dưới chân từng cây chống đứng.'},
+ gach:{n:'Gạch kê chân',q:'Gạch ống',no:'Kê chân chống bằng gạch dễ vỡ và trượt, chân lún là cả mảng sàn sụt theo. Phải dùng kích chân đế.'},
+ c10:{n:'Chống Ringlock 1,0 m',q:'Ống 48.3×3.0, 2 đĩa',f:'Cây chống đứng, có đĩa mỗi 500 để cài giằng.',w:'Ghép 1,0 + 1,0 để chống đáy dầm.',no:'Sàn cao thông thủy 2950, cây 1,0 m không tới. Bảng tổ hợp trên bản vẽ chọn 1 cây 2,5 m.'},
+ c15:{n:'Chống Ringlock 1,5 m',q:'Ống 48.3×3.0, 3 đĩa',no:'Tổ hợp trên bản vẽ không có cây 1,5 m. Ghép sai chiều dài thì kích vươn quá dài hoặc không vừa cao độ.'},
+ c25:{n:'Chống Ringlock 2,5 m',q:'Ống 48.3×3.0, 5 đĩa',f:'Cây chống đứng nguyên một đoạn, dùng cho sàn cao 2,9 đến 3,4 m.',w:'Dưới xà gồ chính của sàn.',no:'Đáy dầm chỉ cao 2600, cây 2,5 m cộng kích, xà gồ là bị cấn. Bản vẽ ghi 1,0 + 1,0.'},
+ ng6:{n:'Giằng ngang 600',q:'Ống 48.3, dài 600, nêm hai đầu',f:'Nối hai cây chống thành khung, chặn cây chống mất ổn định.',w:'Ngang bề rộng dầm, cài vào đĩa.'},
+ ng12:{n:'Giằng ngang 1200',q:'Ống 48.3, dài 1200, nêm hai đầu',f:'Nối các cây chống theo nhịp 1200.',w:'Dọc dầm và dưới sàn. Hai tầng giằng cách nhau tối đa 1,5 m.'},
+ gx:{n:'Giằng xiên',q:'Ống 33.5, dài 1920',f:'Biến khung vuông thành tam giác, chống đổ ngang cả hệ.',w:'Chéo trong ô 1200 × 1500.'},
+ u:{n:'Kích đầu chữ U',q:'Bát U, ren điều chỉnh',f:'Ôm xà gồ chính không cho lật, chỉnh cao độ từ trên.',w:'Trên đỉnh cây chống.'},
+ tb:{n:'Máy thủy bình',q:'Máy và mia',f:'Bắn cao độ, từ đó vặn kích đúng cốt.',w:'Đặt ở chỗ thoáng, đo từng hàng chống.'},
+ vd:{n:'Ván đáy dầm 300',q:'Cắt 300×2440 và đoạn nối 300×1060',f:'Tạo mặt đáy dầm.',w:'Trên xà gồ phụ, tim ván trùng trục 1.'},
+ vt:{n:'Ván thành trong 368',q:'Cao 368 (350 + 18), cắt dài 2440 và 1060',f:'Thành dầm phía có sàn, dừng ở đáy sàn.',w:'Phía sàn, ôm ngoài ván đáy.'},
+ vn:{n:'Ván thành ngoài 518',q:'Cao 518 (500 + 18), cắt dài 2440 và 1060',f:'Thành dầm biên, cao tới mặt sàn để chặn mép sàn.',w:'Phía mép công trình.'},
+ h50d:{n:'Hộp đôi 2[]50×50',q:'Hai thép hộp 50×50×1.8 đi cặp',f:'Gông đứng, ép các thanh dọc vào thành dầm.',w:'Đứng hai bên thành dầm, cách nhau tối đa 1,0 m.'},
+ h100:{n:'Hộp 50×100',q:'Thép hộp []50×100×1.8',f:'Xà gồ chính của sàn (lớp dưới), nhận tải từ xà gồ phụ rồi truyền vào cây chống.',w:'Trong bát U, dựng đứng cạnh 100. Nối chồng ngay tại cây chống, tối thiểu 400.'},
+ vs:{n:'Ván sàn 1220×2440',q:'Ván phủ phim dày 18, nguyên tấm',f:'Mặt đáy sàn. Cạnh dài đặt vuông góc xà gồ phụ cho ván cứng nhất.',w:'Rải từ mép dầm ra, thiếu đâu cắt bù ở cuối.'},
+ keo:{n:'Băng keo, chổi',q:'Vật tư phụ',f:'Bịt kín khe ván, quét sạch mùn cưa và dây kẽm. Hở là mất nước xi măng, rỗ mặt.',w:'Mọi mối nối ván, trước khi lắp thép sàn.'},
+ /* nhôm */
+ go:{n:'Nêm gỗ kê chân',q:'Gỗ xẻ phẳng',f:'Bù chỗ sàn thấp để chân tấm nhôm bằng nhau.',w:'Dưới chân tấm. Chỗ sàn cao thì đục bớt bê tông.'},
+ dau2:{n:'Dầu gốc nước',q:'Form oil cho cốp pha nhôm',f:'Chống dính cho mặt nhôm mà không ăn mòn tấm.',w:'Lăn đều mặt tiếp xúc bê tông trước mỗi lần lắp.'},
+ w25:{n:'Tấm vách W 250×2450',q:'W 250×2450, có chân rocker 50',f:'Mặt cốp pha cột. Mỗi cạnh cột 500 ghép hai tấm.',w:'Quanh chân cột.'},
+ w30:{n:'Tấm vách W 300×2450',q:'W 300×2450',no:'Cạnh cột 500 = 250 + 250. Dùng tấm 300 là dư 50, góc không khép được.'},
+ ca:{n:'Góc ngoài CA',q:'CA (63.5+63.5)×2400',f:'Thanh chữ V có lỗ hai cánh, nối hai mặt tấm vuông góc.',w:'Bốn góc cột.'},
+ la:{n:'Thanh la FT',q:'La dẹt và ống bọc',f:'Khống chế bề dày cột, giữ hai mặt tấm không bung. Thiếu la là phình.',w:'Kẹp tại khe giữa hai tấm, xuyên qua cột.'},
+ chot:{n:'Chốt và nêm',q:'Round pin RP, wedge WP',f:'Khóa hai tấm cạnh nhau. Nêm gõ xuống là chặt.',w:'Mọi mép ghép tấm, cách nhau 300.'},
+ gong:{n:'Thanh vuông và kẹp',q:'Hộp 50×50, kẹp 5 vuông',f:'Giữ các tấm đứng thẳng hàng trên một mặt phẳng.',w:'Ngang mặt ngoài tấm, hai hàng cách nhau không quá 1,35 m.'},
+ ws:{n:'Tấm nối trên WS',q:'WS 250×350 và 250×300',f:'Nối cao thêm trên tấm W cho đủ chiều cao tầng.',w:'Trên đầu tấm W, ba mặt cột không có dầm.'},
+ bi:{n:'Góc đầu dầm BI',q:'Góc cao 150, cánh 100',f:'Nối đáy dầm vào đầu tấm cột: 2450 + 150 = 2600, đúng đáy dầm.',w:'Hai đầu dầm, lắp trước tấm đáy.'},
+ de105:{n:'Tấm đáy dầm DE 1050',q:'DE 1050×300',f:'Mặt đáy dầm, hai cạnh có thanh V để bắt thành dầm.',w:'Hai đầu dầm.'},
+ de90:{n:'Tấm đáy dầm DE 900',q:'DE 900×300',f:'Mặt đáy dầm đoạn giữa.',w:'Giữa hai đầu chống.'},
+ phs:{n:'Đầu chống dầm PHS',q:'PHS 150×300',f:'Nằm giữa hai tấm đáy dầm, đội thẳng bằng cây chống. Tháo tấm hai bên vẫn giữ nguyên cây chống.',w:'Khe 150 giữa các tấm DE.'},
+ spp:{n:'Cây chống SPP',q:'Cây chống thép điều chỉnh',f:'Đỡ đầu chống. Phải thẳng đứng, đúng tim.',w:'Dưới PHS của dầm và PH của sàn.'},
+ b20:{n:'Tấm thành dầm B 200',q:'B 600×200',f:'Phần dưới của thành dầm.',w:'Hai bên dầm, từ đáy 2600 lên 2800.'},
+ b30:{n:'Tấm thành dầm B 300',q:'B 600×300',f:'Chồng lên B 200 ở phía mép ngoài: 200 + 300 = 500, tới mặt sàn.',w:'Chỉ phía mép ngoài công trình.'},
+ tyb:{n:'Ty giữ thành dầm biên',q:'Ty ren, bát, tán',f:'Thành dầm biên hay ngả ra ngoài, xuyên ty để kéo hai thành lại.',w:'Ngang qua dầm biên.'},
+ sc:{n:'Góc sàn SC 150',q:'SC 150, cánh 100',f:'Nối thành dầm với tấm sàn: 2800 + 150 = 2950, đúng đáy sàn.',w:'Dọc mép trên thành dầm phía trong.'},
+ sc10:{n:'Góc sàn SC 100',q:'SC 100',no:'2800 + 100 = 2900, đáy sàn thấp hơn thiết kế 50. Bản vẽ ghi SC 150.'},
+ ph:{n:'Đầu chống sàn PH',q:'PH 150×300',f:'Nối hai dầm xương và ngồi trên cây chống. Khi tháo sàn sớm, PH và cây chống ở lại.',w:'Trên tuyến dầm xương, đúng vị trí cây chống.'},
+ mb:{n:'Dầm xương giữa MB 900',q:'MB 150×900',f:'Dầm đỡ tấm sàn, nằm giữa hai đầu chống PH.',w:'Giữa hai PH.'},
+ eb:{n:'Dầm xương cuối EB 450',q:'EB 150×450',f:'Đoạn dầm xương nối từ PH ra mép ô sàn.',w:'Hai đầu tuyến dầm xương.'},
+ jb:{n:'Thanh nẹp JB, chốt dài',q:'Joint bar và long pin',f:'Khóa cứng PH với MB, EB thành một tuyến dầm.',w:'Hai bên mỗi mối nối của tuyến dầm xương.'},
+ d:{n:'Tấm sàn D 600×1200',q:'D 600×1200',f:'Mặt đáy sàn, hai đầu gác lên góc SC và dầm xương.',w:'Lắp từ hai đầu dồn vào giữa để không cộng dồn sai số.'},
+ son:{n:'Sơn đánh số tấm',q:'Sơn, bút dầu',f:'Ghi mã tấm theo bản vẽ để tầng sau lắp lại đúng chỗ.',w:'Mặt sau tấm, sau khi lắp xong.'}
+};
+
+/* ===== Khung hình: [trái, phải, dưới/trên, trên/dưới] theo mm ===== */
+const CAM={CT:['E',-1100,1100,2200,3250],CE:['E',-1950,1150,-170,2900],CP:['P',-600,600,-600,600],BE:['E',-1000,1000,-170,3250],BT:['E',-620,620,2330,3220],BP:['P',-950,950,-420,4400],SE:['E',-450,3600,-170,3300],SP:['P',-450,3600,-420,4400],FE:['E',-1950,3600,-200,3500],FP:['P',-1100,3600,-650,4400]};
+const X3=[600,1800,3000],P=(x,y,z)=>({x,y,z});
+
+/* ===== Hai màn. Mỗi bước: p vật tư, c khung hình, ax trục phải canh, s các vị trí đúng, n số món tự tay lắp (còn lại tổ thợ lắp tiếp) ===== */
+const buoc=o=>Object.assign({n:o.s?o.s.length:1},o);
+const LV=[
+{t:'Cốp pha ván',sub:'Ván phủ phim, thép hộp, giàn Ringlock',goi:['g18-ket-cau-ngoai-hien-truong-cot-thep-cop-pha-be-tong','Gói 18: Kết cấu ngoài hiện trường'],
+ win:'Lên khuôn trọn hệ cột, dầm, sàn bằng ván',
+ nho:['Ván, xà gồ phụ, xà gồ chính, cây chống: tải đi đúng thứ tự đó, nên lắp thì đi ngược từ dưới lên.','Gông cột phía dưới dày hơn phía trên vì bê tông tươi ép mạnh nhất ở chân cột.','Mối nối xà gồ phải nằm ngay trên điểm tựa, chồng nhau tối thiểu 400.'],
+ g:[
+ {t:'Cốp pha cột C1',decoy:['nhot'],
+  mo:'Cột 500×500, cao tới đáy dầm 2600. Lắp xong thì đổ bê tông cột trước.',
+  b:[
+  {id:'cu',p:'cu',c:'CP',ax:'xy',n:2,s:[P(0,-250,0),P(0,250,0),P(-250,0,0),P(250,0,0)],mk:q=>Math.abs(q.y)>Math.abs(q.x)?[Cx('re',q.x-80,q.x+80,q.y,55,9),Cz('re',q.x-55,q.y,0,95,11),Cz('re',q.x+55,q.y,0,95,11)]:[Cy('re',q.x,q.y-80,q.y+80,55,9),Cz('re',q.x,q.y-55,0,95,11),Cz('re',q.x,q.y+55,0,95,11)],ok:'Chân cột đã có cữ. Dung sai lệch trục cột khi lắp cốp pha là 8 mm.',sai:'Cữ phải nằm đúng mép cột. Cột 500 thì mép cách trục 250.',h:'Đặt cữ ở giữa cạnh cột, cách trục 250.'},
+  {id:'dau',p:'dau',tool:1,c:'CP',ok:'Mặt ván đã có dầu, tháo ra sẽ không tróc mặt bê tông.',h:'Lăn dầu lên mặt ván trước khi dựng.'},
+  {id:'v5',p:'v500',c:'CP',ax:'xy',s:[P(0,-259,1300),P(0,259,1300)],mk:q=>vanZ(q.x-250,q.x+250,q.y-9,q.y+9),ok:'Tấm 500 nằm lọt lòng, đúng. Ván dài 2440 nên phía trên nối đoạn 160 cho đủ 2600.',sai:'Tấm 500 nằm ở cạnh trước và cạnh sau, sát ngoài mép cột (cách trục 250 cộng nửa bề dày ván).',som:'Dựng ván khi chưa có cữ chân hoặc chưa lăn dầu thì chân chạy, mặt dính.',h:'Ván 500 đặt ở cạnh trước và sau của cột.'},
+  {id:'v536',p:'v536',c:'CP',ax:'xy',s:[P(-259,0,1300),P(259,0,1300)],mk:q=>vanZ(q.x-9,q.x+9,q.y-268,q.y+268),ok:'Tấm 536 ôm mép hai tấm 500, góc kín.',sai:'Tấm 536 ở hai cạnh bên, tâm cách trục 1 khoảng 259.',som:'Tấm 536 ôm ngoài hai tấm 500, nên tấm 500 vào trước.',h:'Ván 536 khép hai cạnh bên.'},
+  {id:'h',p:'h50',c:'CP',ax:'xy',n:3,s:[-1,1].flatMap(k=>[-225,0,225].flatMap(a=>[P(a,293*k,1300),P(293*k,a,1300)])),mk:q=>[B('h50',q.x-25,q.x+25,q.y-25,q.y+25,0,2600)],ok:'Hộp đứng áp lưng ván, chạy suốt qua mối nối 2440. Bước 225, nhỏ hơn mức tối đa 300.',sai:'Mỗi mặt có 3 hộp đứng, cách nhau 225, áp lưng ván phía ngoài.',som:'Hộp đứng đỡ sau lưng ván, phải có ván trước.',h:'Hộp 50×50 đứng sau lưng ván, mỗi mặt 3 cây, cách nhau 225.'},
+  {id:'g',p:'g100',c:'CE',ax:'z',s:[200,800,1400,1900,2300].map(z=>P(0,368,z)),mk:q=>[-1,1].flatMap(k=>[-60,10].flatMap(d=>[B('h100',-460,460,k>0?318:-418,k>0?418:-318,q.z+d,q.z+d+50),B('h100',k>0?318:-418,k>0?418:-318,-460,460,q.z+120+d,q.z+170+d)])),ok:'Gông đúng cao độ.',sai:'Sai cao độ gông. Đọc dãy kích thước bên phải mặt đứng, cộng dồn từ sàn: 200, rồi 600, 600, 500, 400.',som:'Gông ép hộp đứng, chưa có hộp đứng thì gông không có chỗ tựa.',h:'Gông 2[]50×100 ở các cao độ 200, 800, 1400, 1900, 2300.'},
+  {id:'ty',p:'ty',c:'CP',ax:'x',s:[P(-368,0,200),P(368,0,200)],mk:q=>[200,800,1400,1900,2300].flatMap(z=>[Ren(Cy('tie',q.x,-520,520,z,8)),...[-1,1].flatMap(k=>dauTy('y',k*418,k,q.x,z)),Ren(Cx('tie',-520,520,q.x,z+120,8)),...[-1,1].flatMap(k=>dauTy('x',k*418,k,q.x,z+120))]),ok:'Ty siết ngoài góc cột, không phải xuyên qua bê tông.',sai:'Ty nằm ngoài góc cột, qua khe hộp đôi, cách trục 368.',som:'Ty luồn qua khe của gông. Phải có gông trước.',h:'Ty D16 ở hai bên, cách trục 1 là 368.'},
+  {id:'xien',p:'xien',c:'CE',ax:'z',s:[P(-420,0,200),P(-420,0,2300)],mk:q=>xienCot(q.z,420,1700),ok:'Chống xiên tì vào gông, cứng và chắc.',sai:'Đầu chống phải tì đúng vào gông: một cây ở gông dưới cùng 200, một cây ở gông trên cùng 2300.',som:'Chống xiên tì vào gông. Chưa siết gông và ty mà chống là đẩy lệch tấm.',h:'Chống xiên tì vào gông thấp nhất và cao nhất.'},
+  {id:'doi',p:'doi',tool:1,c:'CE',adj:{t:'Chỉnh thẳng đứng cột',u:'Đỉnh cột đang lệch',s:16,a:'Vặn chống trái',b:'Vặn chống phải',tol:3},ok:'Cột đã thẳng. TCVN 4453:1995 cho lệch tối đa 5 mm mỗi mét và 10 mm trên cả chiều cao với cột dưới 5 m.',som:'Chưa có chống xiên thì đo xong cũng không chỉnh và không giữ được.',h:'Dọi kiểm tra độ thẳng đứng rồi vặn chống xiên.'}]},
+ {t:'Cốp pha dầm trục 1',decoy:['c15','c25','gach'],pour:'cot',
+  mo:'Bê tông cột đã đạt, cốp pha cột đã tháo. Giờ dựng hệ chống và lên khuôn dầm biên 300×500, đáy dầm ở cao độ 2600.',
+  b:[
+  {id:'de',p:'de',c:'BP',ax:'xy',n:3,s:[-300,300].flatMap(x=>YR.map(y=>P(x,y,0))),mk:q=>chan(q.x,q.y,216),ok:'Chân đế đúng tim. Hàng đầu cách mặt cột 250.',sai:'Hai hàng chân cách trục 1 là 300 mỗi bên. Dọc dầm lấy từ trục A: 500, 1700, 2300, 3500.',h:'Chân đế cách trục 1 là 300, cách trục A là 500, 1700, 2300, 3500.'},
+  {id:'c',p:'c10',c:'BE',ax:'xz',s:[P(-300,2000,716),P(300,2000,716),P(-300,2000,1716),P(300,2000,1716)],up:'z',mk:q=>dung(q.x,q.z-500,2),ok:'Cây chống đứng thẳng, khớp nối khít.',sai:'Cây chống đứng ngay trên kích chân đế, cách trục 300. Cây thứ hai cắm nối tiếp lên cây thứ nhất.',som:'Chưa có kích chân đế thì cây chống đứng thẳng xuống sàn, không chỉnh được cao độ.',h:'Hai tầng chống 1,0 m trên kích chân, ở hai bên trục 1.'},
+  {id:'n6',p:'ng6',c:'BE',ax:'z',s:[P(0,2000,466),P(0,2000,1966)],mk:q=>YR.flatMap(y=>gX(-276,276,y,q.z)),ok:'Giằng cài đúng đĩa, gõ nêm chặt.',sai:'Giằng chỉ cài được vào đĩa ở cao độ 466 và 1966. Khoảng giữa hai tầng giằng là 1500.',som:'Giằng cài vào đĩa của cây chống, phải có cây chống trước.',h:'Giằng 600 ở cao độ 466 và 1966.'},
+  {id:'n12',p:'ng12',c:'BP',ax:'xy',n:2,s:[-300,300].flatMap(x=>[P(x,1100,0),P(x,2900,0)]),len:['y',1200],mk:q=>[466,1966].flatMap(z=>gY(q.x,q.y-576,q.y+576,z)),ok:'Hai khung đã nối thành khối.',sai:'Giằng 1200 nối hai chân trong cùng một khối: từ 500 đến 1700, và từ 2300 đến 3500. Khoảng 600 ở giữa để trống.',som:'Lắp giằng ngang theo bề rộng dầm trước để khung đứng được.',h:'Giằng 1200 chạy dọc dầm, nối hàng 500 với 1700.'},
+  {id:'gx',p:'gx',c:'BP',ax:'xy',n:1,s:[-300,300].flatMap(x=>[P(x,1100,0),P(x,2900,0)]),mk:q=>[L('ring',[q.x+30,q.y-560,500],[q.x+30,q.y+560,1930],34),...[[-560,500],[560,1930]].map(([d,z])=>Gl('dk','ring',q.x+18,q.x+44,q.y+d-18,q.y+d+18,z-42,z+42))],ok:'Có giằng xiên, khối chống không còn xô ngang.',sai:'Giằng xiên nằm trong ô 1200 đã có giằng ngang.',som:'Giằng xiên lắp sau khi đủ giằng ngang.',h:'Giằng xiên vào ô 1200 dọc dầm.'},
+  {id:'u',p:'u',c:'BE',ax:'x',s:[P(-300,2000,2324),P(300,2000,2324)],mk:q=>kichU(q.x,2216,216),ok:'Bát U đã lên đầu chống.',sai:'Kích U cắm vào đỉnh cây chống, cách trục 300.',som:'Phải giằng xong khối chống mới lên cao lắp kích U.',h:'Kích U cắm trên đỉnh hai cây chống.'},
+  {id:'x',p:'g100',c:'BP',ax:'y',n:2,s:YR.map(y=>P(0,y,2482)),mk:q=>doiX(-450,450,q.y,2432,100),ok:'Xà gồ chính nằm gọn trong bát U.',sai:'Xà gồ chính gác ngang qua hai kích U, tức là đúng hàng chống: 500, 1700, 2300, 3500.',som:'Xà gồ chính nằm trong bát U. Chưa có kích U thì gác vào đâu.',h:'Hộp đôi 2[]50×100 gác ngang trên từng cặp kích U.'},
+  {id:'hd',p:'h50',c:'BT',ax:'x',s:[-150,0,150].map(x=>P(x,2000,2557)),mk:q=>[B('h50',q.x-25,q.x+25,250,3750,2532,2582)],ok:'Xà gồ phụ chạy dọc dầm, bước 150.',sai:'Ba hộp dọc đáy dầm: một ở trục, hai bên cách trục 150.',som:'Xà gồ phụ nằm trên xà gồ chính, lớp dưới phải có trước.',h:'Hộp 50×50 dọc đáy dầm, tại trục và cách trục 150.'},
+  {id:'tb',p:'tb',tool:1,c:'BE',adj:{t:'Chỉnh cao độ đáy dầm',u:'Mặt xà gồ đang lệch cốt',s:-14,a:'Hạ kích',b:'Nâng kích',tol:2},ok:'Đúng cốt. Mặt ván đáy sẽ ở +2600.',som:'Bắn cao độ khi đã có đủ xà gồ đáy, không thì chỉnh xong lại lệch.',h:'Bắn cao độ và vặn kích trước khi đặt ván đáy.'},
+  {id:'vd',p:'vd',c:'BT',ax:'x',s:[P(0,2000,2591)],mk:q=>vanY(q.x-150,q.x+150,2690,2582,2600),ok:'Đáy dầm đúng tim trục 1. Ghép 2440 + 1060 = 3500, mối nối cách trục A 2690.',sai:'Tim ván đáy phải trùng trục 1.',som:'Chưa có xà gồ phụ và chưa chốt cao độ thì chưa đặt ván đáy.',h:'Ván đáy 300, tim trùng trục 1.'},
+  {id:'vn',p:'vn',c:'BT',ax:'x',s:[P(-159,2000,2841)],mk:q=>vanY(q.x-9,q.x+9,1310,2582,3100),ok:'Thành ngoài cao tới mặt sàn +3100, chặn luôn mép sàn. Mối nối thành ở 1310, so le với mối nối đáy ở 2690.',sai:'Thành 518 ở phía mép công trình, tức là bên không có sàn. Nhìn mặt cắt xem sàn nằm bên nào.',som:'Thành dầm ôm ngoài ván đáy, đáy phải vào trước.',h:'Ván 518 nằm bên trái dầm, phía mép công trình.'},
+  {id:'vt',p:'vt',c:'BT',ax:'x',s:[P(159,2000,2766)],mk:q=>vanY(q.x-9,q.x+9,1310,2582,2950),ok:'Thành trong dừng ở đáy sàn +2950.',sai:'Thành 368 ở phía có sàn, bên phải trục 1.',som:'Thành dầm ôm ngoài ván đáy, đáy phải vào trước.',h:'Ván 368 nằm bên phải dầm, phía sàn.'},
+  {id:'ht',p:'h50',c:'BT',ax:'xz',n:3,s:[P(-193,2000,2625),P(-193,2000,2850),P(-193,2000,3075),P(193,2000,2625),P(193,2000,2900)],mk:q=>[B('h50',q.x-25,q.x+25,250,3750,q.z-25,q.z+25)],ok:'Hộp dọc áp thành dầm, bước không quá 300.',sai:'Hộp dọc áp mặt ngoài ván thành. Bên ngoài ở 2625, 2850, 3075. Bên trong ở 2625, 2900.',som:'Phải có đủ hai ván thành rồi mới áp hộp dọc.',h:'Hộp 50×50 chạy dọc, áp lưng ván thành theo cao độ trên mặt cắt.'},
+  {id:'gt',p:'h50d',c:'BP',ax:'y',n:2,s:[500,1500,2500,3500].map(y=>P(0,y,2700)),mk:q=>[-60,10].flatMap(d=>[B('h50',218,268,q.y+d,q.y+d+50,2540,2925),B('h50',-268,-218,q.y+d,q.y+d+50,2540,3100)]),ok:'Gông thành dầm bước 1000.',sai:'Gông thành dầm cách nhau 1000, bắt đầu từ 500 tính từ trục A.',som:'Gông đứng ép các hộp dọc, hộp dọc phải có trước.',h:'Hộp đôi 2[]50×50 đứng ở 500, 1500, 2500, 3500 tính từ trục A.'},
+  {id:'td',p:'ty',c:'BT',ax:'z',s:[P(0,2000,2760)],mk:q=>[500,1500,2500,3500].flatMap(y=>[Ren(Cx('tie',-360,360,y,q.z,8)),...[-1,1].flatMap(k=>dauTy('x',k*268,k,y,q.z))]),ok:'Hai thành dầm đã khóa vào nhau.',sai:'Ty dầm ở cao độ 2760, giữa hai hộp dọc.',som:'Ty luồn qua khe gông thành dầm, gông phải có trước.',h:'Ty ngang dầm ở cao độ 2760.'}]},
+ {t:'Cốp pha sàn',decoy:['c10','gach'],
+  mo:'Sàn dày 150, đáy sàn ở cao độ 2950. Dựng chống, gác hai lớp xà gồ rồi trải ván.',
+  b:[
+  {id:'sde',p:'de',c:'SP',ax:'xy',n:3,s:X3.flatMap(x=>YR.map(y=>P(x,y,0))),mk:q=>chan(q.x,q.y,141),ok:'Chân đế sàn đúng lưới 1200.',sai:'Lưới chân sàn cách trục 1: 600, 1800, 3000. Cách trục A: 500, 1700, 2300, 3500.',h:'Chân đế sàn ở 600, 1800, 3000 từ trục 1.'},
+  {id:'sc',p:'c25',c:'SE',ax:'x',s:X3.map(x=>P(x,2000,1391)),mk:q=>dung(q.x,141,5),ok:'Một cây 2,5 m cho sàn cao thông thủy 2950.',sai:'Cây chống đứng trên chân đế: 600, 1800, 3000 từ trục 1.',som:'Phải rải kích chân đế trước.',h:'Chống 2,5 m tại 600, 1800, 3000.'},
+  {id:'sn',p:'ng12',c:'SE',ax:'xz',n:3,s:[1200,2400].flatMap(x=>[P(x,2000,391),P(x,2000,1891)]),mk:q=>[...YR.flatMap(y=>gX(q.x-576,q.x+576,y,q.z)),...(q.x<1500?X3.flatMap(x=>[1100,2900].flatMap(y=>gY(x,y-576,y+576,q.z))):[])],ok:'Giằng đủ hai phương, hai tầng cách nhau 1500.',sai:'Giằng cài vào đĩa: tầng dưới cao độ 391, tầng trên 1891, giữa hai cây chống liền nhau.',som:'Chưa có cây chống thì chưa có đĩa để cài giằng.',h:'Giằng 1200 giữa hai cây chống, cao độ 391 và 1891.'},
+  {id:'sx',p:'gx',c:'SE',ax:'x',n:1,s:[P(1200,2000,1141),P(2400,2000,1141)],mk:q=>YR.flatMap(y=>[L('ring',[q.x-560,y+30,435],[q.x+560,y+30,1848],34),...[[-560,435],[560,1848]].map(([d,z])=>Gl('dk','ring',q.x+d-18,q.x+d+18,y+26,y+44,z-42,z+42))]),ok:'Ô 1200 × 1500 vừa đúng cây xiên 1920.',sai:'Giằng xiên nằm chéo trong ô giữa hai cây chống, tâm ô cách trục 1200 hoặc 2400.',som:'Đủ hai tầng giằng ngang mới cài được giằng xiên.',h:'Giằng xiên chéo trong ô giữa hai cây chống.'},
+  {id:'su',p:'u',c:'SE',ax:'x',s:X3.map(x=>P(x,2000,2711)),mk:q=>kichU(q.x,2641,141),ok:'Bát U đã sẵn sàng nhận xà gồ.',sai:'Kích U cắm vào đỉnh cây chống: 600, 1800, 3000.',som:'Giằng xong khối chống mới leo lên lắp kích U.',h:'Kích U trên đỉnh ba cây chống.'},
+  {id:'sm',p:'h100',c:'SP',ax:'y',n:2,s:YR.map(y=>P(1870,y,2832)),mk:q=>[B('h100',290,3450,q.y-25,q.y+25,2782,2882)],ok:'Lớp dưới xong: xà gồ chính 50×100, dựng đứng cạnh 100.',sai:'Xà gồ chính nằm trong bát U, tức là theo hàng chống: 500, 1700, 2300, 3500 từ trục A.',som:'Xà gồ chính ngồi trong bát U, phải có kích U trước.',h:'Hộp 50×100 theo hàng chống 500, 1700, 2300, 3500.'},
+  {id:'sh',p:'h50',c:'SP',ax:'x',n:3,s:[300,700,1100,1500,1900,2300,2608,3000,3400].map(x=>P(x,2000,2907)),mk:q=>[B('h50',q.x-25,q.x+25,250,3750,2882,2932)],ok:'Xà gồ phụ bước 400, có một thanh nằm đúng mối nối ván 2608.',sai:'Thanh đầu cách trục 1 là 300, sau đó cứ 400 một thanh. Mối nối ván ở 2608 phải có một thanh đỡ ngay bên dưới.',som:'Xà gồ phụ nằm trên xà gồ chính, lớp dưới phải có trước.',h:'Hộp 50×50 ở 300, rồi cứ 400 một thanh, thêm thanh đỡ mối nối ở 2608.'},
+  {id:'stb',p:'tb',tool:1,c:'SE',adj:{t:'Chỉnh cao độ sàn',u:'Mặt xà gồ đang lệch cốt',s:12,a:'Hạ kích',b:'Nâng kích',tol:2},ok:'Đúng cốt, mặt ván sẽ ở +2950.',som:'Bắn cao độ khi đã đủ hai lớp xà gồ.',h:'Bắn cao độ, vặn kích rồi mới trải ván.'},
+  {id:'sv',p:'vs',c:'SP',ax:'xy',s:[P(1388,860,2941),P(1388,2080,2941)],len:['x',2440],mk:q=>[B('ply',q.x-1220,q.x+1220,q.y-610,q.y+610,2932,2950)],them:()=>[B('ply',168,2608,2690,3750,2932,2950),B('ply',2608,3450,250,1470,2932,2950),B('ply',2608,3450,1470,2690,2932,2950),B('ply',2608,3450,2690,3750,2932,2950)],ok:'Tấm nguyên đã nằm. Tổ thợ cắt bù phần còn lại.',sai:'Tấm nguyên bắt đầu sát thành dầm (168 từ trục 1). Hàng đầu từ 250 đến 1470, hàng hai từ 1470 đến 2690 tính từ trục A.',som:'Ván trải sau cùng, khi xà gồ phụ đã đủ và đã chốt cao độ.',h:'Ván nguyên sát thành dầm, hàng đầu bắt đầu ở 250 từ trục A.'},
+  {id:'keo',p:'keo',tool:1,c:'SP',ok:'Khe kín, mặt sàn sạch. Mời tư vấn nghiệm thu cốp pha.',som:'Trải ván xong mới dán khe được.',h:'Dán kín khe ván và dọn sạch mặt sàn.'}]}]},
+{t:'Cốp pha nhôm',sub:'Tấm nhôm, chốt nêm, cây chống SPP',goi:['g27-thiet-bi-phan-than-cop-pha-nhom-bao-che-truot-can-phan-phoi','Gói 27: Thiết bị phần thân, cốp pha nhôm, bao che trượt, cần phân phối'],
+ win:'Lên khuôn trọn tầng điển hình bằng nhôm',
+ nho:['Cốp pha nhôm là trò ghép hình: tổng kích thước tấm phải khớp từng milimét với bản vẽ.','Lắp đủ la, đủ chốt, đủ nẹp JB. Thiếu một món là phình hoặc võng.','PH, PHS và cây chống là phần ở lại khi tháo sàn sớm. Không được tháo rồi chống lại.'],
+ g:[
+ {t:'Cốp pha nhôm cột C1',decoy:['nhot','w30'],
+  mo:'Cột 500×500. Lần này cột, dầm, sàn lắp liền một hệ rồi đổ bê tông cùng đợt.',
+  b:[
+  {id:'cu',p:'cu',c:'CP',ax:'xy',n:2,s:[P(0,-250,0),P(0,250,0),P(-250,0,0),P(250,0,0)],mk:q=>Math.abs(q.y)>Math.abs(q.x)?[Cx('re',q.x-80,q.x+80,q.y,55,9),Cz('re',q.x-55,q.y,0,95,11),Cz('re',q.x+55,q.y,0,95,11)]:[Cy('re',q.x,q.y-80,q.y+80,55,9),Cz('re',q.x,q.y-55,0,95,11),Cz('re',q.x,q.y+55,0,95,11)],ok:'Đã khóa chân theo đường mực.',sai:'Cữ nằm đúng mép cột, cách trục 250.',h:'Cữ ở giữa cạnh cột, cách trục 250.'},
+  {id:'go',p:'go',tool:1,c:'CE',adj:{t:'Cân cao độ chân tấm',u:'Sàn chỗ này đang lệch',s:-12,a:'Bớt nêm',b:'Thêm nêm',tol:2},ok:'Chân bằng. Chỗ sàn thấp kê gỗ, chỗ sàn cao đục bớt.',som:'Định vị trục trước, rồi mới cân cao độ chân.',h:'Kê nêm gỗ cho chân tấm bằng cao độ.'},
+  {id:'dau',p:'dau2',tool:1,c:'CP',ok:'Mặt nhôm có lớp dầu mỏng, đều.',som:'Làm xong cữ và cao độ chân rồi hãy lăn dầu và dựng tấm.',h:'Lăn dầu gốc nước lên mặt tấm.'},
+  {id:'w1',p:'w25',c:'CP',ax:'xy',n:3,s:[P(-125,-282,0),P(125,-282,0),P(-282,-125,0),P(-282,125,0),P(282,-125,0),P(282,125,0)],mk:q=>[{...(Math.abs(q.y)>200?B('alu',q.x-125,q.x+125,q.y-32,q.y+32,0,2450):B('alu',q.x-32,q.x+32,q.y-125,q.y+125,0,2450)),rib:1}],ok:'Hai tấm 250 vừa đủ cạnh 500.',sai:'Lắp ba mặt sau, trái, phải trước. Tim tấm cách trục 125, mặt tấm sát mép cột. Mặt trước để hở để luồn la.',som:'Chân chưa có cữ, chưa cân cao độ, chưa lăn dầu thì chưa dựng tấm.',h:'Tấm W 250 ở mặt sau, trái và phải, tim cách trục 125.'},
+  {id:'la',p:'la',c:'CE',ax:'z',n:3,s:[250,750,1250,1750,2250].map(z=>P(0,0,z)),mk:q=>[B('la',-8,8,-318,318,q.z-20,q.z+20),B('la',-318,318,-8,8,q.z+40,q.z+80)],ok:'La đã xuyên qua, chờ khép mặt còn lại.',sai:'La đặt theo dãy cao độ 250, 750, 1250, 1750, 2250.',som:'La kẹp vào khe tấm. Phải có một phía tấm trước.',h:'La ở cao độ 250, rồi cứ 500 một hàng.'},
+  {id:'w2',p:'w25',c:'CP',ax:'xy',s:[P(-125,282,0),P(125,282,0)],mk:q=>[{...B('alu',q.x-125,q.x+125,q.y-32,q.y+32,0,2450),rib:1}],ok:'Khép mặt cuối, la nằm gọn trong khe.',sai:'Khép mặt trước: hai tấm, tim cách trục 1 là 125.',som:'Khép mặt trước rồi thì không luồn la được nữa. Lắp la trước.',h:'Hai tấm W 250 khép mặt trước.'},
+  {id:'ca',p:'ca',c:'CP',ax:'xy',n:2,s:[-282,282].flatMap(x=>[-282,282].map(y=>P(x,y,0))),mk:q=>[B('ca',q.x-32,q.x+32,q.y-32,q.y+32,0,2450)],ok:'Góc CA nối kín hai mặt vuông góc.',sai:'CA nằm ở bốn góc ngoài, nơi hai mặt tấm gặp nhau.',som:'CA nối hai mặt tấm, phải có đủ bốn mặt.',h:'Góc ngoài CA ở bốn góc cột.'},
+  {id:'ch',p:'chot',c:'CE',ax:'z',n:3,s:Array.from({length:8},(_,i)=>P(0,340,150+300*i)),mk:q=>[-250,0,250].map(x=>Gl('pin','nut',x-22,x+22,314,334,q.z-22,q.z+22,{a:'y'})),ok:'Chốt gõ nêm chặt, bước 300.',sai:'Hàng chốt đầu ở 150, sau đó cứ 300 một hàng.',som:'Đủ tấm, đủ góc rồi mới chốt.',h:'Chốt từ cao độ 150, cách nhau 300.'},
+  {id:'go2',p:'gong',c:'CE',ax:'z',s:[P(0,340,200),P(0,340,1550)],mk:q=>[-1,1].flatMap(k=>[B('h50',-430,430,k>0?334:-384,k>0?384:-334,q.z-25,q.z+25),B('h50',k>0?334:-384,k>0?384:-334,-430,430,q.z+30,q.z+80),Gl('cum','nut',k*250-32,k*250+32,384,404,q.z-55,q.z+55)]),ok:'Thanh vuông giữ các tấm thẳng hàng.',sai:'Hai hàng gông: 200 và 1550. Khoảng cách không vượt 1350.',som:'Chốt nêm trước, rồi mới ép gông cho phẳng.',h:'Gông ở cao độ 200 và 1550.'},
+  {id:'xi',p:'xien',c:'CE',ax:'z',s:[P(-386,0,200),P(-386,0,1550)],mk:q=>xienCot(q.z,386,1500),ok:'Chống tì vào gông.',sai:'Chống xiên tì vào hai hàng gông: 200 và 1550.',som:'Chống tì vào gông, phải có gông trước.',h:'Chống xiên tì vào gông 200 và 1550.'},
+  {id:'do',p:'doi',tool:1,c:'CE',adj:{t:'Chỉnh thẳng đứng cột',u:'Đỉnh tấm đang lệch',s:-15,a:'Vặn chống trái',b:'Vặn chống phải',tol:3},ok:'Cột đứng thẳng. Lệch ở đây thì dầm sàn phía trên lệch theo hết.',som:'Có chống xiên mới chỉnh và giữ được.',h:'Dọi kiểm tra rồi vặn chống xiên.'},
+  {id:'ws',p:'ws',c:'CT',ax:'z',s:[P(-282,0,2625),P(-282,0,2950)],up:'z',mk:q=>q.z<2800?[-1,1].flatMap(k=>[{...B('alu',k>0?250:-314,k>0?314:-250,-250,250,q.z-175,q.z+175),rib:1}]).concat({...B('alu',-250,250,-314,-250,q.z-175,q.z+175),rib:1},B('alu',-250,-150,250,314,2450,2800),B('alu',150,250,250,314,2450,2800)):[{...B('ca',-314,-250,-250,250,q.z-150,q.z+150),rib:1},{...B('ca',-250,250,-314,-250,q.z-150,q.z+150),rib:1},B('ca',-250,-150,250,314,2800,3100)],ok:'2450 + 350 + 300 = 3100, đủ chiều cao tầng phía ngoài.',sai:'Tấm nối chồng lên đầu tấm W: tấm 350 từ 2450 đến 2800, tấm 300 từ 2800 đến 3100.',som:'Chỉnh thẳng phần dưới xong mới nối cao.',h:'Tấm WS 350 nằm trên đầu tấm W 2450, rồi tới tấm 300.'}]},
+ {t:'Cốp pha nhôm dầm trục 1',decoy:['c25','b30x'],
+  mo:'Dầm biên 300×500, đáy dầm ở cao độ 2600. Khoảng giữa hai cột dài 3500, các tấm phải ghép vừa khít.',
+  b:[
+  {id:'bi',p:'bi',c:'BP',ax:'y',s:[P(0,300,2525),P(0,3700,2525)],len:['y',100],mk:q=>[B('sc',-150,150,q.y-50,q.y+50,2540,2600),B('sc',-150,150,q.y<2000?250:3686,q.y<2000?314:3750,2450,2540)],ok:'Góc đầu dầm đã bắt vào tấm cột.',sai:'BI nằm sát mặt cột ở hai đầu dầm: từ 250 đến 350 và từ 3650 đến 3750 tính từ trục A.',h:'Góc BI ở hai đầu dầm, sát mặt cột.'},
+  {id:'d1',p:'de105',c:'BP',ax:'y',s:[P(0,875,2568),P(0,3125,2568)],len:['y',1050],mk:q=>daD(q.y-525,q.y+525),ok:'DE 1050 nối thẳng vào góc BI.',sai:'DE 1050 từ 350 đến 1400, và từ 2600 đến 3650 tính từ trục A.',som:'Lắp góc đầu dầm trước để có chỗ bắt tấm đáy.',h:'DE 1050 nối liền góc BI ở hai đầu.'},
+  {id:'ps',p:'phs',c:'BP',ax:'y',s:[P(0,1475,2537),P(0,2525,2537)],len:['y',150],mk:q=>[B('ph',-150,150,q.y-75,q.y+75,2475,2600)],ok:'PHS nằm trong khe 150.',sai:'PHS lấp khe 150 cạnh tấm DE 1050: 1400 đến 1550 và 2450 đến 2600.',som:'PHS ghép vào đầu tấm DE 1050, tấm đó vào trước.',h:'PHS ngay sau tấm DE 1050, tim ở 1475 và 2525.'},
+  {id:'sp',p:'spp',c:'BE',ax:'x',s:[P(0,2000,1237)],mk:q=>[1475,2525].flatMap(y=>chongS(q.x,y,2475,1500)),ok:'Cây chống đứng thẳng, đúng tim PHS.',sai:'Cây chống phải đúng tim PHS, tức là ngay trục 1. Chống lệch tim là một lỗi hay gặp.',som:'Chưa có đầu chống PHS thì cây chống không có chỗ đội.',h:'Cây chống SPP ngay dưới PHS, trên trục 1.'},
+  {id:'d2',p:'de90',c:'BP',ax:'y',s:[P(0,2000,2568)],len:['y',900],mk:q=>daD(q.y-450,q.y+450),ok:'100 + 1050 + 150 + 900 + 150 + 1050 + 100 = 3500. Khít.',sai:'DE 900 lấp đoạn giữa hai PHS: từ 1550 đến 2450.',som:'Chống hai PHS xong rồi mới gác tấm giữa.',h:'DE 900 ở giữa hai PHS.'},
+  {id:'b2',p:'b20',c:'BT',ax:'xz',s:[P(-182,2000,2700),P(182,2000,2700)],mk:q=>[{...B('alu',q.x-32,q.x+32,250,3750,q.z-100,q.z+100),rib:1,rl:600}],ok:'Thành B 200 đứng trên đáy dầm.',sai:'B 200 nằm hai bên dầm, từ đáy 2600 lên 2800.',som:'Đáy dầm phải xong và chống xong rồi mới dựng thành.',h:'B 200 ở hai bên, ngay trên đáy dầm.'},
+  {id:'b3',p:'b30',c:'BT',ax:'xz',s:[P(-182,2000,2950)],mk:q=>[{...B('ca',q.x-32,q.x+32,250,3750,q.z-150,q.z+150),rib:1,rl:600}],ok:'200 + 300 = 500, thành ngoài tới mặt sàn +3100.',sai:'B 300 chỉ chồng ở phía mép ngoài, bên không có sàn: từ 2800 lên 3100.',som:'B 300 chồng lên B 200.',h:'B 300 chồng trên B 200, phía mép ngoài bên trái.'},
+  {id:'tb',p:'tyb',c:'BT',ax:'z',s:[P(0,2000,2700)],mk:q=>[700,1500,2300,3100].flatMap(y=>[Ren(Cx('tie',-300,300,y,q.z,8)),...[-1,1].flatMap(k=>dauTy('x',k*214,k,y,q.z))]),ok:'Thành dầm biên không còn ngả ra ngoài.',sai:'Ty xuyên giữa tấm B 200, cao độ 2700.',som:'Dựng đủ thành dầm rồi mới xuyên ty.',h:'Ty xuyên dầm ở cao độ 2700.'}]},
+ {t:'Cốp pha nhôm sàn',decoy:['sc10','c25'],
+  mo:'Sàn dày 150, đáy sàn 2950. Tuyến dầm xương ghép sẵn dưới đất rồi nâng lên, cần ít nhất ba người.',
+  b:[
+  {id:'sc',p:'sc',c:'BT',ax:'xz',s:[P(200,2000,2875)],mk:q=>[Gl('sc','sc',q.x-50,q.x+50,250,3750,q.z-75,q.z+75)],ok:'2600 + 200 + 150 = 2950, đúng đáy sàn.',sai:'SC nằm trên đầu tấm B 200 phía trong, từ 2800 đến 2950.',h:'Góc SC đặt trên B 200, phía có sàn.'},
+  {id:'ph',p:'ph',c:'SP',ax:'xy',n:3,s:[1525,2875].flatMap(x=>[800,2000,3200].map(y=>P(x,y,2887))),len:['y',300],mk:q=>[Gl('xg','ph',q.x-75,q.x+75,q.y-150,q.y+150,2825,2950)],ok:'PH đúng vị trí cây chống, bước 1200.',sai:'Tuyến dầm xương cách trục 1 là 1525. PH ở 800, 2000, 3200 từ trục A.',som:'Góc sàn SC phải có trước để biết mép tựa của tấm sàn.',h:'PH trên tuyến 1525, tại 800, 2000, 3200.'},
+  {id:'mb',p:'mb',c:'SP',ax:'xy',n:2,s:[1525,2875].flatMap(x=>[1400,2600].map(y=>P(x,y,2887))),len:['y',900],mk:q=>[Gl('xg','xg',q.x-75,q.x+75,q.y-450,q.y+450,2825,2950)],ok:'MB 900 vừa khít giữa hai PH.',sai:'MB 900 nằm giữa hai PH: từ 950 đến 1850 và từ 2150 đến 3050.',som:'Đặt PH trước để định bước cây chống.',h:'MB 900 giữa hai đầu chống PH.'},
+  {id:'eb',p:'eb',c:'SP',ax:'xy',n:2,s:[1525,2875].flatMap(x=>[425,3575].map(y=>P(x,y,2887))),len:['y',450],mk:q=>[Gl('xg','xg',q.x-75,q.x+75,q.y-225,q.y+225,2825,2950)],ok:'Đủ tuyến: 450 + 300 + 900 + 300 + 900 + 300 + 450 = 3600.',sai:'EB 450 nằm hai đầu tuyến: từ 200 đến 650 và từ 3350 đến 3800.',som:'EB nối ra từ PH ngoài cùng.',h:'EB 450 ở hai đầu tuyến dầm xương.'},
+  {id:'jb',p:'jb',c:'SP',ax:'xy',n:2,s:[1525,2875].flatMap(x=>[650,950,1850,2150,3050,3350].map(y=>P(x,y,2960))),mk:q=>[-1,1].flatMap(k=>[B('ca',q.x+k*52-9,q.x+k*52+9,q.y-120,q.y+120,2880,2952),B('nut',q.x+k*52-16,q.x+k*52+16,q.y-70,q.y-44,2952,2958),B('nut',q.x+k*52-16,q.x+k*52+16,q.y+44,q.y+70,2952,2958)]),ok:'Mối nối đã khóa bằng nẹp và chốt dài.',sai:'JB nằm ngay mối nối giữa PH với MB hoặc EB, ví dụ ở 650, 950, 1850.',som:'Ghép đủ PH, MB, EB rồi mới khóa mối nối.',h:'Thanh nẹp JB ở từng mối nối, ví dụ 650 và 950.'},
+  {id:'sp',p:'spp',c:'SE',ax:'x',s:[1525,2875].map(x=>P(x,2000,1412)),mk:q=>[800,2000,3200].flatMap(y=>chongS(q.x,y,2825,1700)),ok:'Tuyến dầm xương đã có chống, đúng tim PH.',sai:'Cây chống đúng tim tuyến dầm xương: 1525 và 2875 từ trục 1.',som:'Ghép và khóa xong tuyến dầm xương mới nâng lên chống.',h:'Cây chống tại 1525 và 2875.'},
+  {id:'d',p:'d',c:'SP',ax:'xy',n:3,s:[850,2200].flatMap(x=>[500,3500,1100,1700,2300,2900].map(y=>P(x,y,2918))),dau:q=>q.y===500||q.y===3500,dm:'Tấm này đúng chỗ nhưng sai thứ tự. Lắp hai tấm ở hai đầu trước rồi dồn vào giữa, sai số không bị cộng dồn.',mk:q=>[{...B('alu',q.x-600,q.x+600,q.y-300,q.y+300,2886,2950),rib:1}],ok:'Tấm sàn gác đủ hai đầu.',sai:'Tấm D 600×1200 gác từ SC (250) tới dầm xương (1450). Bắt đầu ở hai đầu: tim cách trục A 500 hoặc 3500.',som:'Chưa chống dầm xương mà đặt tấm sàn là sập. Chống trước.',h:'Tấm D ở hai đầu ô sàn trước, tim 850 từ trục 1, 500 hoặc 3500 từ trục A.'},
+  {id:'cs',p:'chot',c:'SP',ax:'xy',n:2,s:Array.from({length:12},(_,i)=>P(250,350+300*i,2955)),mk:q=>[250,1450,1600,2800].map(x=>Gl('pin','nut',x-24,x+24,q.y-24,q.y+24,2951,2957,{a:'z'})),ok:'Tấm sàn khóa chặt vào góc SC và dầm xương.',sai:'Chốt nằm trên mép ghép giữa SC và tấm sàn, cách trục 1 là 250, bước 300 bắt đầu từ 350.',som:'Đủ tấm sàn rồi mới chốt.',h:'Chốt dọc mép 250 từ trục 1, bắt đầu ở 350, bước 300.'},
+  {id:'tb',p:'tb',tool:1,c:'SE',adj:{t:'Chỉnh cao độ sàn',u:'Mặt tấm sàn đang lệch cốt',s:-13,a:'Hạ kích',b:'Nâng kích',tol:2},ok:'Cả tuyến chống đúng cốt +2950.',som:'Chốt xong mặt sàn rồi mới bắn cao độ toàn bộ.',h:'Bắn cao độ và chỉnh cây chống.'},
+  {id:'son',p:'son',tool:1,c:'SP',ok:'Đã đánh số. Tầng sau cứ theo số mà lắp.',som:'Lắp và chỉnh xong mới đánh số.',h:'Đánh số tấm trước khi bàn giao.'}]}]}
+];
+V.b30x={n:'Tấm thành dầm B 650',q:'B 600×650',i:[{...B('alu',0,560,0,60,0,560),rib:1}],no:'Thành trong chỉ 350, thành ngoài 500. Tấm 650 cao quá mặt sàn, cấn thép và gạt máy.'};
+for(const l of LV)for(const g of l.g)g.b=g.b.map(buoc);
+
+/* ===== Bản vẽ: v khung hình, lay các bước hiện ra, H dãy kích thước ngang [cao độ đặt, các mốc], K dãy đứng, T ghi chú [điểm chỉ x,y | chỗ chữ x,y | chữ] ===== */
+LV[0].g[0].bv={so:'CP-01',v:[
+ {c:['P',-760,760,-760,760],t:'Mặt bằng cốp pha cột C1',lay:['cu','v5','v536','h','g','ty'],H:[[-600,[-225,0,225]],[600,[-368,0,368]]],K:[[-620,[-250,250]]],T:[[120,259,560,480,'Ván 500'],[259,60,600,60,'Ván 536'],[225,-293,560,-330,'Hộp 50×50'],[-368,-470,-420,-700,'Ty D16']]},
+ {c:['E',-1950,2000,-330,2900],t:'Mặt đứng cốp pha cột C1',lay:['v5','v536','h','g','ty','xien'],H:[[-190,[-1700,0]]],K:[[1900,[0,200,800,1400,1900,2300,2600],480]],T:[[-1050,1330,-1500,2100,'Chống xiên'],[-300,1900,-1300,2500,'Gông 2[]50×100'],[180,2440,1150,2760,'Mối nối ván 2440']]},
+ {cat:CATCOT,t:'Cắt ván cột từ 2 tấm 1220×2440'}],
+ tt:['Cữ định vị chân theo đường mực','Lăn dầu chống dính lên ván','Dựng ván 500, rồi ván 536 ôm ngoài','Hộp đứng 50×50, mỗi mặt 3 cây','Gông ngang theo cao độ','Ty D16 siết ngoài góc','Chống xiên vào gông thấp nhất và cao nhất','Dọi, chỉnh thẳng đứng'],
+ gc:['Ván phủ phim 1220×2440, dày 18. Cột cao 2600 nên mỗi mặt ghép 2440 + 160, hộp đứng chạy suốt qua mối nối.','Bước hộp đứng tối đa 300. Bước ty tối đa 800 với gông 2[]50×100.','Hai gông phương vuông góc chồng lên nhau, cao độ ghi cho lớp dưới.']};
+LV[0].g[1].bv={so:'CP-02',v:[
+ {c:['P',-1000,1000,-500,4400],t:'Mặt bằng hệ chống và xà gồ chính',lay:['de','n12','gx','x'],H:[[-330,[-300,0,300]]],K:[[760,[0,500,1700,2300,3500,4000]]],T:[[300,1100,-620,1100,'Giằng 1200'],[-400,2300,-700,2660,'2[]50×100']]},
+ {c:['P',-1000,1000,-500,4400],t:'Mặt bằng gông thành dầm',lay:['vd','vn','vt','ht','gt'],H:[],K:[[760,[0,500,1500,2500,3500,4000]]],T:[[-159,2000,-700,2000,'Ván 518'],[159,1000,520,1000,'Ván 368'],[-243,2500,-700,2800,'Gông 2[]50×50'],[-159,1310,-660,1080,'Nối thành 1310'],[0,2690,-640,3150,'Nối đáy 2690']]},
+ {c:['E',-1000,1000,-330,3300],t:'Mặt đứng hệ chống dầm',lay:['de','c','n6','u','x','hd','vd','vn','vt'],H:[[-180,[-300,0,300]]],K:[[700,[0,466,1966,2600]]],T:[[-300,716,-720,900,'Chống 1,0 m'],[-300,1716,-720,1600,'Chống 1,0 m'],[0,1966,-640,2200,'Giằng 600']]},
+ {c:['E',-640,640,2330,3260],t:'Mặt cắt dầm 300×500',lay:['u','x','hd','vd','vn','vt','ht','gt','td'],H:[[2390,[-150,0,150]]],K:[[-460,[2600,2625,2850,3075]],[400,[2625,2900]],[560,[2600,2760,2950,3100]]],T:[[0,2760,60,3170,'Ty D16'],[-159,3000,-330,3210,'Ván 518, phía ngoài'],[168,2940,430,3130,'Phía sàn']]},
+ {cat:CATDAM,t:'Cắt ván dầm từ 2 tấm 1220×2440'}],
+ tt:['Kích chân đế','Chống 1,0 m, hai tầng nối nhau','Giằng 600, giằng 1200, rồi giằng xiên','Kích U','Xà gồ chính 2[]50×100 theo hàng chống','Xà gồ phụ 50×50 dọc đáy dầm','Bắn cao độ, vặn kích','Ván đáy 300, ván thành 518 và 368','Hộp dọc áp thành, gông đứng, ty'],
+ gc:['Ván dầm dài 3500 = 2440 + 1060. Mối nối đáy ở 2690, mối nối hai thành ở 1310 tính từ trục A, có hộp dọc chạy qua sau lưng.','Đáy dầm +2600. Thông thủy 2400 đến 2900: tổ hợp 1,0 + 1,0 m.','Dầm biên: thành ngoài cao tới +3100, thành trong dừng ở đáy sàn +2950.','Hai tầng giằng ngang cách nhau tối đa 1,5 m.']};
+LV[0].g[2].bv={so:'CP-03',v:[
+ {c:['P',-450,3750,-500,4400],t:'Mặt bằng chống và xà gồ sàn',lay:['sde','sm','sh'],H:[[-150,[0,300,700,1100,1500,1900,2300,2608,3000,3400]],[-380,[0,600,1800,3000]]],K:[[3580,[0,500,1700,2300,3500,4000]]],T:[]},
+ {c:['P',-450,3750,-500,4400],t:'Mặt bằng trải ván sàn',lay:['sv'],H:[[-150,[0,168,2608,3450]]],K:[[3580,[0,250,1470,2690,3750]]],T:[[1388,860,1388,860,'1220×2440'],[1388,2080,1388,2080,'1220×2440'],[1388,3220,1388,3220,'Cắt bù']]},
+ {c:['E',-450,3750,-400,3350],t:'Mặt đứng hệ chống sàn',lay:['sde','sc','sn','sx','su','sm','sh','sv'],H:[[-230,[0,600,1800,3000]]],K:[[3560,[0,391,1891,2950]]],T:[[600,1200,60,900,'Chống 2,5 m'],[2400,1891,2400,2250,'Giằng 1200'],[2100,2832,2050,3200,'50×100 dưới, 50×50 trên']]}],
+ tt:['Kích chân đế theo lưới','Chống 2,5 m','Giằng ngang hai tầng, giằng xiên','Kích U','Xà gồ chính 50×100 (lớp dưới)','Xà gồ phụ 50×50 bước 400 (lớp trên)','Bắn cao độ','Trải ván từ mép dầm, cắt bù cuối','Dán khe, vệ sinh'],
+ gc:['Sàn dày 150, đáy sàn +2950. Thông thủy 2900 đến 3400: một cây 2,5 m.','Sàn dày 150 đến 200: xà gồ phụ bước 400, xà gồ chính tối đa 1200. Mối nối cạnh ngắn của ván ở 2608 nằm ngay trên một xà gồ phụ.','Nối xà gồ phụ tại xà gồ chính, nối xà gồ chính tại cây chống, chồng tối thiểu 400.']};
+LV[1].g[0].bv={so:'NH-01',v:[
+ {c:['P',-640,640,-640,640],t:'Mặt bằng tấm cột C1',lay:['cu','w1','la','w2','ca'],H:[[-460,[-250,0,250]]],K:[[-480,[-250,0,250]]],T:[[125,282,330,540,'W 250×2450'],[282,-282,470,-500,'CA'],[0,120,470,90,'La FT']]},
+ {c:['E',-1750,2150,-330,3300],t:'Mặt đứng tấm cột C1',lay:['w1','w2','ca','ch','go2','xi','ws'],H:[],K:[[1650,[0,200,1550,2450],450],[-720,[2450,2800,3100],-320],[2050,[0,150,450,750,1050],1650]],T:[[-282,2625,-1150,2500,'WS 350'],[-282,2950,-1150,3000,'WS 300'],[-900,870,-1300,1500,'Chống xiên']]},
+ {c:['E',-760,760,-330,2700],t:'Mặt cắt vị trí thanh la',lay:['w1','la'],H:[],K:[[520,[0,250,750,1250,1750,2250,2450]]],T:[]}],
+ tt:['Cữ định vị theo đường mực','Cân cao độ chân: thấp kê gỗ, cao đục bớt','Lăn dầu gốc nước','Tấm W ba mặt: sau, trái, phải','Thanh la','Khép mặt trước, rồi góc CA','Chốt nêm','Gông thanh vuông, chống xiên, chỉnh thẳng','Nối tấm WS phía trên'],
+ gc:['Mỗi cạnh 500 = W 250 + W 250.','Chốt nêm bước 300, hàng đầu ở 150. Gông cách nhau tối đa 1350.','Mặt trước đón dầm 300: tấm W dừng ở 2450, phía trên chỉ có tấm bù 100 hai bên dầm. Bên phía sàn cao tới 2800 rồi tới góc SC.']};
+LV[1].g[1].bv={so:'NH-02',v:[
+ {c:['P',-1000,1000,-300,4300],t:'Mặt bằng đáy dầm',lay:['bi','d1','ps','d2'],H:[],K:[[420,[250,350,1400,1550,2450,2600,3650,3750]],[820,[0,1475,2525,4000]]],T:[[0,875,-640,875,'DE 1050'],[0,1475,-640,1475,'PHS + SPP'],[0,2000,-640,2000,'DE 900'],[0,3125,-640,3125,'DE 1050'],[0,300,-640,400,'BI']]},
+ {c:['E',-640,640,2330,3260],t:'Mặt cắt dầm 300×500',lay:['d1','ps','b2','b3','tb'],H:[[2400,[-150,0,150]]],K:[[-420,[2600,2800,3100]],[420,[2600,2700,2800,2950]]],T:[[-182,3000,-90,3180,'B 300'],[182,2750,330,3060,'B 200'],[290,2700,520,2480,'Ty']]},
+ {c:['E',-1000,1000,-330,3300],t:'Mặt đứng dầm và cây chống',lay:['d1','ps','sp','b2','b3'],H:[],K:[[600,[0,2600,3100]]],T:[[0,1200,-600,1200,'SPP']]}],
+ tt:['Góc BI hai đầu dầm','DE 1050 hai đầu','PHS, rồi cây chống SPP đúng tim','DE 900 ở giữa','Thành B 200 hai bên','B 300 chồng phía mép ngoài','Ty giữ thành dầm biên'],
+ gc:['Đáy dầm: 100 + 1050 + 150 + 900 + 150 + 1050 + 100 = 3500.','Thành ngoài: 200 + 300 = 500. Thành trong: 200 + góc SC 150 = 350.','Khoảng cách cây chống ghi trên bản vẽ này là ví dụ.']};
+LV[1].g[2].bv={so:'NH-03',v:[
+ {c:['P',-350,3850,-450,4520],t:'Mặt bằng dầm xương và tấm sàn',lay:['sc','ph','mb','eb','jb','d'],H:[[-60,[0,250,1450,1600,2800,2950]],[4400,[0,1525,2875]]],K:[[3150,[200,650,950,1850,2150,3050,3350,3800]],[3680,[0,800,2000,3200]]],T:[[850,500,850,500,'D 600×1200'],[850,3500,850,3500,'D 600×1200'],[2200,2000,2200,2000,'Lắp từ hai đầu vào']]},
+ {c:['E',-350,3400,-400,3350],t:'Mặt đứng hệ chống sàn',lay:['sc','ph','sp','d'],H:[[-230,[0,1525,2875]]],K:[[3180,[0,2950,3100]]],T:[[1525,1500,900,1700,'SPP'],[200,2875,480,2550,'SC 150'],[1525,2887,1950,2600,'PH, MB, EB']]}],
+ tt:['Góc SC trên thành trong của dầm','PH, MB, EB ghép thành tuyến dầm xương','Khóa mối nối bằng JB và chốt dài','Nâng lên, chống SPP đúng tim PH','Tấm D ở hai đầu trước, dồn vào giữa','Chốt nêm tấm sàn','Bắn cao độ','Đánh số tấm'],
+ gc:['Tuyến dầm xương: 450 + 300 + 900 + 300 + 900 + 300 + 450 = 3600.','Chốt nêm mặt sàn bước 300, hàng đầu ở 350 từ trục A, dọc mép 250 từ trục 1.','Trong ô sàn này, tuyến thứ hai lắp giống hệt tuyến thứ nhất.']};
+
+/* ===== Bút vẽ ===== */
+const F='"Be Vietnam Pro",system-ui,sans-serif';
+function fit(cam,w,h,pad=8){const[,a,b,c0,d]=cam,s=Math.min((w-pad*2)/(b-a),(h-pad*2)/(d-c0)),E=cam[0]==='E';const ox=w/2-(a+b)/2*s,oy=E?h/2+(c0+d)/2*s:h/2-(c0+d)/2*s;return{v:cam[0],s,ox,oy,X:u=>ox+u*s,Y:u=>E?oy-u*s:oy+u*s,ux:p=>(p-ox)/s,uy:p=>E?(oy-p)/s:(p-oy)/s}}
+/* Nét riêng của từng chi tiết khi đã lắp, nhìn từ trước (E) hoặc từ trên xuống. x,y,w,h: khung trên màn hình */
+const da=(c,P,f,st)=>{c.beginPath();P.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath();c.fillStyle=f;c.fill();c.lineWidth=1;c.strokeStyle=st;c.stroke()};
+const tron=(c,x,y,r,f,st)=>{c.beginPath();c.arc(x,y,r,0,7);c.fillStyle=f;c.fill();if(st){c.lineWidth=1;c.strokeStyle=st;c.stroke()}};
+const GL={
+ /* tay vặn kích: đai giữa, hai tai */
+ tv(c,x,y,w,h,E,o,s,m){if(!E){da(c,[[x,y+h*.35],[x+w,y+h*.35],[x+w,y+h*.65],[x,y+h*.65]],m[0],m[1]);tron(c,x+w/2,y+h/2,Math.max(2,h*.5),m[0],m[1]);return}
+   h=Math.max(h,3);da(c,[[x,y-h*.1],[x+w*.12,y-h*.2],[x+w*.36,y+h*.3],[x+w*.64,y+h*.3],[x+w*.88,y-h*.2],[x+w,y-h*.1],[x+w*.88,y+h*.45],[x+w*.64,y+h*.8],[x+w*.36,y+h*.8],[x+w*.12,y+h*.45]],m[0],m[1]);c.fillStyle=m[0];c.fillRect(x+w*.32,y,w*.36,h);c.strokeRect(x+w*.32,y,w*.36,h)},
+ /* tán chuồn */
+ tc(c,x,y,w,h,E,o,s,m){const X=x+w/2,Y=y+h/2;if(E&&o.a==='y'){w=Math.max(w,9);h=Math.max(h,7);da(c,[[X-w*.5,Y-h*.55],[X-w*.36,Y-h*.6],[X-w*.12,Y-h*.2],[X+w*.12,Y-h*.2],[X+w*.36,Y-h*.6],[X+w*.5,Y-h*.55],[X+w*.3,Y+h*.3],[X-w*.3,Y+h*.3]],m[0],m[1]);tron(c,X,Y,Math.max(2,h*.3),SH(m[0],.8),m[1]);return}
+   if(h>=w){da(c,[[X-w*.3,y],[X+w*.1,y],[X+w*.5,Y-h*.2],[X+w*.5,Y+h*.2],[X+w*.1,y+h],[X-w*.3,y+h],[X-w*.5,Y+h*.2],[X-w*.5,Y-h*.2]],m[0],m[1])}else da(c,[[x,Y-h*.3],[x,Y+h*.1],[X-w*.2,Y+h*.5],[X+w*.2,Y+h*.5],[x+w,Y+h*.1],[x+w,Y-h*.3],[X+w*.2,Y-h*.5],[X-w*.2,Y-h*.5]],m[0],m[1])},
+ /* bát vuông dập gân */
+ bat(c,x,y,w,h,E,o,s,m){c.fillStyle=m[0];c.strokeStyle=m[1];c.lineWidth=1;const r=Math.min(w,h)*.16;c.beginPath();c.roundRect(x,y,w,h,r);c.fill();c.stroke();if(w>9&&h>9){c.beginPath();c.roundRect(x+w*.2,y+h*.2,w*.6,h*.6,r);c.fillStyle='#ffffff55';c.fill();c.stroke();c.beginPath();c.moveTo(x+w*.06,y+h*.06);c.lineTo(x+w*.2,y+h*.2);c.moveTo(x+w*.94,y+h*.06);c.lineTo(x+w*.8,y+h*.2);c.moveTo(x+w*.06,y+h*.94);c.lineTo(x+w*.2,y+h*.8);c.moveTo(x+w*.94,y+h*.94);c.lineTo(x+w*.8,y+h*.8);c.stroke()}},
+ /* bản đế có lỗ */
+ bd(c,x,y,w,h,E,o,s,m){c.fillStyle=m[0];c.fillRect(x,y,w,h);c.strokeStyle=m[1];c.lineWidth=1;c.strokeRect(x+.5,y+.5,w-1,Math.max(1,h-1));if(!E&&w>9)for(const a of[.16,.84])for(const b of[.16,.84])tron(c,x+w*a,y+h*b,Math.max(1,w*.06),'#2b3238')},
+ /* đĩa hoa thị */
+ dia(c,x,y,w,h,E,o,s,m){if(E){c.fillStyle=m[0];c.fillRect(x,y,w,h);c.strokeStyle=m[1];c.lineWidth=1;c.strokeRect(x,y,w,h);return}const X=x+w/2,Y=y+h/2,r=w/2,P=[];for(let i=0;i<8;i++){const t=(i+.5)*Math.PI/4;P.push([X+Math.cos(t)*r*1.05,Y+Math.sin(t)*r*1.05])}da(c,P,m[0],m[1]);if(r>5)for(let i=0;i<8;i++){const t=i*Math.PI/4;tron(c,X+Math.cos(t)*r*.7,Y+Math.sin(t)*r*.7,r*.15,'#2f383f')}},
+ /* đầu kẹp giằng và nêm đóng vào lỗ đĩa */
+ dk(c,x,y,w,h,E,o,s,m){if(E){const a=h*.26;c.fillStyle=SH(m[0],.88);c.strokeStyle=m[1];c.lineWidth=1;c.fillRect(x,y+a,w,h-2*a);c.strokeRect(x,y+a,w,h-2*a);const X=x+w/2,b=Math.max(1.4,w*.22);da(c,[[X-b,y],[X+b,y],[X+b*.55,y+h],[X-b*.55,y+h]],MAT.nem[0],MAT.nem[1])}else{c.fillStyle=SH(m[0],.88);c.fillRect(x,y,w,h);c.strokeStyle=m[1];c.lineWidth=1;c.strokeRect(x,y,w,h);c.fillStyle=MAT.nem[1];c.fillRect(x+w*.32,y+h*.32,w*.36,h*.36)}},
+ /* chốt đầu nấm và nêm */
+ pin(c,x,y,w,h,E,o,s,m){const X=x+w/2,Y=y+h/2;if(E&&o.a==='z'){c.fillStyle=m[0];c.fillRect(x,y,w,Math.max(2,h));return}const r=clamp(w*.42,2,9);da(c,[[X-r*.75,Y-r*1.7],[X+r*.75,Y-r*1.7],[X+r*.4,Y+r*2.2],[X-r*.4,Y+r*2.2]],MAT.nem[0],MAT.nem[1]);tron(c,X,Y,r,m[0],m[1]);if(r>3)tron(c,X-r*.25,Y-r*.25,r*.35,'#fff6c8')},
+ /* góc sàn SC: hai mặt tiếp xúc bê tông (trái và trên), mép gập vào trong */
+ sc(c,x,y,w,h,E,o,s,m){if(!E||w<8){hopP(c,x,y,w,h,m);if(!E)hangLo(c,x+w*.72,y,h,s,0);return}const t=Math.max(1.6,w*.08);da(c,[[x,y],[x+w,y],[x+w,y+h*.36],[x+w-t*2,y+h*.4],[x+w-t*2,y+h*.4-t],[x+w-t,y+h*.34-t],[x+w-t,y+t],[x+t,y+t],[x+t,y+h-t],[x+w*.36,y+h-t],[x+w*.36,y+h],[x,y+h]],m[0],m[1])},
+ /* dầm xương, đầu chống: nhìn đầu thanh thấy tiết diện */
+ xg(c,x,y,w,h,E,o,s,m){if(!E||w<8){hopP(c,x,y,w,h,m);if(!E&&w>7&&h>w)hangLo(c,x+w*.14,y,h,s,0),hangLo(c,x+w*.86,y,h,s,0);return}const f=(a,b)=>[x+w*(a+75)/150,y+h*(125-b)/125];da(c,[[-75,125],[75,125],[75,84],[60,78],[60,14],[75,10],[75,0],[42,0],[42,9],[-42,9],[-42,0],[-75,0],[-75,10],[-60,14],[-60,78],[-75,84]].map(p=>f(...p)),m[0],m[1]);c.fillStyle='#ffffff66';c.fillRect(x+2,y+1.5,w-4,Math.max(1,h*.05))},
+ /* cùm xà gồ */
+ cum(c,x,y,w,h,E,o,s,m){da(c,[[x,y+h*.2],[x+w*.6,y],[x+w,y+h*.12],[x+w,y+h*.8],[x+w*.5,y+h],[x,y+h*.85]],m[0],m[1]);if(w>5)tron(c,x+w*.5,y+h*.5,w*.2,SH(m[0],.7),m[1])}
+};
+function hopP(c,x,y,w,h,m){c.fillStyle=m[0];c.fillRect(x,y,w,h);c.fillStyle='#ffffff40';if(w>h)c.fillRect(x,y+h*.14,w,Math.max(1,h*.2));else c.fillRect(x+w*.14,y,Math.max(1,w*.2),h);c.lineWidth=1;c.strokeStyle=m[1];c.strokeRect(x+.5,y+.5,Math.max(1,w-1),Math.max(1,h-1))}
+/* hàng lỗ chốt cách đều; ng=1: chạy ngang */
+function hangLo(c,x,y,l,s,ng){let st=50*s;while(st<5)st*=2;const r=clamp(9*s,.8,4);c.fillStyle='#36424b';for(let i=st;i<l-st*.4;i+=st){c.beginPath();c.arc(ng?x+i:x,ng?y:y+i,r,0,7);c.fill()}}
+function prim(c,o,T,al=1){const E=T.v==='E',m=MAT[o.m],s=T.s;c.globalAlpha=al;
+  if(o.k==='l'){const a=E?[o.p[0],o.p[2]]:[o.p[0],o.p[1]],b=E?[o.q[0],o.q[2]]:[o.q[0],o.q[1]],w=Math.max(3,o.w*s);c.lineCap=o.cap||'butt';for(const[lw,cl,d]of[[w,m[1],0],[Math.max(1.6,w-2),m[0],0],[Math.max(.8,w*.2),'#ffffff8c',-w*.14]]){c.lineWidth=lw;c.strokeStyle=cl;c.beginPath();c.moveTo(T.X(a[0]),T.Y(a[1])+d);c.lineTo(T.X(b[0]),T.Y(b[1])+d);c.stroke()}c.globalAlpha=1;return}
+  const V2=E?o.z:o.y;let x=T.X(o.x[0]),w=(o.x[1]-o.x[0])*s,h=(V2[1]-V2[0])*s,y=E?T.Y(V2[1]):T.Y(V2[0]);
+  const mw=2.4;if(w<mw){x-=(mw-w)/2;w=mw}if(h<mw){y-=(mw-h)/2;h=mw}
+  if(o.g){GL[o.g](c,x,y,w,h,E,o,s,m);c.globalAlpha=1;return}
+  if(o.k==='c'&&(E?o.a==='y':o.a==='z')){const r=Math.max(2,o.r*s);tron(c,x+w/2,y+h/2,r,m[0],m[1]);if(o.r>18&&r>3&&!o.ren){tron(c,x+w/2,y+h/2,r*.72,'#3a444c')}c.globalAlpha=1;return}
+  if(o.dai&&!E){c.lineWidth=Math.max(1.5,10*s);c.strokeStyle=m[0];c.strokeRect(x,y,w,h);c.globalAlpha=1;return}
+  const dv=E?o.y[1]-o.y[0]:o.z[1]-o.z[0],ln=Math.max(w,h),nh=Math.min(w,h);
+  if(o.k==='c'){c.fillStyle=m[0];c.fillRect(x,y,w,h);if(w>h){c.fillStyle='#ffffff8c';c.fillRect(x,y+h*.18,w,Math.max(.8,h*.2));c.fillStyle='#00000026';c.fillRect(x,y+h*.72,w,h*.28)}else{c.fillStyle='#ffffff8c';c.fillRect(x+w*.18,y,Math.max(.8,w*.2),h);c.fillStyle='#00000026';c.fillRect(x+w*.72,y,w*.28,h)}
+    c.strokeStyle=m[1];c.lineWidth=1;if(o.ren&&nh>=2.4){const st=Math.max(3,8*s);c.beginPath();if(w>h)for(let i=2;i<w;i+=st){c.moveTo(x+i,y+h);c.lineTo(x+i+st*.4,y)}else for(let i=2;i<h;i+=st){c.moveTo(x,y+i+st*.4);c.lineTo(x+w,y+i)}c.stroke()}}
+  else if(o.m==='ply'){const day=Math.min(o.x[1]-o.x[0],o.y[1]-o.y[0],o.z[1]-o.z[0]);
+    if(Math.abs(dv-day)<1){const g=c.createLinearGradient(x,y,x+w,y+h);g.addColorStop(0,'#5d4537');g.addColorStop(.35,'#45312a');g.addColorStop(.55,'#6a5142');g.addColorStop(1,'#3f2d25');c.fillStyle=g;c.fillRect(x,y,w,h);c.lineWidth=1.2;c.strokeStyle='#1e130d';c.strokeRect(x+.6,y+.6,Math.max(1,w-1.2),Math.max(1,h-1.2))}
+    else{c.fillStyle='#dcb987';c.fillRect(x,y,w,h);c.fillStyle='#9a6a3e';const n=nh>9?3:nh>4?2:0;for(let i=1;i<=n;i++){const t=(i-.3)/(n+.4);w>h?c.fillRect(x,y+h*t,w,Math.max(.8,h*.12)):c.fillRect(x+w*t,y,Math.max(.8,w*.12),h)}c.lineWidth=1;c.strokeStyle='#3a281f';c.strokeRect(x+.5,y+.5,Math.max(1,w-1),Math.max(1,h-1))}c.globalAlpha=1;return}
+  else if(o.rib){const day=Math.min(o.x[1]-o.x[0],o.y[1]-o.y[0],o.z[1]-o.z[0]),mat=Math.abs(dv-day)<1;c.fillStyle=m[0];c.fillRect(x,y,w,h);c.strokeStyle=m[1];c.lineWidth=1;
+    if(mat&&E&&nh>7){/* mặt sau: khung viền, gân ngang */const e=clamp(12*s,1.6,6),st=Math.max(300*s,9),lw=clamp(34*s,2.2,12),doc=h>=w;c.fillStyle='#8797a233';c.fillRect(x+e,y+e,w-2*e,h-2*e);c.strokeRect(x+e,y+e,w-2*e,h-2*e);const L2=doc?h:w;for(let i=st;i<L2-lw-e;i+=st){c.fillStyle='#f1f5f7';doc?c.fillRect(x+e,y+h-i-lw/2,w-2*e,lw):c.fillRect(x+i-lw/2,y+e,lw,h-2*e);c.fillStyle='#8d9ba5';doc?c.fillRect(x+e,y+h-i+lw/2,w-2*e,1.2):c.fillRect(x+i+lw/2,y+e,1.2,h-2*e)}if(nh>24&&L2>60){c.fillStyle='#e7cf3e';doc?c.fillRect(x+w*.55,y+h*.42,Math.min(10,w*.2),6):c.fillRect(x+w*.55,y+h*.4,9,Math.min(8,h*.2))}}
+    else if(mat){/* mặt tiếp xúc bê tông: phẳng, chỉ thấy mép */c.fillStyle='#ffffff4d';c.fillRect(x,y,w,h*.5)}
+    else if(nh>5)hangLo(c,w>h?x:x+w/2,w>h?y+h/2:y,ln,s,w>h?1:0);
+    if(o.rl&&!E){c.beginPath();for(let q=o.y[0]+o.rl;q<o.y[1];q+=o.rl){c.moveTo(x,T.Y(q));c.lineTo(x+w,T.Y(q))}c.stroke()}}
+  else if(/h50|h100/.test(o.m)){if(dv>Math.max(o.x[1]-o.x[0],V2[1]-V2[0])&&nh>5){/* nhìn vào đầu hộp: rỗng ruột, bo góc */const r=nh*.16,t=Math.max(1.5,nh*.11);c.beginPath();c.roundRect(x+.5,y+.5,w-1,h-1,r);c.fillStyle=SH(m[0],1.12);c.fill();c.strokeStyle=m[1];c.lineWidth=1;c.stroke();c.beginPath();c.roundRect(x+t,y+t,w-2*t,h-2*t,r*.6);c.fillStyle='#2d3338';c.fill();c.globalAlpha=1;return}
+    c.fillStyle=m[0];c.fillRect(x,y,w,h);c.fillStyle='#ffffff73';w>h?c.fillRect(x,y+h*.1,w,Math.max(.8,h*.16)):c.fillRect(x+w*.1,y,Math.max(.8,w*.16),h);c.fillStyle='#0000001f';w>h?c.fillRect(x,y+h*.8,w,h*.2):c.fillRect(x+w*.8,y,w*.2,h)}
+  else{c.fillStyle=m[0];c.fillRect(x,y,w,h);if(o.m==='conc'){c.fillStyle='#8d8e8866';for(let i=0,n=Math.min(220,w*h/90);i<n;i++)c.fillRect(x+(i*37.13)%Math.max(1,w-2),y+(i*91.7)%Math.max(1,h-2),2,1.6)}else if(o.m==='ca'&&nh>5)hangLo(c,w>h?x:x+w*.6,w>h?y+h*.4:y,ln,s,w>h?1:0)}
+  c.lineWidth=1;c.strokeStyle=m[1];c.strokeRect(x+.5,y+.5,Math.max(1,w-1),Math.max(1,h-1));c.globalAlpha=1}
+const dep=(o,E)=>E?o.y[1]+o.y[0]*.01:o.z[1]+o.z[0]*.01;
+function scene(c,T,list){const E=T.v==='E';list.filter(o=>!(E&&o.noE)).map((o,i)=>[dep(o,E),i,o]).sort((a,b)=>a[0]-b[0]||a[1]-b[1]).forEach(q=>prim(c,q[2],T,q[2].al||1))}
+/* ===== Bản vẽ: cùng mô hình với sản phẩm, thêm trục, kích thước, ghi chú ===== */
+function txt(c,t,x,y,z,f,al='center',bg){c.font=`600 ${z}px ${F}`;c.textAlign=al;c.textBaseline='middle';if(bg){const w=c.measureText(t).width+6,x0=al==='center'?x-w/2:al==='left'?x-3:x-w+3;c.fillStyle=bg;c.fillRect(x0,y-z*.68,w,z*1.36)}c.fillStyle=f;c.fillText(t,x,y)}
+function axes(c,T,w,h,z=13,col='#1b5fa8'){c.save();c.strokeStyle=col;c.lineWidth=1;c.setLineDash([12,4,2,4]);const ln=(a,b,d,e)=>{c.beginPath();c.moveTo(a,b);c.lineTo(d,e);c.stroke()};const r=z*.95,tag=(t,x,y)=>{c.setLineDash([]);c.beginPath();c.arc(x,y,r,0,7);c.fillStyle='#fff';c.fill();c.stroke();txt(c,t,x,y+.5,z,col);c.setLineDash([12,4,2,4])};
+  const x=T.X(0);if(x>0&&x<w){ln(x,0,x,h);tag('1',x,r+3)}
+  if(T.v==='P')for(const[t,y]of[['A',0],['B',4000]]){const q=T.Y(y);if(q>0&&q<h){ln(0,q,w,q);tag(t,r+3,q)}}c.restore()}
+function sheetView(cn,g,lv,v){if(v.cat){const W=cn.clientWidth,n=v.cat.length,H=Math.min(n*(W-46)*.5,250*n)+40+26*(n-1);cn.style.height=H+'px';catVe(cn,W,H,v.cat);return}const[,a,b,c0,d]=v.c,W=cn.clientWidth,mL=v.c[0]==='P'?26:4,mR=46,mT=30,H=mT+Math.min((W-mL-mR)*(d-c0)/(b-a),Math.max(420,innerHeight*.8)),dp=2;cn.style.height=H+'px';cn.width=W*dp;cn.height=H*dp;const c=cn.getContext('2d');c.scale(dp,dp);c.fillStyle='#fff';c.fillRect(0,0,W,H);
+  const T0=fit(v.c,W-mL-mR,H-mT,4),T={...T0,X:u=>T0.X(u)+mL,Y:u=>T0.Y(u)+mT},E=T.v==='E',z=W<360?10.5:12,ps=[];
+  g.b.filter(s=>v.lay.includes(s.id)).forEach(s=>{s.s.forEach(q=>ps.push(...s.mk(q)));if(s.them)ps.push(...s.them())});
+  const gi=LV[lv].g.indexOf(g);if(lv===0&&gi===0||lv===1&&gi===0)ps.push({...B('conc',-250,250,-250,250,-20,E?0:-10),al:.8});else{if(!E||lv===0)ps.push({...COT,al:.45},{...C2,al:.45})}
+  if(E){c.fillStyle='#d9dad5';c.fillRect(0,T.Y(0),W,Math.max(0,Math.min(H-T.Y(0),200*T.s)));c.strokeStyle='#555';c.lineWidth=1.2;c.beginPath();c.moveTo(0,T.Y(0));c.lineTo(W,T.Y(0));c.stroke()}
+  if(gi>0&&E&&(d-c0<1000||gi===2)){for(const o of[B('conc',-150,150,0,10,2600,3100),B('conc',150,gi===2?(lv?2950:3450):Math.min(b,600),0,10,2950,3100)])prim(c,o,T,.28)}
+  scene(c,T,ps);axes(c,T,W,H,z);
+  c.strokeStyle='#13345a';c.lineWidth=1;const tick=(x,y)=>{c.beginPath();c.moveTo(x-4,y+4);c.lineTo(x+4,y-4);c.stroke()};
+  for(const[at,pt]of v.H){const y=T.Y(at);c.beginPath();c.moveTo(T.X(pt[0]),y);c.lineTo(T.X(pt[pt.length-1]),y);c.stroke();pt.forEach((p,i)=>{tick(T.X(p),y);if(i){const m=T.X((p+pt[i-1])/2),n=Math.round(p-pt[i-1])+'',wd=T.X(p)-T.X(pt[i-1]);txt(c,n,m,y-(wd<26&&i%2?z*2.1:z*.95),z,'#13345a','center','#ffffffd9')}})}
+  for(const[at,pt,ex]of v.K){const x=T.X(at);if(ex!=null){c.strokeStyle='#13345a40';c.beginPath();for(const p of pt){c.moveTo(T.X(ex),T.Y(p));c.lineTo(x,T.Y(p))}c.stroke();c.strokeStyle='#13345a'}c.beginPath();c.moveTo(x,T.Y(pt[0]));c.lineTo(x,T.Y(pt[pt.length-1]));c.stroke();pt.forEach((p,i)=>{tick(x,T.Y(p));if(i)txt(c,Math.round(p-pt[i-1])+'',x+7,T.Y((p+pt[i-1])/2),z,'#13345a','left','#ffffffd9')});
+    if(E){const mx=Math.max(...pt);txt(c,'+'+mx,x+7,T.Y(mx)-z*.8,z-1,'#a32c1c','left','#ffffffd9')}}
+  for(const[x0,y0,x1,y1,t]of v.T){if(x0!==x1||y0!==y1){c.strokeStyle='#13345a';c.beginPath();c.moveTo(T.X(x0),T.Y(y0));c.lineTo(T.X(x1),T.Y(y1));c.stroke();c.beginPath();c.arc(T.X(x0),T.Y(y0),2.6,0,7);c.fillStyle='#13345a';c.fill()}c.font=`600 ${z}px ${F}`;const w2=c.measureText(t).width/2+5;txt(c,t,clamp(T.X(x1),w2,W-w2),T.Y(y1),z,'#13345a','center','#fff')}
+}
+function sheet(){const g=G.g,b=g.bv;$('#sheet').innerHTML=`<h2>${b.so}. ${g.t}</h2><div class="vs">${b.v.map(v=>`<figure><canvas role="img" aria-label="${v.t}"></canvas><figcaption>${v.t}</figcaption></figure>`).join('')}</div><div class="gc"><div><b>Trình tự lắp</b><ol>${b.tt.map(t=>`<li>${t}</li>`).join('')}</ol></div><div><b>Ghi chú</b><ul>${b.gc.map(t=>`<li>${t}</li>`).join('')}<li>Kích thước tính bằng mm. Trục 1 là tim dầm, trục A là tim cột C1, cao độ tính từ mặt sàn đang đứng.</li></ul></div></div><div class="kt"><span><b>Site Note CC</b></span><span>Số ${b.so}</span><span>Bản vẽ ví dụ để học, không dùng để thi công</span></div>`;
+  $$('#sheet canvas').forEach((cn,i)=>sheetView(cn,g,G.lv,b.v[i]))}
+
+/* ===== Trạng thái chơi ===== */
+const cv=$('#cv'),stage=$('#stage'),ui=$('#ui'),modal=$('#modal'),msg=$('#msg'),bL=$('#bL');
+let c=cv.getContext('2d'),W=1,H=1,G=null,cur=[...CAM.FE],T=null,time=0,wk={x:-900,t:-900},fx=[];
+function size(){const r=stage.getBoundingClientRect(),d=Math.min(2,devicePixelRatio||1);W=Math.max(1,r.width);H=Math.max(1,r.height);cv.width=W*d;cv.height=H*d;c.setTransform(d,0,0,d,0,0)}
+let rsz;new ResizeObserver(()=>{size();if(!G&&ui.className==='home')nen();clearTimeout(rsz);rsz=setTimeout(()=>{if(G&&!$('#sheet').hidden)sheet()},150)}).observe(stage);
+const conDone=(id)=>G.done.includes(id);
+function base(){const a=[C2];if(G.lv===0){if(G.gi>0)a.push(COT);else a.push(...thepCot)}else a.push(...thepCot);if(G.lv===0&&G.gi>0)a.push(...thepCot.filter(o=>o.k==='c').map(o=>({...o,z:[2600,3500]})));return a}
+function pieces(){const a=base();const from=G.lv===0&&G.gi>0?1:0;for(let i=from;i<=G.gi;i++)for(const s of LV[G.lv].g[i].b){if(!s.s)continue;const full=i<G.gi||conDone(s.id);const sl=full?s.s:(G.part.id===s.id&&i===G.gi?G.part.at:[]);sl.forEach(q=>a.push(...s.mk(q)));if(full&&s.them)a.push(...s.them())}
+  if(G.fin){a.push({...B('conc',-150,150,250,3750,2600,2600+500*G.fin),al:.96},{...B('conc',150,G.lv?2950:3450,250,3750,2950,2950+150*G.fin),al:.96})}
+  if(G.pour)a.push({...B('conc',-250,250,-250,255+(G.pour>1?0:200),0,2600*Math.min(1,G.pour)),al:.92});return a}
+const next=()=>G.g.b.find(s=>!conDone(s.id));
+/* người thợ làm thước tỉ lệ, cao 1650 */
+function tho(x){const s=T.s,X=T.X(x),Y=T.Y(0),u=s*1650/100,wl=Math.abs(wk.t-wk.x)>20,sw=wl&&!calm?Math.sin(time*10)*9:3;c.save();c.translate(X,Y);c.scale(u,u);const ln=(a,b,d,e,w,f)=>{c.strokeStyle=f;c.lineWidth=w;c.lineCap='round';c.beginPath();c.moveTo(a,b);c.lineTo(d,e);c.stroke()};
+  ln(0,-46,-sw,-3,9,'#2b4162');ln(0,-46,sw,-3,9,'#24374f');ln(-sw,-2,-sw+5,-2,6,'#222');ln(sw,-2,sw+5,-2,6,'#222');c.fillStyle='#f07f1d';c.beginPath();c.roundRect(-10,-78,20,36,6);c.fill();c.fillStyle='#e9f25a';c.fillRect(-10,-64,20,4);c.fillRect(-10,-54,20,4);ln(-7,-74,-12-sw*.4,-50,6,'#f07f1d');ln(7,-74,16,-62+sw*.3,6,'#f07f1d');
+  c.fillStyle='#e8b48c';c.beginPath();c.arc(0,-86,8,0,7);c.fill();c.fillStyle='#ffd23f';c.beginPath();c.arc(0,-89,9.5,Math.PI,0);c.fill();c.fillRect(-12,-90,25,3);c.fillStyle='#222';c.fillRect(3,-86,2,2.5);c.restore()}
+function bg(){if(T.v==='E'){const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#a9d0e8');g.addColorStop(1,'#e8f1f3');c.fillStyle=g;c.fillRect(0,0,W,H);
+    c.fillStyle='#b9cfdb';for(let i=0;i<7;i++){const x=(i*.17-.03)*W,h=H*(.2+(i*37%10)/28);c.fillRect(x,T.Y(0)-h,W*.1,h)}
+    c.fillStyle='#c4c5bf';c.fillRect(0,T.Y(0),W,H);c.fillStyle='#8f908a';c.fillRect(0,T.Y(0),W,3);c.fillStyle='#a8a9a2';for(let i=0;i<140;i++)c.fillRect(i*67%W,T.Y(0)+8+(i*41%Math.max(1,H-T.Y(0))),3,2)}
+  else{c.fillStyle='#d3d4ce';c.fillRect(0,0,W,H);c.strokeStyle='#c2c3bc';c.lineWidth=1;c.beginPath();for(let u=-6000;u<9000;u+=1000){c.moveTo(T.X(u),0);c.lineTo(T.X(u),H);c.moveTo(0,T.Y(u));c.lineTo(W,T.Y(u))}c.stroke();
+    /* đường mực dầm, cột */
+    c.strokeStyle='#2457a8';c.lineWidth=1.4;c.setLineDash([7,5]);c.strokeRect(T.X(-150),T.Y(250),300*T.s,3500*T.s);c.setLineDash([]);c.strokeRect(T.X(-250),T.Y(-250),500*T.s,500*T.s)}}
+function draw(){if(!G||!T)return;c.clearRect(0,0,W,H);bg();const P0=pieces();if(T.v==='E')tho(wk.x);
+  if(T.v==='P')P0.forEach(o=>{if(o.m==='ply'&&o.z[1]-o.z[0]<30&&o.z[0]>2900)o.al=.62});
+  scene(c,T,P0);axes(c,T,W,H,13,'#1b4f8f');
+  const s=G.hold&&G.hs;if(s&&s.s&&G.pos&&T.v===CAM[s.c][0]&&!G.zoom)ghost(s);
+  for(const f of fx){c.globalAlpha=clamp(f.l*2,0,1);c.strokeStyle=f.c;c.lineWidth=3;c.beginPath();c.arc(T.X(f.h),T.Y(f.v),8+(1-f.l)*46,0,7);c.stroke()}c.globalAlpha=1}
+const hv=q=>T.v==='E'?[q.x,q.z]:[q.x,q.y];
+function read(s){const q=G.pos,a=[],r=v=>Math.round(v/5)*5;for(const k of s.ax){if(s.len&&s.len[0]===k){a.push((k==='x'?'Trục 1: từ ':'Trục A: từ ')+r(q[k]-s.len[1]/2)+' đến '+r(q[k]+s.len[1]/2))}else if(k==='z')a.push('Cao độ '+r(q.z));else if(k==='y')a.push('Cách trục A '+Math.abs(r(q.y))+(r(q.y)<0?' phía sau':''));else a.push('Cách trục 1 '+Math.abs(r(q.x))+(r(q.x)<0?' trái':r(q.x)>0?' phải':''))}return a}
+function ghost(s){const ps=s.mk(G.pos),pu=calm?.8:.72+Math.sin(time*5)*.12;scene(c,T,ps.map(o=>({...o,al:pu})));let[h,v]=hv(G.pos);const x=T.X(h),y=T.Y(v);
+  c.strokeStyle=G.err>0?'#c0392b':'#0d5fc2';c.lineWidth=1.5;c.setLineDash([5,4]);c.beginPath();
+  if(/x/.test(s.ax)){c.moveTo(T.X(0),y);c.lineTo(x,y)}if(/z/.test(s.ax)){c.moveTo(x,T.Y(0));c.lineTo(x,y)}if(/y/.test(s.ax)){c.moveTo(x,T.Y(0));c.lineTo(x,y)}c.stroke();c.setLineDash([]);c.beginPath();c.moveTo(x-9,y);c.lineTo(x+9,y);c.moveTo(x,y-9);c.lineTo(x,y+9);c.stroke();
+  const t=read(s),z=14;c.font=`600 ${z}px ${F}`;const w=Math.max(...t.map(k=>c.measureText(k).width))+18,hh=t.length*20+8;let bx=x+20,by=y-hh-16;if(bx+w>W-4)bx=x-w-20;bx=clamp(bx,4,W-w-4);by=clamp(by,4,H-hh-4);c.fillStyle=G.err>0?'#8e2618':'#0d2540';c.beginPath();c.roundRect(bx,by,w,hh,8);c.fill();t.forEach((k,i)=>txt(c,k,bx+9,by+14+i*20,z,'#fff','left'))}
+let last=0;
+function khung(d){time+=d;if(G&&!$('#bar').hidden){const want=G.zoom?CAM[G.v==='E'?'FE':'FP']:G.cam;if(cur[0]!==want[0])cur=[...want];const k=calm?1:1-Math.exp(-d*7);for(let i=1;i<5;i++)cur[i]+=(want[i]-cur[i])*k;T=fit(cur,W,H,W<500?4:12);
+    wk.x+=clamp(wk.t-wk.x,-1600*d,1600*d);G.err=Math.max(0,G.err-d);fx=fx.filter(f=>(f.l-=d)>0);if(G.tick)G.tick(d);draw()}}
+function loop(t){khung(clamp((t-last)/1000||0,0,.05));last=t;requestAnimationFrame(loop)}
+
+/* ===== Điều khiển ===== */
+function say(t,k=''){msg.className=k;$('span',msg).textContent=t;msg.scrollTop=0}
+function setV(v,z){G.v=v;if(z!=null)G.zoom=z;$$('#m2 [data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===v));$('#bZ').textContent=G.zoom?'Soi gần':'Toàn cảnh';if(!G.zoom&&G.cam[0]!==v)G.zoom=true,$('#bZ').textContent='Soi gần';
+  bL.hidden=!(G.hold&&G.hs&&!G.zoom&&(G.touch||G.hs.tool||G.key))}
+function mode(m){const bv=m==='bv';$$('#m1 button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===m));$('#sheet').hidden=!bv;$('#m2').style.visibility=bv?'hidden':'';$('#dock').hidden=bv;if(bv){sheet();$('#sheet').scrollTop=G.sy||0}else if(G)size()}
+$('#sheet').addEventListener('scroll',e=>{if(G&&!e.target.hidden)G.sy=e.target.scrollTop});
+$$('#m1 button').forEach(b=>b.onclick=()=>{snd('tap');mode(b.dataset.m)});
+$$('#m2 [data-v]').forEach(b=>b.onclick=()=>{snd('tap');const s=G.hs;setV(b.dataset.v,!(G.cam[0]===b.dataset.v))});
+$('#bZ').onclick=()=>{snd('tap');if(G.zoom&&G.cam[0]!==G.v){setV(G.cam[0],false)}else setV(G.v,!G.zoom)};
+function tray(){const g=G.g;$('#tray').innerHTML=G.tr.map(k=>`<button class="pt" data-p="${k}" aria-pressed="${G.hold===k}"><canvas data-w="84" data-h="46"></canvas>${V[k].n}</button>`).join('');$$('.pt').forEach(b=>{iso($('canvas',b),b.dataset.p);b.onclick=()=>pick(b.dataset.p)})}
+const stepOf=p=>G.g.b.find(s=>s.p===p&&!conDone(s.id));
+function pick(p){if(G.busy)return;snd('tap');G.hold=p;$$('.pt').forEach(b=>b.setAttribute('aria-pressed',b.dataset.p===p));const s=stepOf(p),v=V[p];
+  if(!s&&!v.no){G.hs=null;bL.hidden=true;say(v.n+' đã lắp đủ cho công đoạn này.');return}
+  G.hs=s||{...next(),lure:1};if(G.hs.tool&&!s){G.hs={...G.hs,tool:1}}
+  aim(G.hs);const q=v.f?v.n+': '+v.f:v.n+', '+v.q+'.';say(q+(G.hs.tool?' Bấm Làm để dùng.':G.touch?' Kéo món này tới đúng vị trí rồi bấm Lắp vào đây.':' Rê tới đúng vị trí rồi bấm chuột.'))}
+function aim(s){G.cam=CAM[s.c];if(s.s){const f=s.s.find((q,i)=>!(G.part.id===s.id&&G.part.at.includes(q)))||s.s[0];G.pos={...f};const cm=G.cam;for(const k of s.ax)G.pos[k]=k==='x'?cm[1]+(cm[2]-cm[1])*.3:cm[3]+(cm[4]-cm[3])*.42}else G.pos=null;bL.textContent=s.tool?'Làm':'Lắp vào đây';setV(G.cam[0],false)}
+function move(e){const s=G.hs;if(!G.hold||!s||!s.s||G.zoom||T.v!==G.cam[0])return;const r=cv.getBoundingClientRect(),h=T.ux(e.clientX-r.left),v=T.uy(e.clientY-r.top-(e.pointerType==='touch'?52:0));for(const k of s.ax)G.pos[k]=clamp(k==='x'?h:v,k==='x'?G.cam[1]:G.cam[3],k==='x'?G.cam[2]:G.cam[4])}
+let dn=false;
+cv.addEventListener('pointerdown',e=>{if(!G||G.busy)return;e.preventDefault();cv.focus({preventScroll:true});G.touch=e.pointerType!=='mouse';dn=true;try{cv.setPointerCapture(e.pointerId)}catch(_){}
+  if(!G.hold){say('Chọn một món trong kho vật tư bên dưới trước đã.','tip');return}
+  if(G.zoom){if(G.hs)setV(G.cam[0],false);return}move(e);if(G.touch)bL.hidden=false;else put()});
+cv.addEventListener('pointermove',e=>{if(!G||G.busy)return;if(e.pointerType==='mouse'){G.touch=false;move(e)}else if(dn)move(e)});
+for(const n of['pointerup','pointercancel'])cv.addEventListener(n,()=>dn=false);
+bL.onclick=()=>put();
+cv.addEventListener('keydown',e=>{const s=G&&G.hs;if(!s||!G.hold||G.busy)return;if(e.key==='Enter'||e.key===' '){e.preventDefault();put();return}const m={ArrowLeft:['x',-1],ArrowRight:['x',1],ArrowUp:['v',1],ArrowDown:['v',-1]}[e.key];if(!m||!s.s)return;e.preventDefault();G.key=true;bL.hidden=false;const st=e.shiftKey?5:50;if(m[0]==='x'){if(/x/.test(s.ax))G.pos.x+=m[1]*st}else{const k=T.v==='E'?'z':'y';if(s.ax.includes(k))G.pos[k]+=(k==='y'?-1:1)*m[1]*st}});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&G&&!modal.classList.contains('on'))pause()});
+
+function bad(t){G.miss++;G.sm++;G.err=.9;snd('bad');say(t,'bad');hud();luu()}
+const tolOf=s=>{let m=1e9;for(const a of s.s)for(const b of s.s)if(a!==b){const d=Math.hypot(...[...s.ax].map(k=>a[k]-b[k]));if(d>1)m=Math.min(m,d)}return Math.min(m*.45,Math.max(55,11/T.s))};
+function put(){if(G.busy||!G.hold)return;const p=G.hold,v=V[p],s=stepOf(p);
+  if(!s){if(v.no)bad(v.no);return}
+  const nx=next();if(s!==nx){const same=G.g.b.indexOf(s);bad('Chưa tới lượt. '+(s.som||'Còn món phải lắp trước.')+(G.sm>=2?' Việc cần làm trước: '+nx.h:''));return}
+  if(s.tool){if(s.adj)adj(s);else xong(s);return}
+  if(G.zoom){setV(G.cam[0],false);return}
+  const tol=tolOf(s),free=s.s.filter(q=>G.part.id!==s.id||!G.part.at.includes(q)),dist=q=>Math.hypot(...[...s.ax].map(k=>q[k]-G.pos[k]));
+  const near=a=>a.map(q=>[dist(q),q]).sort((a,b)=>a[0]-b[0])[0];const n=near(free);
+  if(!n||n[0]>tol){const o=G.part.id===s.id&&near(G.part.at);bad(o&&o[0]<=tol?'Chỗ này lắp rồi. Tìm vị trí tiếp theo trên bản vẽ.':s.sai);return}
+  if(s.dau&&!s.dau(n[1])&&!(G.part.id===s.id&&s.s.filter(s.dau).some(q=>G.part.at.includes(q))&&[500,3500].every(y=>G.part.at.some(q=>q.y===y)))){bad(s.dm);return}
+  if(s.up){const low=free.filter(q=>q[s.up]<n[1][s.up]-1&&(s.ax==='z'||q.x===n[1].x));if(low.length){bad('Món này phải chồng lên món bên dưới. Lắp từ dưới lên.');return}}
+  if(G.part.id!==s.id)G.part={id:s.id,at:[]};G.part.at.push(n[1]);G.cnt++;snd('ok');const[h,vv]=hv(n[1]);fx.push({h,v:vv,l:.6,c:'#1f9d55'});wk.t=clamp(n[1].x-450,-1700,3300);if(Math.abs(wk.t)<750)wk.t=n[1].x>300?750:-850;
+  const k=G.part.at.length;if(k>=Math.min(s.n,s.s.length))xong(s);else{say(s.ok+' Còn '+(Math.min(s.n,s.s.length)-k)+' món nữa.','ok');hud()}}
+function xong(s){const du=s.s&&s.s.length>s.n;G.done.push(s.id);G.part={id:'',at:[]};G.sm=0;if(!s.s){G.cnt++;snd('ok')}hud();
+  const nx=next();if(!nx){luu();G.busy=true;G.hold=G.hs=null;bL.hidden=true;say(s.ok,'ok');$$('.pt').forEach(b=>b.setAttribute('aria-pressed',false));const g0=G;setTimeout(()=>G===g0&&!next()&&hetDoan(),calm?300:1100);return}
+  say(s.ok+(du?' Tổ thợ lắp tiếp phần còn lại theo mẫu của bạn.':'')+' Xem bản vẽ để chọn món kế tiếp.','ok');G.hold=G.hs=null;bL.hidden=true;$$('.pt').forEach(b=>b.setAttribute('aria-pressed',false));luu()}
+/* vặn kích, vặn chống */
+function adj(s){const a=s.adj;let v=a.s;G.busy=true;bL.hidden=true;ui.className='thru';ui.hidden=false;ui.innerHTML=`<div id="adj" role="dialog" aria-label="${a.t}"><b>${a.t}</b><p id="av"></p><div class="g"><i></i></div><div class="row"><button class="btn g" id="a1">${a.a}</button><button class="btn g" id="a2">${a.b}</button><button class="btn" id="a3">Khóa lại</button></div></div>`;
+  const up=()=>{$('#av').textContent=a.u+' '+(v>0?'+':'')+v+' mm. Đưa về 0.';$('#adj .g i').style.left=clamp(50+v*2.4,6,94)+'%'};up();
+  const vv=d=>{v+=d;snd('tap');up()};$('#a1').onclick=()=>vv(v>4?-3:-1);$('#a2').onclick=()=>vv(v<-4?3:1);
+  $('#a3').onclick=()=>{if(Math.abs(v)>a.tol){bad(a.u+' '+Math.abs(v)+' mm mà khóa là lệch luôn sau khi đổ. Vặn tiếp cho bọt nước vào giữa.');return}G.busy=false;ui.hidden=true;ui.innerHTML='';xong(s)};$('#a1').focus({preventScroll:true})}
+$('#bH').onclick=()=>{if(G.busy)return;const nx=next();if(!nx)return;snd('tap');G.hint++;const k=G.lh===nx.id;G.lh=nx.id;say(k?nx.h:'Món cần lắp tiếp: '+V[nx.p].n+'. Bấm Gợi ý lần nữa để biết vị trí.','tip');if(k&&G.hold===nx.p&&nx.s){aim(nx);const f=nx.s.find(q=>!G.part.at.includes(q));if(f){const[h,v]=nx.c&&CAM[nx.c][0]==='E'?[f.x,f.z]:[f.x,f.y];fx.push({h,v,l:1.6,c:'#f7a01c'})}}const b=$(`.pt[data-p="${nx.p}"]`);b&&b.scrollIntoView({inline:'center',block:'nearest',behavior:calm?'auto':'smooth'});hud();luu()};
+
+function hud(){const a=LV[G.lv].g,tot=a.reduce((n,g)=>n+g.b.length,0),d=a.slice(0,G.gi).reduce((n,g)=>n+g.b.length,0)+G.done.length;$('#hT').textContent='Màn '+(G.lv+1)+(innerWidth<480?', ':', công đoạn ')+(G.gi+1)+'/'+a.length+': '+G.g.t;$('#pb i').style.width=100*d/tot+'%';$('#hs').textContent='Sai '+G.miss+(G.hint?' · Gợi ý '+G.hint:'')}
+function luu(){S.run[G.lv]={gi:G.gi,done:G.done.slice(),miss:G.miss,hint:G.hint,cnt:G.cnt};save()}
+function doan(gi,done=[]){const g=LV[G.lv].g[gi];Object.assign(G,{gi,g,done:done.slice(),part:{id:'',at:[]},hold:null,hs:null,busy:false,zoom:true,sy:0,sm:0,lh:'',err:0,pour:0,fin:0,tick:null,tr:shuf([...new Set(g.b.map(s=>s.p)),...g.decoy])});G.cam=CAM[g.b[0].c];wk.t=-900;tray();hud();setV('E',true)}
+function vao(lv,run){G={lv,miss:0,hint:0,cnt:0,touch:matchMedia('(pointer:coarse)').matches,v:'E'};if(run)Object.assign(G,{miss:run.miss,hint:run.hint,cnt:run.cnt});ui.hidden=true;ui.innerHTML='';closeM();$('#hud').hidden=$('#bar').hidden=false;sIcon();doan(run?run.gi:0,run?run.done:[]);mode('ld');size();if(!next()){hetDoan();return}moDoan()}
+function moDoan(){const g=G.g;say('Mở bản vẽ '+g.bv.so+' xem trước, rồi chọn món đầu tiên trong kho.','tip');openM(`<span class="tag">Công đoạn ${G.gi+1}/${LV[G.lv].g.length}</span><h2>${g.t}</h2><p>${g.mo}</p><div class="how"><b>Cách chơi</b><ul><li>Bản vẽ ${g.bv.so} ghi trình tự, cao độ và khoảng cách. Bật qua lại lúc nào cũng được.</li><li>Chọn món trong kho, đưa tới đúng số đo rồi lắp. Trong kho có món không dùng tới.</li><li>Đổi Mặt đứng, Mặt bằng để ngắm sản phẩm từ hai phía.</li></ul></div><div class="row"><button class="btn" id="a">Xem bản vẽ</button><button class="btn g" id="b">Vào lắp luôn</button></div>`,{'#a':()=>{closeM();mode('bv')},'#b':()=>{closeM();mode('ld')}})}
+function hetDoan(){const l=LV[G.lv],end=G.gi===l.g.length-1;G.busy=true;wk.t=-1350;
+  if(G.lv===0&&G.gi===0){say('Đổ bê tông cột từng lớp, đầm kỹ từng lớp.','ok');setV('E',true);G.tick=d=>{G.pour=Math.min(1,G.pour+d/(calm?.1:2.2));if(G.pour>=1){G.tick=null;openM(`<span class="tag">Đổ bê tông xong</span><h2>Tháo cốp pha cột</h2><p>Cốp pha thành, không chịu tải thẳng đứng, chỉ tháo khi bê tông đạt trên 50 N/cm² (TCVN 4453:1995, mục 3.6.2). Tháo sớm hơn là sứt cạnh cột.</p><p>Khi tháo: nới chống xiên, tháo ty, hạ gông từ trên xuống, rồi tách ván.</p><div class="row"><button class="btn" id="a">Sang cốp pha dầm</button></div>`,{'#a':()=>{doan(1);luu();moDoan()}})}};return}
+  if(!end){snd('win');openM(`<span class="tag">Xong ${G.g.bv.so}</span><h2>${G.g.t} đã xong</h2><p>Bạn đã lắp ${G.cnt} món, sai ${G.miss} lần.</p><div class="row"><button class="btn" id="a">Sang công đoạn kế</button><button class="btn g" id="b">Ngắm sản phẩm</button></div>`,{'#a':()=>{doan(G.gi+1);luu();moDoan()},'#b':()=>{closeM();setV('E',true);ngam('Sang công đoạn kế',()=>{doan(G.gi+1);luu();moDoan()})}});return}
+  snd('win');setV('E',true);say('Nghiệm thu đạt. Đổ bê tông dầm sàn, cử người trực cốp pha suốt lúc đổ.','ok');G.tick=d=>{G.fin=Math.min(1,G.fin+d/(calm?.1:2.4));if(G.fin>=1){G.tick=null;ngam('Xem kết quả',ketqua)}}}
+function ngam(t,f){$('#dock').hidden=false;G.busy=true;ui.hidden=false;ui.className='thru';ui.innerHTML=`<div style="margin:0 auto;display:flex"><button class="btn" id="ng">${t}</button></div>`;$('#ng').onclick=()=>{ui.hidden=true;ui.innerHTML='';f()}}
+const sao=n=>`<i>${'★'.repeat(n)}</i>${'★'.repeat(3-n)}`;
+function ketqua(){const i=G.lv,l=LV[i],n=G.miss<=4&&G.hint<=3?3:G.miss<=12&&G.hint<=10?2:1;S.stars[i]=Math.max(S.stars[i],n);S.run[i]=null;save();$('#dock').hidden=true;
+  openM(`<div class="stars" role="img" aria-label="${n} trên 3 sao">${sao(n)}</div><h2 style="margin-top:8px">${l.win}</h2><p>Bạn tự tay làm ${G.cnt} lượt lắp, sai ${G.miss} lần, xem gợi ý ${G.hint} lần.${n<3?' Sai không quá 4 và gợi ý không quá 3 thì được 3 sao.':''}</p><div class="how"><b>Mang ra công trường</b><ul>${l.nho.map(t=>`<li>${t}</li>`).join('')}</ul></div><a class="goi" href="${SITE}goi/${l.goi[0]}/?src=web-game" target="_blank" rel="noopener">Muốn làm đúng việc này ngoài công trường, xem <b>${l.goi[1]}</b></a>${i===1?`<div class="gift"><b>Quà cho thợ lắp giỏi</b><p>Mẫu biên bản nghiệm thu công việc, file Word sửa được. Để lại email hoặc số Zalo là nhận ngay.</p><a class="btn" href="${QUA}" target="_blank" rel="noopener">Nhận quà miễn phí</a></div>`:''}<div class="row">${i===0?'<button class="btn" id="a">Sang màn cốp pha nhôm</button>':''}<a class="btn fb" id="fb" href="${FBS}" target="_blank" rel="noopener">Khoe lên Facebook</a><button class="btn g" id="v">Ngắm lại sản phẩm</button><button class="btn g" id="h">Về trang đầu</button></div><p class="src" id="cp">Kích thước trong game là ví dụ để học. Ra công trường phải theo biện pháp đã được tính toán và phê duyệt.</p>`,
+  {'#a':()=>hoc(1),'#v':()=>{closeM();ngam('Xem kết quả',ketqua)},'#h':home});
+  $('#fb').onclick=()=>{const s=`Mình vừa lắp xong màn “${l.t}” trong game Lắp cốp pha, được ${n}/3 sao. Bạn thử xem: ${GAME}`;try{navigator.clipboard.writeText(s).then(()=>{$('#cp').textContent='Đã chép sẵn lời khoe, dán vào bài đăng Facebook là xong.'},()=>{})}catch(e){}}}
+
+/* ===== Màn phụ ===== */
+function openM(h,acts){modal.innerHTML='<div class="card" role="dialog" aria-modal="true">'+h+'</div>';modal.classList.add('on');modal.scrollTop=0;for(const k in acts){const b=$(k,modal);if(b)b.onclick=()=>{snd('tap');acts[k]()}}$('button',modal)?.focus({preventScroll:true})}
+function closeM(){modal.classList.remove('on');modal.innerHTML=''}
+function sIcon(){$('#bS').innerHTML='<svg viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9z"/>'+(S.mute?'<path d="M17 9l5 6M22 9l-5 6"/>':'<path d="M17 8.5a5 5 0 010 7M19.5 6a9 9 0 010 12"/>')+'</svg>';$('#bS').setAttribute('aria-pressed',!S.mute)}
+$('#bS').onclick=()=>{S.mute=!S.mute;save();sIcon();snd('tap')};
+$('#bP').onclick=pause;
+function pause(){if(!G||modal.classList.contains('on'))return;openM(`<h2>Tạm dừng</h2><p>Phần đã lắp được lưu sau mỗi bước, lần sau vào chơi tiếp.</p><p>Bàn phím: mũi tên dời 50 mm, giữ Shift dời 5 mm, Enter để lắp.</p><div class="row"><button class="btn" id="a">Chơi tiếp</button><button class="btn g" id="b">Xem lại vật tư</button><button class="btn g" id="c">Lắp lại từ đầu</button><button class="btn g" id="d">Về trang đầu</button></div>`,{'#a':closeM,'#b':()=>hoc(G.lv,true),'#c':()=>{const l=G.lv;S.run[l]=null;save();vao(l)},'#d':home})}
+function phu(h){G=null;closeM();$('#hud').hidden=$('#bar').hidden=$('#dock').hidden=$('#sheet').hidden=true;ui.hidden=false;ui.className='';ui.innerHTML=h;ui.scrollTop=0;c.setTransform(1,0,0,1,0,0);c.fillStyle='#cfe3ef';c.fillRect(0,0,cv.width,cv.height);size()}
+function nen(){const g=LV[0].g[2];T=fit(['E',-2300,3700,-420,3600],W,H,0);G={lv:0,gi:2,g,done:g.b.map(s=>s.id),part:{id:'',at:[]},fin:1};bg();scene(c,T,pieces());G=null;c.fillStyle='#e4eff5a8';c.fillRect(0,0,W,H)}
+function home(){phu(`<div id="title"><div><h1>Lắp cốp pha</h1><p class="lead">Đọc bản vẽ, chọn đúng vật tư, lắp từng món đúng chỗ và đúng thứ tự cho tới khi đủ cột, dầm, sàn.</p><p class="src">Trò chơi miễn phí của <a href="${SITE}" target="_blank" rel="noopener">Site Note CC</a>. Chơi thêm: <a href="${SITE}tro-choi/" target="_blank" rel="noopener">Kỹ sư du ký</a>.</p></div><div class="lvs">${LV.map((l,i)=>{const mo=i===0||OPEN||S.stars[0]>0,r=S.run[i];return`<button class="lvb" data-i="${i}" ${mo?'':'disabled'}><canvas data-w="120" data-h="92"></canvas><span><b>Màn ${i+1}: ${l.t}</b><small>${l.sub}</small><small>${!mo?'Lắp xong màn 1 để mở':r?'<em>Đang lắp dở, bấm để tiếp tục</em>':S.stars[i]?`<em>${S.stars[i]}/3 sao</em>`:'3 công đoạn: cột, dầm, sàn'}</small></span></button>`}).join('')}</div></div>`);
+  $$('.lvb').forEach((b,i)=>{iso($('canvas',b),'man'+i);b.onclick=()=>{snd('tap');S.run[i]?vao(i,S.run[i]):hoc(i)}});ui.className='home';nen()}
+/* học vật tư trước khi lắp */
+function hoc(i,lai){const ks=[...(i?[]:['van','cat']),...new Set(LV[i].g.flatMap(g=>g.b.map(s=>s.p)))];let k=0;const run=S.run[i];phu('');const vaoLap=()=>lai?vao(i,run):do_(i,ks);
+  const ve=()=>{const v=V[ks[k]];ui.innerHTML=`<div class="card" style="width:min(820px,100%)"><span class="tag">Vật tư ${k+1}/${ks.length}, màn ${LV[i].t.toLowerCase()}</span><div class="ln"><canvas role="img" aria-label="Hình ${v.n}"></canvas><div><h2>${v.n}</h2><p>${v.q}</p><dl><dt>Dùng để làm gì</dt><dd>${v.f}</dd><dt>Lắp ở đâu</dt><dd>${v.w}</dd></dl></div></div><div class="row"><button class="btn g" id="p" ${k?'':'disabled'}>Món trước</button><button class="btn" id="n">${k<ks.length-1?'Món tiếp':lai?'Quay lại lắp':'Kiểm tra nhanh'}</button><button class="btn g" id="x">${lai?'Quay lại lắp':'Bỏ qua, vào lắp'}</button></div></div>`;iso($('canvas',ui),ks[k]);
+    $('#p').onclick=()=>{snd('tap');k--;ve()};$('#n').onclick=()=>{snd('tap');if(k<ks.length-1){k++;ve()}else vaoLap()};$('#x').onclick=()=>{snd('tap');lai&&run?vao(i,run):vao(i)};$('#n').focus({preventScroll:true})};ve()}
+function do_(i,ks){ks=ks.filter(x=>!V[x].cat);const q=shuf(ks).slice(0,5);let k=0,d=0;const ve=()=>{const v=V[q[k]],o=shuf([q[k],...shuf(ks.filter(x=>x!==q[k]&&V[x].f!==v.f)).slice(0,2)]);ui.innerHTML=`<div class="card"><span class="tag">Gọi tên ${k+1}/5</span><h2>Món nào làm việc này?</h2><p>${v.f}</p><div id="os">${o.map(x=>`<button class="opt" data-x="${x}">${V[x].n}</button>`).join('')}</div><div class="row" id="nx" hidden><button class="btn">${k<4?'Câu tiếp':'Vào lắp'}</button></div></div>`;
+    $$('.opt').forEach(b=>b.onclick=()=>{const r=b.dataset.x===q[k];if(r)d++;snd(r?'ok':'bad');$$('.opt').forEach(z=>{z.disabled=true;if(z.dataset.x===q[k])z.classList.add('y')});if(!r)b.classList.add('n');$('#nx').hidden=false;$('#nx button').focus({preventScroll:true})});
+    $('#nx button').onclick=()=>{k++;k<5?ve():vao(i)}};ve()}
+if(OPEN)window.__cp={khung,get G(){return G},get T(){return T},next,LV,CAM,S,V,iso}; /* chỉ dùng để chơi thử tự động */
+size();home();requestAnimationFrame(loop);
+if(document.fonts)document.fonts.ready.then(()=>{if(G&&!$('#sheet').hidden)sheet()});
+}
+</script>
+</body>
+</html>
