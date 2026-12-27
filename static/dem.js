@@ -24,6 +24,16 @@
     if (kiem || navigator.webdriver || /bot|crawl|spider|headless|lighthouse/i.test(u) || location.hostname !== 'sitenotecc.com') return;
     var url = SHOP + '?dem=1&t=' + encodeURIComponent(location.pathname) + '&n=' + encodeURIComponent(ng) +
       '&ct=' + encodeURIComponent(src || ref) + '&m=' + (moi ? 1 : 0) + '&d=' + (/Mobi|Android/i.test(u) ? 1 : 0);
-    fetch(url, { mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(function () {});
+    // Máy quét link (Facebook, công cụ xem trước) mở trang rồi đi ngay và không chạm gì.
+    // Chỉ đếm khi có người chạm, cuộn, gõ, hoặc trang được nhìn đủ 6 giây.
+    var xong = false, EV = ['pointerdown', 'touchstart', 'scroll', 'keydown'], hen;
+    function gui() {
+      if (xong) return; xong = true; clearTimeout(hen);
+      EV.forEach(function (k) { removeEventListener(k, gui, true); });
+      fetch(url, { mode: 'no-cors', credentials: 'omit', keepalive: true }).catch(function () {});
+    }
+    function cho() { clearTimeout(hen); if (document.visibilityState === 'visible') hen = setTimeout(gui, 6000); }
+    EV.forEach(function (k) { addEventListener(k, gui, { capture: true, passive: true }); });
+    document.addEventListener('visibilitychange', cho); cho();
   } catch (e) {}
 })();

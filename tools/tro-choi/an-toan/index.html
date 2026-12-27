@@ -981,7 +981,7 @@ const SITE='https://sitenotecc.com/';
 /* Địa chỉ đặt game trên web và trang nhận quà có sẵn. Đổi chỗ đặt game thì sửa GAME và các thẻ og ở index.html. */
 const GAME=SITE+'tro-choi/an-toan/',QUA=SITE+'dang-ky/?p=qua&src=web-game-an-toan',FBS='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(GAME);
 /* Bộ đếm lượt xem sẵn có của trang, chỉ nạp khi game chạy trên sitenotecc.com */
-if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=3';s.defer=true;document.head.append(s)}
+if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=4';s.defer=true;document.head.append(s)}
 /* Facebook không cho điền sẵn lời, nên chép lời vào bộ nhớ để người chơi dán */
 function khoe(s){snd('tap');try{navigator.clipboard.writeText(s).then(()=>toast('Đã chép sẵn lời khoe, dán vào bài đăng nhé.','ok',4200),()=>{})}catch(e){}}
 /* Ảnh kết quả 1200x630 để lưu và đăng kèm */

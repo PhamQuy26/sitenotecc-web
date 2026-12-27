@@ -114,7 +114,7 @@ a{color:#17548a}
 const SITE='https://sitenotecc.com/',GAME=SITE+'tro-choi/nha-thuan-huong/',QUA=SITE+'dang-ky/?p=qua&src=web-game-nha-thuan-huong';
 const FBS='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(GAME);
 /* Bộ đếm lượt xem sẵn có của trang, chỉ nạp khi game chạy trên sitenotecc.com */
-if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=3';s.defer=true;document.head.append(s)}
+if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=4';s.defer=true;document.head.append(s)}
 const KEY='sncc-nha-thuan-huong-v1',NL=24;
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
 const cv=$('#cv'),stage=$('#stage'),ui=$('#ui'),modal=$('#modal'),askEl=$('#ask');
