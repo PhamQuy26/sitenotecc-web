@@ -638,6 +638,22 @@ def build_static_pages(P, arts):
 <h2>Cần hỏi thêm</h2><p>Dùng <a href="{SHOP}?p=HOI">hộp hỏi đáp</a>: câu thường gặp có trả lời ngay, câu khác được trả lời qua email trong 24 giờ.</p>
 </section>''')
 
+    # Trang đích cho link ở tiểu sử TikTok, Threads: ba lựa chọn, không menu dài
+    page('/bat-dau/', 'Bắt đầu ở Site Note CC',
+         'Ba thứ miễn phí cho sinh viên xây dựng và kỹ sư mới ra trường: mẫu biên bản nghiệm thu, suất tặng gói học và trò chơi công trường.',
+         f'''<section class="hero"><div class="wrap"><div>
+<p class="kick">Em vừa xem clip công trường của Site Note CC?</p>
+<h1>Bắt đầu từ đây</h1>
+<p class="lead">Site Note CC là sổ ghi chép công trường của những người làm quản lý dự án xây dựng nhiều năm, viết lại cho sinh viên và kỹ sư mới ra trường. Ba thứ dưới đây đều miễn phí.</p>
+<div class="choices">
+<a href="{SHOP}?p=qua&src=bat-dau"><b>Nhận mẫu biên bản nghiệm thu</b><span>File Word điền sẵn ví dụ, gửi qua email</span></a>
+<a href="{SHOP}?p=tang&src=bat-dau"><b>Nhận một gói học tặng</b><span>30 suất cho sinh viên và kỹ sư ra trường dưới 1 năm, đổi lại một nhận xét thật sau 7 ngày</span></a>
+<a href="/tro-choi/tat-ca/"><b>Chơi thử game công trường</b><span>Lắp thép, lắp cốp pha, an toàn. Chơi ngay trên điện thoại</span></a>
+</div></div></div></section>
+<section class="wrap narrow"><h2>Muốn xem thêm</h2>
+<ul class="more"><li><a href="/bai-viet/">Bài viết và video miễn phí trong lộ trình 60 bài</a></li><li><a href="/cong-cu/">Công cụ tính thép, bê tông, gạch, sơn</a></li><li><a href="/goi/">Các gói học, có xem thử ebook</a></li></ul>
+</section>''')
+
     page('/404.html', 'Không tìm thấy trang', 'Trang không tồn tại.',
          '<section class="wrap narrow"><h1>Không tìm thấy trang</h1><p>Trang em tìm không có hoặc đã đổi địa chỉ. Quay lại <a href="/">trang chủ</a>.</p></section>')
 
