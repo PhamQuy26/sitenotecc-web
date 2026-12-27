@@ -658,6 +658,37 @@ def build_static_pages(P, arts):
          '<section class="wrap narrow"><h1>Không tìm thấy trang</h1><p>Trang em tìm không có hoặc đã đổi địa chỉ. Quay lại <a href="/">trang chủ</a>.</p></section>')
 
 
+def build_mau():
+    """Trang mẫu biểu: mỗi file content/mau/<slug>.html = phần thân, đầu file là chú thích title/desc/short/updated."""
+    d = os.path.join(ROOT, 'content', 'mau')
+    items = []
+    for fn in sorted(os.listdir(d)) if os.path.isdir(d) else []:
+        if not fn.endswith('.html'):
+            continue
+        with open(os.path.join(d, fn), encoding='utf-8') as f:
+            raw = f.read()
+        mm = re.match(r'<!--(.*?)-->\s*', raw, re.S)
+        meta = dict(l.split(':', 1) for l in mm.group(1).strip().splitlines())
+        meta = {k.strip(): v.strip() for k, v in meta.items()}
+        s = fn[:-5]
+        items.append((s, meta))
+        body = f'''<article class="wrap narrow post">
+<p class="crumb"><a href="/mau/">Mẫu biểu</a> › {e(meta["short"])}</p>
+<h1>{e(meta["title"])}</h1>
+{raw[mm.end():]}
+{gift_box("mau-" + s, "Nhận file Word của mẫu này, đã điền sẵn ví dụ")}
+</article>'''
+        ld = {'@context': 'https://schema.org', '@type': 'Article', 'headline': meta['title'], 'inLanguage': 'vi',
+              'dateModified': meta['updated'], 'author': {'@type': 'Organization', 'name': 'Site Note CC'},
+              'publisher': {'@type': 'Organization', 'name': 'Site Note CC', 'logo': SITE + '/static/logo-256.png'},
+              'mainEntityOfPage': SITE + f'/mau/{s}/'}
+        page(f'/mau/{s}/', meta['title'], meta['desc'], body, jsonld=ld)
+    if items:
+        cards = ''.join(f'<a class="card art" href="/mau/{s}/"><b>{e(m["short"])}</b><span class="sub">{e(m["desc"])}</span></a>' for s, m in items)
+        page('/mau/', 'Mẫu biểu hồ sơ công trường', 'Mẫu biên bản, nhật ký và phiếu kiểm tra cho kỹ sư hiện trường, đối chiếu theo Nghị định 207/2026/NĐ-CP, có ví dụ điền sẵn.',
+             f'<section class="wrap"><h1>Mẫu biểu hồ sơ công trường</h1><p class="lead">Mỗi mẫu có phần quy định, ví dụ điền sẵn và file để tải.</p><div class="cards two">{cards}</div></section>')
+
+
 def main():
     if os.path.isdir(OUT):
         shutil.rmtree(OUT)
@@ -688,6 +719,7 @@ def main():
     build_goi(P)
     build_tools(P)
     build_games()
+    build_mau()
     build_static_pages(P, arts)
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
