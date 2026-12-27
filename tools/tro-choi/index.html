@@ -194,7 +194,7 @@ const SITE='https://sitenotecc.com/';
 const GAME=SITE+'tro-choi/',QUA=SITE+'dang-ky/?p=qua&src=web-game';
 const FBS='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(GAME);
 /* Bộ đếm lượt xem sẵn có của trang, chỉ nạp khi game chạy trên sitenotecc.com */
-if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=3';s.defer=true;document.head.append(s)}
+if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=4';s.defer=true;document.head.append(s)}
 const KEY='sncc-doi-ky-su-v2',NL=18;
 const $=(q,r=document)=>r.querySelector(q);
 const ui=$('#ui'),cv=$('#cv'),stage=$('#stage'),modal=$('#modal'),toastEl=$('#toast');

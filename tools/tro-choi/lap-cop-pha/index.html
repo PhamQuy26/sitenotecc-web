@@ -140,7 +140,7 @@ a{color:#1b5fa8}
 const SITE='https://sitenotecc.com/',GAME=SITE+'tro-choi/lap-cop-pha/',QUA=SITE+'dang-ky/?p=qua&src=web-game-lap-cop-pha';
 const FBS='https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(GAME);
 /* Bộ đếm lượt xem sẵn có của trang, chỉ nạp khi game chạy trên sitenotecc.com */
-if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=3';s.defer=true;document.head.append(s)}
+if(location.hostname==='sitenotecc.com'){const s=document.createElement('script');s.src='/static/dem.js?v=4';s.defer=true;document.head.append(s)}
 const KEY='sncc-lap-cop-pha-v1',OPEN=/[?&]mo=1/.test(location.search); /* ?mo=1 mở sẵn cả hai màn khi duyệt */
 const $=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
 const clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
