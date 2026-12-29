@@ -1,0 +1,38 @@
+<section class="wrap narrow post">
+<h1>Hỏi chuyện nghề</h1>
+<p class="lead">Em đang đi thực tập, sắp xin việc hay mới ra công trường mà chưa biết hỏi ai? Cứ hỏi ở đây. Người trong nghề đọc và trả lời em qua email mỗi tối, miễn phí.</p>
+<div class="calc" id="hoi">
+<form id="hf" novalidate>
+<label for="nd">Câu hỏi của em</label>
+<textarea id="nd" rows="6" maxlength="1300" required placeholder="Ví dụ: Em năm cuối, sắp thực tập ở công trường nhà cao tầng. Tuần đầu em nên học gì trước?"></textarea>
+<label for="em">Email nhận câu trả lời</label>
+<input id="em" type="email" maxlength="100" autocomplete="email" inputmode="email" required>
+<label class="inl"><input id="dl" type="checkbox"> Cho phép đăng lại câu hỏi để bạn khác cùng đọc (giấu tên và email)</label>
+<p id="loi" role="alert" style="color:#b3261e;margin:.4em 0"></p>
+<button class="btn" id="gui" type="submit">Gửi câu hỏi</button>
+</form>
+<div id="xong" hidden tabindex="-1"><p><b>Đã nhận câu hỏi của em.</b> Câu trả lời sẽ tới email em vừa điền. Nếu không thấy, em xem cả mục thư rác nhé.</p><button class="btn" id="nua" type="button">Hỏi câu khác</button></div>
+</div>
+<h2>Để câu trả lời sát hơn</h2>
+<ul class="check"><li>Nói em đang học năm mấy, hoặc đi làm được bao lâu</li><li>Kể ngắn gọn tình huống đang gặp</li><li>Không ghi tên công ty, dự án hay người cụ thể</li></ul>
+<p class="note">Hỏi về gói học, giá hay đơn hàng thì dùng <a href="@@HOI@@">hộp hỏi đáp của trang đăng ký</a>. Câu trả lời là kinh nghiệm nghề, không thay cho thiết kế, chỉ dẫn kỹ thuật và quyết định của người phụ trách tại công trường của em.</p>
+</section>
+<script>
+(function () {
+  var $ = function (i) { return document.getElementById(i); };
+  $('hf').addEventListener('submit', function (e) {
+    e.preventDefault();
+    var nd = $('nd').value.trim(), em = $('em').value.trim(), b = $('gui');
+    $('loi').textContent = '';
+    if (nd.length < 10) { $('loi').textContent = 'Em viết câu hỏi rõ hơn một chút nhé.'; $('nd').focus(); return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)) { $('loi').textContent = 'Email chưa đúng, em kiểm tra lại nhé.'; $('em').focus(); return; }
+    b.disabled = true; b.textContent = 'Đang gửi…';
+    fetch('@@SHOP@@?api=1', { method: 'POST', credentials: 'omit', body: JSON.stringify({ f: 'guiHoi', a: { nd: nd + ($('dl').checked ? '\n\n(Cho phép đăng lại, giấu tên)' : '\n\n(Không đăng lại)'), email: em, don: 'HOINGHE' } }) })
+      .then(function (r) { return r.json(); }, function () { throw new Error('Mạng chập chờn, em thử lại nhé.'); })
+      .then(function (d) { if (!d.ok) throw new Error(d.e); $('hf').hidden = true; $('xong').hidden = false; $('xong').focus(); })
+      .catch(function (x) { $('loi').textContent = x.message; })
+      .then(function () { b.disabled = false; b.textContent = 'Gửi câu hỏi'; });
+  });
+  $('nua').addEventListener('click', function () { $('nd').value = ''; $('xong').hidden = true; $('hf').hidden = false; $('nd').focus(); });
+})();
+</script>
