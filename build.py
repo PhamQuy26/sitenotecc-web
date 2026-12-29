@@ -58,7 +58,8 @@ def strip_br(s):
 
 # ---------------------------------------------------------------- layout
 NAV = [('/', 'Trang chủ'), ('/bai-viet/', 'Bài viết'), ('/cong-cu/', 'Công cụ tính'),
-       ('/goi/', 'Các gói học'), ('/tro-choi/tat-ca/', 'Trò chơi'), ('/ve-site-note-cc/', 'Về chúng tôi')]
+       ('/goi/', 'Các gói học'), ('/tro-choi/tat-ca/', 'Trò chơi'), ('/hoi-nghe/', 'Tư vấn nghề'),
+       ('/ve-site-note-cc/', 'Về chúng tôi')]
 
 
 def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra_head=''):
@@ -83,7 +84,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=6">
+<link rel="stylesheet" href="/static/style.css?v=7">
 <script src="/static/dem.js?v=4" defer></script>
 {ld}{extra_head}
 </head>
@@ -99,7 +100,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <footer><div class="wrap">
 <div><b>Site Note CC</b><br>Hành trang cho tân kỹ sư xây dựng.<br>Bài học thực tế, ngắn gọn, làm được ngay ở công trường.</div>
 <div><b>Theo dõi</b><br><a href="{FB}" rel="noopener">Facebook</a> · <a href="{YT}" rel="noopener">YouTube</a> · <a href="{TT}" rel="noopener">TikTok</a></div>
-<div><b>Thông tin</b><br><a href="/ve-site-note-cc/">Về Site Note CC</a> · <a href="/chinh-sach/">Chính sách mua và xem</a> · <a href="/hoi-nghe/">Hỏi chuyện nghề</a></div>
+<div><b>Thông tin</b><br><a href="/ve-site-note-cc/">Về Site Note CC</a> · <a href="/chinh-sach/">Chính sách mua và xem</a> · <a href="/hoi-nghe/">Tư vấn nghề</a></div>
 </div><div class="wrap copy">© {NOW.year} Site Note CC</div></footer>
 </body>
 </html>
@@ -572,6 +573,7 @@ def build_static_pages(P, arts):
 <a href="/bai-viet/"><b>Học miễn phí</b><span>Bài viết và video trong lộ trình 60 bài</span></a>
 <a href="/cong-cu/"><b>Công cụ tính</b><span>Thép, bê tông, gạch, sơn, tiến độ</span></a>
 <a href="/goi/"><b>Các gói học</b><span>Xem thử ebook trước khi mua</span></a>
+<a href="/hoi-nghe/"><b>Tư vấn nghề</b><span>Hỏi miễn phí, trả lời qua email mỗi tối</span></a>
 </div></div>
 <img src="/static/logo-256.png" alt="Site Note CC" width="200" height="200" class="hero-logo">
 </div></section>
@@ -649,14 +651,14 @@ def build_static_pages(P, arts):
 <a href="{SHOP}?p=qua&src=bat-dau"><b>Nhận mẫu biên bản nghiệm thu</b><span>File Word điền sẵn ví dụ, gửi qua email</span></a>
 <a href="{SHOP}?p=tang&src=bat-dau"><b>Nhận một gói học tặng</b><span>30 suất cho sinh viên và kỹ sư ra trường dưới 1 năm, đổi lại một nhận xét thật sau 7 ngày</span></a>
 <a href="/tro-choi/tat-ca/"><b>Chơi thử game công trường</b><span>Lắp thép, lắp cốp pha, an toàn. Chơi ngay trên điện thoại</span></a>
-<a href="/hoi-nghe/"><b>Hỏi chuyện nghề</b><span>Thực tập, xin việc, đi công trường. Người trong nghề trả lời qua email mỗi tối</span></a>
+<a href="/hoi-nghe/"><b>Tư vấn nghề</b><span>Thực tập, xin việc, đi công trường. Người trong nghề trả lời qua email mỗi tối</span></a>
 </div></div></div></section>
 <section class="wrap narrow"><h2>Muốn xem thêm</h2>
 <ul class="more"><li><a href="/bai-viet/">Bài viết và video miễn phí trong lộ trình 60 bài</a></li><li><a href="/cong-cu/">Công cụ tính thép, bê tông, gạch, sơn</a></li><li><a href="/goi/">Các gói học, có xem thử ebook</a></li></ul>
 </section>''')
 
     # Hộp câu hỏi nghề miễn phí (anh duyệt 29/12/2026): dùng lại guiHoi của trang bán, cột "Mã đơn" ghi HOINGHE để phân biệt
-    page('/hoi-nghe/', 'Hỏi chuyện nghề xây dựng, miễn phí',
+    page('/hoi-nghe/', 'Tư vấn nghề xây dựng miễn phí',
          'Sinh viên xây dựng và kỹ sư mới ra trường gửi câu hỏi về thực tập, xin việc, đi công trường. Người trong nghề trả lời qua email mỗi tối.',
          open(os.path.join(ROOT, 'tools', 'hoi-nghe.html'), encoding='utf-8').read().replace('@@SHOP@@', MAY_CHU).replace('@@HOI@@', SHOP + '?p=HOI'))
 
