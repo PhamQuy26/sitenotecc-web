@@ -1,5 +1,5 @@
 {
-  "ghi_chu": "Bốn chặng nghề, dùng chung cho trang đầu, /goi/, /dang-ky/ và các bài lộ trình. Gói Cầm tay chỉ việc C<số> tự nằm cùng chặng với gói Lý thuyết G<số>. Mỗi gói Lý thuyết chỉ nằm ở một chặng.",
+  "ghi_chu": "Năm chặng nghề; chặng 1 đến 4 đã có gói (mục chang), chặng 5 (mục sau) mới giới thiệu, chưa có gói. Dùng chung cho trang đầu, /goi/, /dang-ky/ và các bài lộ trình. Gói Cầm tay chỉ việc C<số> tự nằm cùng chặng với gói Lý thuyết G<số>. Mỗi gói Lý thuyết chỉ nằm ở một chặng.",
   "chang": [
     {
       "so": 1, "ten": "Tân kỹ sư", "nam": "khoảng 1,5 năm đầu", "cau": "Làm đúng việc được giao, có người kèm",
@@ -30,6 +30,10 @@
       "nen": ["G42", "G6", "G13", "G14", "G16", "G12"], "them": ["G23", "G34"], "combo": []
     }
   ],
+  "sau": {
+    "so": 5, "ten": "Chỉ huy trưởng và cấp cao hơn", "nam": "từ khoảng năm thứ 7", "cau": "Chịu trách nhiệm cả công trình",
+    "loi": "Chặng này sẽ được giới thiệu sau. Nếu bạn đang nhắm tới vị trí này, hãy học chắc các gói của chặng 4 trước."
+  },
   "moi_chang": ["G25"],
   "combo_cho": {"FULL": "2, 3, 4", "COMBO3": "1", "COMBO10": "2, 3, 4", "COMBO17": "2, 3, 4", "FULL16": "1, 2, 3, 4", "HV": "1, 2", "SOTAY": "1, 2", "STHV": "1, 2", "STXV": "1, 2"}
 }

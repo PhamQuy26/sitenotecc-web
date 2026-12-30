@@ -84,7 +84,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=8">
+<link rel="stylesheet" href="/static/style.css?v=9">
 <script src="/static/dem.js?v=4" defer></script>
 {ld}{extra_head}
 </head>
@@ -267,9 +267,11 @@ def gnum(k):
     return int(k[1:]) if re.match(r'^G\d+$', k) else 99
 
 
-# Bốn chặng nghề (anh chốt 30/12/2026): cả gói Lý thuyết lẫn gói Cầm tay chỉ việc đều chia theo bốn chặng này.
+# Năm chặng nghề (anh chốt 30/12/2026): cả gói Lý thuyết lẫn gói Cầm tay chỉ việc đều chia theo chặng.
+# CHANG là bốn chặng đã có gói. CHANG_SAU là chặng 5, mới giới thiệu, chưa có gói.
 LT = json.load(open(os.path.join(ROOT, 'content', 'lo-trinh.json'), encoding='utf-8'))
 CHANG = LT['chang']
+CHANG_SAU = LT['sau']
 
 
 def la_c(c):
@@ -592,6 +594,7 @@ def build_goi(P):
             '<th class="ct">Lớp 2 · Cầm tay chỉ việc<small>Tự làm được từng bước</small></th></tr></thead><tbody>'
             + ''.join(f'<tr><td><b>{e(ten_chang(x))}</b><small>{x["nam"]}</small></td>'
                       f'<td><a href="#ly-thuyet-{x["so"]}">{len([c for c in x["nen"] + x["them"] if c != "HV"])} gói</a></td><td>{so_ct(x["so"])}</td></tr>' for x in CHANG)
+            + f'<tr><td><b>{e(ten_chang(CHANG_SAU))}</b><small>{CHANG_SAU["nam"]}</small></td><td colspan="2"><span class="cho">Sẽ giới thiệu sau</span></td></tr>'
             + '</tbody></table></div>')
     ly_thuyet = (f'<section class="lop-dau lt" id="ly-thuyet"><p class="lop-so">Lớp 1 · Học trước</p><h2>{e(NHOM["ten_ly_thuyet"])}</h2>'
                  f'<p>{e(NHOM["mo_ta_ly_thuyet"])} Lớp này là nền cho Cầm tay chỉ việc.</p></section>' + khoi(GROUPS, 'ly-thuyet'))
@@ -607,8 +610,8 @@ def build_goi(P):
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{LT["combo_cho"].get(p["code"], "")}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
     body = f'''<section class="wrap">
 <h1>Các gói học</h1>
-<p class="lead">Có hai loại gói. Lý thuyết giúp bạn hiểu việc. Cầm tay chỉ việc giúp bạn tự làm ra được. Cả hai đều chia theo bốn chặng của nghề, nên bạn chỉ cần tìm đúng chặng của mình.</p>
-<p class="note">Chưa rõ mình ở chặng nào? <a href="/">Xem bốn chặng của nghề</a>. Bấm vào từng gói để xem thử 5 trang đầu ebook và danh sách bài.</p>
+<p class="lead">Có hai loại gói. Lý thuyết giúp bạn hiểu việc. Cầm tay chỉ việc giúp bạn tự làm ra được. Cả hai đều chia theo chặng nghề, nên bạn chỉ cần tìm đúng chặng của mình.</p>
+<p class="note">Chưa rõ mình ở chặng nào? <a href="/">Xem năm chặng của nghề</a>. Bấm vào từng gói để xem thử 5 trang đầu ebook và danh sách bài.</p>
 {sections}
 <h2>Combo, Thẻ năm và Hội viên</h2>
 <div class="cuon"><table class="price-table"><thead><tr><th>Sản phẩm</th><th>Chặng</th><th>Giá</th><th>Tình trạng</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -710,7 +713,7 @@ def build_static_pages(P, arts, nghe):
     lessons = [a for a in arts if a['kind'] == 'lesson']
     tct = [a for a in arts if a['kind'] == 'tct']
     latest = sorted(lessons, key=lambda a: a['date'], reverse=True)[:6]
-    bac = ''.join(f'''<a href="#chang-{x["so"]}" data-c="{x["so"]}"><i>{x["so"]}</i><b>{e(x["ten"])}</b><span class="nam">{x["nam"]}</span><span class="cau">{e(x["cau"])}</span></a>''' for x in CHANG)
+    bac = ''.join(f'''<a href="#chang-{x["so"]}" data-c="{x["so"]}"><i>{x["so"]}</i><b>{e(x["ten"])}</b><span class="nam">{x["nam"]}</span><span class="cau">{e(x["cau"])}</span></a>''' for x in CHANG + [CHANG_SAU])
     ct = ''.join(f'''<section class="chang" id="chang-{x["so"]}" tabindex="-1" aria-label="{e(ten_chang(x))}">
 <div class="chang-dau"><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}. Đích: {e(x["dich"][0].lower() + x["dich"][1:])}.</p></div>
 <div class="chang-hai"><div><h3>Việc của bạn</h3><ul>{"".join(f"<li>{e(v)}</li>" for v in x["viec"])}</ul></div>
@@ -719,11 +722,17 @@ def build_static_pages(P, arts, nghe):
 {hai_lop(x, P, "h4")}
 <p class="chang-doc"><a href="{next(m["path"] for m in nghe if m.get("chang") == str(x["so"]))}">Đọc bài: {e(next(m["short"] for m in nghe if m.get("chang") == str(x["so"])))} ›</a></p>
 </section>''' for x in CHANG)
+    x = CHANG_SAU
+    ct += f'''<section class="chang" id="chang-{x["so"]}" tabindex="-1" aria-label="{e(ten_chang(x))}">
+<div class="chang-dau"><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}.</p></div>
+<p>{e(x["loi"])}</p>
+<p><a class="btn" href="#chang-4">Xem chặng 4</a></p>
+</section>'''
     tools = ''.join(f'<a class="card tool" href="/cong-cu/{s}/"><b>{e(t)}</b><span class="sub">{e(d)}</span></a>' for s, t, d, _ in TOOLS)
     body = f'''<section class="hero lo-trinh"><div class="wrap">
-<h1>Nghề kỹ sư xây dựng có 4 chặng. Bạn đang ở chặng nào?</h1>
+<h1>Nghề kỹ sư xây dựng có 5 chặng. Bạn đang ở chặng nào?</h1>
 <p class="lead">Bấm vào chặng của bạn để thấy việc phải làm được và gói cần học.</p>
-<nav class="bac" aria-label="Bốn chặng của nghề">{bac}</nav>
+<nav class="bac" aria-label="Năm chặng của nghề">{bac}</nav>
 </div></section>
 <div class="wrap" id="cac-chang">{ct}
 <p class="note">Số năm là mức thường gặp, mỗi công ty một khác. Hãy chọn theo việc bạn đang làm được. Gói <a href="{goi_path(P["G25"])}">{e(short_name(P["G25"]))}</a> dùng được ở mọi chặng. <a href="/goi/">Xem tất cả các gói ›</a></p></div>
@@ -747,7 +756,7 @@ def build_static_pages(P, arts, nghe):
 (function () {{
   var box = document.getElementById('cac-chang'), ds = [].slice.call(box.querySelectorAll('.chang')), nut = [].slice.call(document.querySelectorAll('.bac a'));
   box.classList.add('mot');
-  function so() {{ var m = /^#chang-([1-4])$/.exec(location.hash); return m ? m[1] : ''; }}
+  function so() {{ var m = /^#chang-([1-5])$/.exec(location.hash); return m ? m[1] : ''; }}
   function mo(n) {{
     ds.forEach(function (d) {{ d.classList.toggle('on', d.id === 'chang-' + n); }});
     nut.forEach(function (a) {{ if (a.dataset.c === n) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }});
@@ -765,7 +774,7 @@ def build_static_pages(P, arts, nghe):
     ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Site Note CC', 'url': SITE,
           'logo': SITE + '/static/logo-256.png', 'sameAs': [FB, YT, TT]}
     page('/', 'Site Note CC – Hành trang cho tân kỹ sư xây dựng',
-         'Bốn chặng của nghề kỹ sư xây dựng, từ tân kỹ sư, giám sát, giám sát chính đến chỉ huy phó: việc phải làm được ở từng chặng và gói học phù hợp.',
+         'Năm chặng của nghề kỹ sư xây dựng, từ tân kỹ sư, giám sát, giám sát chính, chỉ huy phó đến chỉ huy trưởng: việc phải làm được ở từng chặng và gói học phù hợp.',
          body, jsonld=ld)
 
     groups = ''
@@ -776,7 +785,7 @@ def build_static_pages(P, arts, nghe):
          'Bài học miễn phí trong lộ trình “Hành trang cho tân kỹ sư” và Tin công trường: giám sát, bản vẽ, an toàn, cọc, tầng hầm, bê tông, hoàn thiện.',
          f'''<section class="wrap"><h1>Bài viết</h1>
 <p class="lead">Bài về lộ trình nghề và các bài miễn phí trong lộ trình 60 bài “Hành trang cho tân kỹ sư”, bài mới lên đều theo lịch.</p>
-<h2>Lộ trình nghề: bốn chặng</h2><div class="cards">{"".join(the_nghe(m) for m in nghe)}</div>
+<h2>Lộ trình nghề: năm chặng</h2><div class="cards">{"".join(the_nghe(m) for m in nghe)}</div>
 <h2>Lộ trình 60 bài: các bài miễn phí</h2>{groups}
 <h2>Tin công trường</h2><div class="cards">{"".join(article_card(a) for a in tct)}</div>
 <p class="note">42 bài còn lại của lộ trình dành cho Hội viên. <a href="{SHOP}?p=HV">Xem gói Hội viên</a>.</p>
@@ -872,10 +881,11 @@ def build_mau():
 
 
 def lo_trinh_dang_ky(P):
-    """Dữ liệu để tools/dang-ky.html xếp các gói đang bán theo hai lớp và bốn chặng."""
+    """Dữ liệu để tools/dang-ky.html xếp các gói đang bán theo hai lớp và các chặng nghề."""
     mo = datetime.fromisoformat(SAP_MO['mo'])
     return {
         'chang': [{'so': x['so'], 'ten': x['ten'], 'cau': x['cau'], 'nam': x['nam'], 'ma': x['nen'] + x['them'] + x['combo']} for x in CHANG],
+        'sau': {k: CHANG_SAU[k] for k in ('so', 'ten', 'cau', 'nam')},
         'moi': LT['moi_chang'],
         'le': ['SOTAY', 'STHV', 'STXV'],
         'sap': [{'c': c, 't': short_name(p), 'mo': int(p['mo_dt'].timestamp() * 1000), 'n': f'{p["mo_dt"]:%d/%m}'}

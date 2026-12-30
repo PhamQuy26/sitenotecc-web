@@ -133,15 +133,15 @@ footer .copy{display:block;margin-top:16px;color:#8fa3ba}
 @media(max-width:1100px){header.top .wrap{flex-wrap:wrap;gap:6px;padding-top:6px;padding-bottom:6px}header nav{order:3;flex-basis:100%}header.top .btn{margin-left:auto}}
 @media(max-width:640px){header nav{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}header nav a{text-align:center;padding:.3em .2em;font-size:.9rem}}
 @media(max-width:640px){header nav a[href="/"]{display:none}}
-/* ---- bốn chặng, hai lớp ---- */
+/* ---- các chặng nghề, hai lớp ---- */
 :root{--lt:#1b5fa8;--lt-nen:#eef5fc;--ct:#b85c00;--ct-nen:#fff6ea}
 .hero.lo-trinh{padding:26px 0 0}
 .hero.lo-trinh .wrap{display:block}
 .hero.lo-trinh h1{margin:.2em 0 .25em;font-size:2.15rem}
 .hero.lo-trinh .lead{margin:0 0 18px}
-.bac{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-items:end}
+.bac{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:end}
 .bac a{display:flex;flex-direction:column;gap:2px;color:#fff;text-decoration:none;background:#23507f;border-radius:14px 14px 0 0;padding:14px 16px;border-top:4px solid #6f96bf}
-.bac a:nth-child(1){min-height:150px}.bac a:nth-child(2){min-height:176px}.bac a:nth-child(3){min-height:202px}.bac a:nth-child(4){min-height:228px}
+.bac a:nth-child(1){min-height:150px}.bac a:nth-child(2){min-height:174px}.bac a:nth-child(3){min-height:198px}.bac a:nth-child(4){min-height:222px}.bac a:nth-child(5){min-height:246px}
 .bac a:hover{background:#2c5f95}
 .bac a[aria-current]{background:#fff;color:var(--ink);border-color:var(--org)}
 .bac a:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
