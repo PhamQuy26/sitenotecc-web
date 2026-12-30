@@ -5,6 +5,8 @@ GitHub Actions dựng lại mỗi khi có thay đổi và mỗi sáng 07:05 gi�
 
 - `content/lessons/`: 18 bài miễn phí của lộ trình 60 bài (`meta.json`: ngày đăng, mã video YouTube)
 - `content/tct/`: Tin công trường
+- `content/lo-trinh.json`: bốn chặng nghề và gói của từng chặng; dùng chung cho trang đầu, `/goi/`, `/dang-ky/`. Gói mới phải được xếp vào đây
+- `content/nghe/`: các bài về lộ trình nghề (`{{chang}}` là khung gói của chặng)
 - `content/products.json`: tên, giá, ngày mở bán, danh sách bài từng gói (chép từ trang bán Apps Script)
 - `tools/`: biểu mẫu 5 công cụ tính; `static/tools.js`: phần tính
 - `static/xem-thu/`: 5 trang đầu ebook từng gói
