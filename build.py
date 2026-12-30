@@ -57,7 +57,7 @@ def strip_br(s):
 
 
 # ---------------------------------------------------------------- layout
-NAV = [('/', 'Trang chủ'), ('/bai-viet/', 'Bài viết'), ('/cong-cu/', 'Công cụ tính'),
+NAV = [('/', 'Trang chủ'), ('/bai-viet/', 'Bài viết'), ('/video/', 'Video'), ('/cong-cu/', 'Công cụ tính'),
        ('/goi/', 'Các gói học'), ('/tro-choi/tat-ca/', 'Trò chơi'), ('/hoi-nghe/', 'Tư vấn nghề'),
        ('/ve-site-note-cc/', 'Về chúng tôi')]
 
@@ -84,7 +84,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=9">
+<link rel="stylesheet" href="/static/style.css?v=11">
 <script src="/static/dem.js?v=4" defer></script>
 {ld}{extra_head}
 </head>
@@ -116,6 +116,68 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 
 
 SITEMAP = []
+
+
+# ---------------------------------------------------------------- ảnh công trường, clip
+# Ảnh của anh Quý, đã che tên công ty và mặt người. Mỗi ảnh có bản lớn <tên>.jpg và bản nhỏ 3:2 <tên>-nho.jpg trong static/anh.
+ANH = json.load(open(os.path.join(ROOT, 'content', 'anh.json'), encoding='utf-8'))
+
+
+def anh(ten, chu='', dau=False):
+    a = ANH['anh'][ten]
+    w, h = a['kt']
+    return (f'<figure class="anh{" dau" if dau else ""}"><img src="/static/anh/{ten}.jpg" alt="{e(a["alt"])}" width="{w}" height="{h}"'
+            f'{"" if dau else " loading=lazy"}>{f"<figcaption>{e(chu)}</figcaption>" if chu else ""}</figure>')
+
+
+def anh_nho(ten):
+    return f'<img class="hinh" src="/static/anh/{ten}-nho.jpg" alt="" width="640" height="427" loading="lazy">'
+
+
+def chen_anh(than):
+    """{{anh:tên|chú thích}} trong bài viết tay."""
+    return re.sub(r'\{\{anh:([^|}]+)\|([^}]*)\}\}', lambda m: anh(m[1], m[2]), than)
+
+
+# Clip đã đăng trên kênh. "mo" là giờ công khai; clip chưa tới giờ thì chưa hiện, bản dựng mỗi sáng tự thêm.
+# "clip" là đoạn 6 giây không tiếng trong static/clip/lap. "xem" là số lượt đo được cộng TikTok và YouTube, làm tròn xuống.
+VIDEO = json.load(open(os.path.join(ROOT, 'content', 'video.json'), encoding='utf-8'))
+for _v in VIDEO:
+    _v['luc'] = datetime.fromisoformat(_v['mo']).replace(tzinfo=VN)
+VIDEO.sort(key=lambda v: v['luc'], reverse=True)
+DA_DANG = [v for v in VIDEO if v['luc'] <= NOW or PREVIEW]
+XEM_NHIEU = sorted((v for v in DA_DANG if v.get('xem')), key=lambda v: -v['xem'])
+VIDEO_JS = '<script src="/static/video.js?v=1" defer></script>'
+
+
+def o_clip(v):
+    xem = f'<span class="xem">Hơn {v["xem"]:,} lượt xem</span>'.replace(',', '.') if v.get('xem') else f'<span class="ngay">{dmy(v["luc"])}</span>'
+    return (f'<a class="o-clip" href="https://www.youtube.com/shorts/{e(v["id"])}" data-yt="{e(v["id"])}" rel="noopener">'
+            f'<span class="khung"><video muted loop playsinline preload="none" poster="/static/clip/lap/{v["clip"]}.jpg" src="/static/clip/lap/{v["clip"]}.mp4" tabindex="-1" aria-hidden="true"></video></span>'
+            f'<b>{e(v["ten"])}</b>{xem}</a>')
+
+
+def nhom_clip(nhom):
+    ds = [v for v in DA_DANG if v['nhom'] == nhom and v not in XEM_NHIEU]
+    sap = [v for v in VIDEO if v['nhom'] == nhom and v not in DA_DANG]
+    toi = f'<p class="sap">Clip tiếp theo: <b>{e(sap[-1]["ten"])}</b>, lên lúc {sap[-1]["luc"]:%H:%M} ngày {dmy(sap[-1]["luc"])}</p>' if sap else ''
+    return (f'<div class="day-clip">{"".join(o_clip(v) for v in ds)}</div>' if ds else '') + toi
+
+
+def build_video(arts):
+    tct = [a for a in arts if a['kind'] == 'tct']
+    page('/video/', 'Video công trường: clip thật, tin nóng, thực hành',
+         'Clip ngắn từ công trường thật, chuyện nóng trong nghề xây dựng và demo cầm tay chỉ việc của Site Note CC.',
+         f'''<section class="wrap"><h1>Video</h1>
+<p class="lead">Bấm vào clip để xem trọn, có tiếng.</p>
+<h2>Được xem nhiều nhất</h2><div class="day-clip lon">{"".join(o_clip(v) for v in XEM_NHIEU)}</div>
+<h2>Tin nóng trong nghề</h2>{nhom_clip("nong")}
+<h2>Từ công trường thật</h2>{nhom_clip("that")}
+<h2>Demo Cầm tay chỉ việc</h2><p>Mỗi clip làm một việc cụ thể trên Excel hoặc Microsoft Project. <a href="{CAM_TAY_URL}">Xem các gói Cầm tay chỉ việc ›</a></p>{nhom_clip("cam-tay")}
+<h2>Tin công trường</h2><p>Tập mới lúc 19:00 thứ Hai, thứ Tư, thứ Sáu, Chủ nhật trên <a href="{YT}" rel="noopener">kênh YouTube</a>. Bản đọc của các tập đầu:</p>
+<div class="cards">{"".join(article_card(a) for a in tct)}</div>
+<div class="kenh"><b>Theo dõi để không lỡ clip mới</b><a class="btn sm" href="{YT}" rel="noopener">YouTube</a><a class="btn sm" href="{TT}" rel="noopener">TikTok</a><a class="btn sm" href="{FB}" rel="noopener">Facebook</a></div>
+{gift_box("video")}</section>{VIDEO_JS}''')
 
 
 def gift_box(src, title='Nhận miễn phí: mẫu Biên bản nghiệm thu công việc (Word)'):
@@ -401,7 +463,7 @@ def bai_nghe():
 
 
 def the_nghe(m):
-    return (f'<a class="card art" href="{m["path"]}"><span class="kick">{e(m["kick"])}</span><b>{e(m["short"])}</b>'
+    return (f'<a class="card art" href="{m["path"]}">{anh_nho(m["anh"])}<span class="kick">{e(m["kick"])}</span><b>{e(m["short"])}</b>'
             f'<span class="sub">{e(m["desc"])}</span></a>')
 
 
@@ -409,7 +471,7 @@ def build_nghe(P):
     ds = bai_nghe()
     for m in ds:
         x = next((c for c in CHANG if str(c['so']) == m.get('chang')), None)
-        than = m['than'].replace('{{cac-chang}}', '<div class="cards two">' + ''.join(the_nghe(o) for o in ds if o is not m) + '</div>')
+        than = chen_anh(m['than']).replace('{{cac-chang}}', '<div class="cards two">' + ''.join(the_nghe(o) for o in ds if o is not m) + '</div>')
         if x:
             than = than.replace('{{chang}}', hai_lop(x, P))
         khac = ''.join(f'<li><a href="{o["path"]}">{e(o["title"])}</a></li>' for o in ds if o is not m)
@@ -418,6 +480,7 @@ def build_nghe(P):
 <p class="crumb"><a href="/bai-viet/">Bài viết</a> › Lộ trình nghề</p>
 <h1>{e(m["title"])}</h1>
 <p class="meta"><time datetime="{m["date"]}">{dmy(d)}</time> · {e(m["kick"])}</p>
+{anh(m["anh"], dau=True)}
 {than}
 <p><a class="btn" href="/{"#chang-" + m["chang"] if x else ""}">{"Xem chặng này trên lộ trình" if x else "Chọn chặng của bạn"}</a></p>
 {gift_box("lo-trinh-" + (m.get("chang") or "0"))}
@@ -425,7 +488,7 @@ def build_nghe(P):
 </article>''', jsonld={'@context': 'https://schema.org', '@type': 'Article', 'headline': m['title'], 'inLanguage': 'vi',
              'datePublished': m['date'], 'author': {'@type': 'Organization', 'name': 'Site Note CC'},
              'publisher': {'@type': 'Organization', 'name': 'Site Note CC', 'logo': SITE + '/static/logo-256.png'},
-             'mainEntityOfPage': SITE + m['path']})
+             'mainEntityOfPage': SITE + m['path']}, og_img=f'/static/anh/{m["anh"]}.jpg')
     return ds
 
 
@@ -469,6 +532,12 @@ def related_goi(text, P):
 
 def article_page(a, P, arts):
     body_html, toc = render_blocks(a['blocks'])
+    ten, chu = ANH['bai'].get(a['code'], (None, ''))
+    hinh = anh(ten, chu, dau=a['kind'] == 'tct') if ten else ''
+    if ten and a['kind'] == 'lesson':  # đầu bài đã có video, ảnh nằm trước mục thứ hai để cắt đoạn chữ dài
+        cho = [m.start() for m in re.finditer('<h2 ', body_html)]
+        i = cho[1] if len(cho) > 1 else len(body_html)
+        body_html, hinh = body_html[:i] + hinh + '\n' + body_html[i:], ''
     m = a['meta']
     intro = ''
     video = ''
@@ -493,7 +562,7 @@ def article_page(a, P, arts):
 <p class="crumb"><a href="/bai-viet/">Bài viết</a> › {e(a["hp"])}</p>
 <h1>{e(a["title"])}</h1>
 <p class="meta">{when}{"Bài miễn phí trong lộ trình 60 bài “Hành trang cho tân kỹ sư”" if a["kind"] == "lesson" else "Tin công trường"}</p>
-{intro}
+{intro}{hinh}
 {video}
 {toc_html}
 {body_html}
@@ -509,12 +578,12 @@ def article_page(a, P, arts):
           'author': {'@type': 'Organization', 'name': 'Site Note CC'}, 'mainEntityOfPage': SITE + a['path']}
     if a['date']:
         ld['datePublished'] = a['date'].isoformat()
-    page(a['path'], a['title'], desc[:160], body, jsonld=ld)
+    page(a['path'], a['title'], desc[:160], body, jsonld=ld, og_img=f'/static/anh/{ten}.jpg' if ten else '/static/og.png')
 
 
 def article_card(a):
     when = dmy(a['date']) if a['date'] else 'Tin công trường'
-    return (f'<a class="card art" href="{a["path"]}"><span class="kick">{e(a["hp"])}</span>'
+    return (f'<a class="card art" href="{a["path"]}">{anh_nho(ANH["bai"][a["code"]][0]) if a["code"] in ANH["bai"] else ""}<span class="kick">{e(a["hp"])}</span>'
             f'<b>{e(a["title"])}</b>{"" if a["sub"].lower() in a["title"].lower() else "<span class=sub>" + e(a["sub"]) + "</span>"}<span class="when">{when}</span></a>')
 
 
@@ -709,13 +778,18 @@ def build_tools(P):
         page(f'/cong-cu/{s}/', t, d, body, extra_head='<script src="/static/tools.js?v=1" defer></script>')
 
 
+def anh_chang(x):
+    a = ANH['chang'][str(x['so'])]
+    return f'<img src="/static/anh/{a}.jpg" alt="{e(ANH["anh"][a]["alt"])}" width="{ANH["anh"][a]["kt"][0]}" height="{ANH["anh"][a]["kt"][1]}"{"" if x["so"] == 1 else " loading=lazy"}>'
+
+
 def build_static_pages(P, arts, nghe):
     lessons = [a for a in arts if a['kind'] == 'lesson']
     tct = [a for a in arts if a['kind'] == 'tct']
     latest = sorted(lessons, key=lambda a: a['date'], reverse=True)[:6]
     bac = ''.join(f'''<a href="#chang-{x["so"]}" data-c="{x["so"]}"><i>{x["so"]}</i><b>{e(x["ten"])}</b><span class="nam">{x["nam"]}</span><span class="cau">{e(x["cau"])}</span></a>''' for x in CHANG + [CHANG_SAU])
     ct = ''.join(f'''<section class="chang" id="chang-{x["so"]}" tabindex="-1" aria-label="{e(ten_chang(x))}">
-<div class="chang-dau"><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}. Đích: {e(x["dich"][0].lower() + x["dich"][1:])}.</p></div>
+<div class="chang-dau"><div><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}. Đích: {e(x["dich"][0].lower() + x["dich"][1:])}.</p></div>{anh_chang(x)}</div>
 <div class="chang-hai"><div><h3>Việc của bạn</h3><ul>{"".join(f"<li>{e(v)}</li>" for v in x["viec"])}</ul></div>
 <div><h3>Làm được thế này là sang chặng sau</h3><ul class="check">{"".join(f"<li>{e(v)}</li>" for v in x["dat"])}</ul></div></div>
 <h3 class="can-hoc">Gói cần học ở chặng {x["so"]}</h3>
@@ -724,10 +798,10 @@ def build_static_pages(P, arts, nghe):
 </section>''' for x in CHANG)
     x = CHANG_SAU
     ct += f'''<section class="chang" id="chang-{x["so"]}" tabindex="-1" aria-label="{e(ten_chang(x))}">
-<div class="chang-dau"><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}.</p></div>
-<p>{e(x["loi"])}</p>
+<div class="chang-dau"><div><h2>{e(ten_chang(x))}</h2><p>{e(x["cau"])}.</p><p>{e(x["loi"])}</p></div>{anh_chang(x)}</div>
 <p><a class="btn" href="#chang-4">Xem chặng 4</a></p>
 </section>'''
+    clip_dau = (XEM_NHIEU + [v for v in DA_DANG if v not in XEM_NHIEU])[:6]
     tools = ''.join(f'<a class="card tool" href="/cong-cu/{s}/"><b>{e(t)}</b><span class="sub">{e(d)}</span></a>' for s, t, d, _ in TOOLS)
     body = f'''<section class="hero lo-trinh"><div class="wrap">
 <h1>Nghề kỹ sư xây dựng có 5 chặng. Bạn đang ở chặng nào?</h1>
@@ -736,7 +810,9 @@ def build_static_pages(P, arts, nghe):
 </div></section>
 <div class="wrap" id="cac-chang">{ct}
 <p class="note">Số năm là mức thường gặp, mỗi công ty một khác. Hãy chọn theo việc bạn đang làm được. Gói <a href="{goi_path(P["G25"])}">{e(short_name(P["G25"]))}</a> dùng được ở mọi chặng. <a href="/goi/">Xem tất cả các gói ›</a></p></div>
-<section class="wrap"><h2>Hiểu kỹ hơn về lộ trình nghề</h2><div class="cards">{"".join(the_nghe(m) for m in nghe)}</div></section>
+<section class="wrap"><h2>Clip công trường</h2><div class="day-clip">{"".join(o_clip(v) for v in clip_dau)}</div>
+<p><a href="/video/">Xem tất cả video ›</a></p></section>
+<section class="wrap"><h2>Hiểu kỹ hơn về lộ trình nghề</h2><div class="cards nam-bai">{"".join(the_nghe(m) for m in nghe)}</div></section>
 <section class="wrap"><h2>Bắt đầu miễn phí</h2><div class="cards">
 <a class="card" href="/bai-viet/"><b>Bài viết và video</b><span class="sub">Các bài miễn phí trong lộ trình 60 bài</span></a>
 <a class="card" href="/cong-cu/"><b>Công cụ tính</b><span class="sub">Thép, bê tông, gạch, sơn, tiến độ</span></a>
@@ -770,7 +846,7 @@ def build_static_pages(P, arts, nghe):
   addEventListener('hashchange', function () {{ if (so()) mo(so()); }});
   mo(so() || '1');
 }})();
-</script>'''
+</script>{VIDEO_JS}'''
     ld = {'@context': 'https://schema.org', '@type': 'Organization', 'name': 'Site Note CC', 'url': SITE,
           'logo': SITE + '/static/logo-256.png', 'sameAs': [FB, YT, TT]}
     page('/', 'Site Note CC – Hành trang cho tân kỹ sư xây dựng',
@@ -785,7 +861,7 @@ def build_static_pages(P, arts, nghe):
          'Bài học miễn phí trong lộ trình “Hành trang cho tân kỹ sư” và Tin công trường: giám sát, bản vẽ, an toàn, cọc, tầng hầm, bê tông, hoàn thiện.',
          f'''<section class="wrap"><h1>Bài viết</h1>
 <p class="lead">Bài về lộ trình nghề và các bài miễn phí trong lộ trình 60 bài “Hành trang cho tân kỹ sư”, bài mới lên đều theo lịch.</p>
-<h2>Lộ trình nghề: năm chặng</h2><div class="cards">{"".join(the_nghe(m) for m in nghe)}</div>
+<h2>Lộ trình nghề: năm chặng</h2><div class="cards nam-bai">{"".join(the_nghe(m) for m in nghe)}</div>
 <h2>Lộ trình 60 bài: các bài miễn phí</h2>{groups}
 <h2>Tin công trường</h2><div class="cards">{"".join(article_card(a) for a in tct)}</div>
 <p class="note">42 bài còn lại của lộ trình dành cho Hội viên. <a href="{SHOP}?p=HV">Xem gói Hội viên</a>.</p>
@@ -796,6 +872,7 @@ def build_static_pages(P, arts, nghe):
          f'''<section class="wrap narrow post">
 <h1>Về Site Note CC</h1>
 <p class="lead">“Site note” là cuốn sổ ghi chép ở công trường. Site Note CC gom những ghi chép đó thành bài học ngắn cho người mới vào nghề.</p>
+{anh("di-kiem", dau=True)}
 <h2>Chúng tôi là ai</h2>
 <p>Site Note CC do một nhóm quản lý dự án xây dựng dân dụng và công nghiệp biên soạn. Chúng tôi có hàng chục năm kinh nghiệm và đang làm việc tại những doanh nghiệp xây dựng thuộc nhóm đầu của Việt Nam, đi qua nhà cao tầng, tầng hầm sâu và nhà máy công nghiệp quy mô lớn.</p>
 <p>Nội dung lấy từ việc thật: biện pháp thi công, hồ sơ nghiệm thu, cách tính khối lượng, cách chạy tiến độ, những lỗi hay gặp và cách tránh. Đó là những điều chúng tôi ước mình được ai đó chỉ cho từ năm đầu đi làm.</p>
@@ -927,6 +1004,7 @@ def main():
     build_tools(P)
     build_games()
     build_mau()
+    build_video(arts)
     build_static_pages(P, arts, build_nghe(P))
     with open(os.path.join(OUT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
