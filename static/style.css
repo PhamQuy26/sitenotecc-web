@@ -197,4 +197,4 @@ h3[id^=ly-thuyet],h3[id^=cam-tay]{font-size:1.3rem;color:var(--navy);scroll-marg
 .chang-hai{grid-template-columns:1fr}
 .lop{padding:12px 12px 14px}.goi-ds li{padding:9px 10px;gap:8px}}
 .post .hai-lop{grid-template-columns:minmax(0,1fr)}
-@media(max-width:1100px){.chang{scroll-margin-top:112px}.lop-dau,h3[id^=ly-thuyet],h3[id^=cam-tay]{scroll-margin-top:130px}}
+@media(max-width:1100px){.chang{scroll-margin-top:126px}.lop-dau,h3[id^=ly-thuyet],h3[id^=cam-tay]{scroll-margin-top:130px}}
