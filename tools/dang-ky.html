@@ -41,6 +41,77 @@ a{color:#f5c400}[hidden]{display:none}
     } } };
   }
   cau();
+  // Xếp các gói đang bán theo hai lớp (Lý thuyết, Cầm tay chỉ việc) và các chặng nghề. Chỉ đổi thứ tự thẻ có sẵn
+  // trong #grid, không đổi giá hay cách mua. Có gì lạ thì để nguyên danh sách của máy chủ.
+  function xep(D) {
+    try {
+      var g = document.getElementById('grid'); if (!g) return;
+      var the = {}, thu = [], nay = Date.now();
+      [].forEach.call(g.querySelectorAll('.pk'), function (k) { the[k.dataset.c] = k; thu.push(k.dataset.c); });
+      if (!thu.length) return;
+      var laC = function (c) { return /^C(\d|XV)/.test(c); }, nen = function (c) { return c === 'CXV' ? 'XV' : 'G' + c.slice(1); };
+      var sap = function (ma) { return D.sap.filter(function (s) { return ma.indexOf(s.c) >= 0 && !the[s.c] && s.mo > nay; }).sort(function (a, b) { return a.mo - b.mo; }); };
+      var vnd = function (x) { return x.toLocaleString('vi-VN') + 'đ'; };
+      var ra = document.createDocumentFragment(), xong = {};
+      function o(lop, html, ch) { var d = document.createElement('div'); d.className = 'nhom ' + lop; d.innerHTML = html; if (ch !== undefined) d.dataset.ch = ch; ra.appendChild(d); return d; }
+      function them(c, ch) { if (!the[c] || xong[c]) return 0; xong[c] = 1; the[c].dataset.ch = ch; ra.appendChild(the[c]); return 1; }
+      var ngay = function (ds) { return ds.map(function (s) { return s.t + ' (' + s.n + ')'; }).join(', '); };
+      var dong = function (s) {
+        if (!s.length) return '';
+        return s.length < 4 ? '<p class="sn-sap">Sắp mở: ' + ngay(s) + '.</p>'
+          : '<details class="sn-sap"><summary>Sắp mở ' + s.length + ' gói, từ ' + s[0].n + '</summary><ul>' + s.map(function (g) { return '<li>' + g.t + ' (' + g.n + ')</li>'; }).join('') + '</ul></details>';
+      };
+      var css = document.createElement('style');
+      css.textContent = '.sn-lop{border-radius:12px;padding:14px 16px;margin-top:22px!important;color:#16202f}.sn-lop b{font-size:14px}.sn-lop h3{font-size:25px!important}.sn-lop p{color:#3d4a5a!important}' +
+        '.sn-lt{background:#e3effb;border-left:8px solid #1b5fa8}.sn-lt b{color:#1b5fa8}.sn-ct{background:#fff0dc;border-left:8px solid #f28c28}.sn-ct b{color:#a34f00}.sn-kh{background:#eef1f5;border-left:8px solid #566175}' +
+        '.sn-sap{font-size:14px!important;color:var(--mut)}.sn-sap summary{cursor:pointer;padding:6px 0;color:var(--ink)}.sn-sap ul{margin:0;padding-left:20px}.sn-loc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}.sn-loc button{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:22px;padding:0 16px;min-height:44px;font:600 15px/1.2 "Be Vietnam Pro",system-ui,sans-serif;cursor:pointer}' +
+        '.sn-loc button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--or)}.sn-loc button:focus-visible{outline:3px solid var(--y);outline-offset:2px}.sn-an{display:none!important}.sn-cho{border:2px dashed var(--line);border-radius:14px;padding:16px}.sn-cho h3{margin:0 0 6px;font-size:17px;line-height:1.3}.sn-cho p{margin:4px 0 0;font-size:14px;color:var(--mut)}@media(max-width:600px){.sn-loc{display:grid;grid-template-columns:1fr 1fr}.sn-loc button{padding:6px 8px;font-size:14px}.sn-loc button:first-child,.sn-loc button:last-child{grid-column:1/-1}}';
+      document.head.appendChild(css);
+      var cho = function (t, ch) { var d = document.createElement('div'); d.className = 'sn-cho'; d.dataset.ch = ch; d.innerHTML = '<h3>' + t.t + '</h3><div class="pr" style="font-weight:800;color:var(--or);font-size:20px">' + vnd(t.g) + ' <s style="color:var(--mut);font-size:14px;font-weight:400">' + vnd(t.cu) + '</s></div><p>' + t.v + ' video thực hành, kèm trọn gói Lý thuyết cùng chủ đề. ' + (t.mo > nay ? 'Mở ngày ' + t.n + '.' : 'Sắp mở.') + '</p>'; ra.appendChild(d); };
+
+      // Chặng 5 mới giới thiệu, chưa có gói
+      function sau() { o('', '<h3>Chặng ' + D.sau.so + ' · ' + D.sau.ten + '</h3><p>' + D.sau.cau + ' (' + D.sau.nam + '). Sẽ giới thiệu sau.</p>', D.sau.so); }
+      o('sn-lop sn-lt', '<b>Lớp 1 · Học trước</b><h3>Lý thuyết</h3><p>Hiểu việc: nguyên tắc, cách tính, sơ đồ và ví dụ. Đây là nền cho lớp Cầm tay chỉ việc.</p>');
+      D.chang.forEach(function (x) {
+        var s = sap(x.ma);
+        o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3><p>' + x.cau + ' (' + x.nam + ').</p>' + dong(s), x.so);
+        x.ma.forEach(function (c) { them(c, x.so); });
+      });
+      sau();
+      var m = sap(D.moi);
+      if (m.length || D.moi.some(function (c) { return the[c]; })) {
+        o('', '<h3>Dùng ở mọi chặng</h3>' + dong(m), 0);
+        D.moi.forEach(function (c) { them(c, 0); });
+      }
+      var c = thu.filter(laC), tay = c.length ? [] : D.tay;
+      if (c.length || tay.length) {
+        o('sn-lop sn-ct', '<b>Lớp 2 · Học tiếp</b><h3>Cầm tay chỉ việc</h3><p>Tự làm được: mở máy, làm theo từng bước trên một công việc cụ thể. Mỗi gói kèm trọn gói Lý thuyết cùng chủ đề.</p>');
+        D.chang.forEach(function (x) {
+          var a = c.filter(function (k) { return x.ma.indexOf(nen(k)) >= 0; }), b = tay.filter(function (t) { return x.ma.indexOf(nen(t.c)) >= 0; });
+          o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3>' + (a.length || b.length ? '' : '<p>Đang biên soạn. Bạn học lớp Lý thuyết của chặng này trước để có nền.</p>'), x.so);
+          a.forEach(function (k) { them(k, x.so); }); b.forEach(function (t) { cho(t, x.so); });
+        });
+        sau();
+      }
+      var con = thu.filter(function (k) { return !xong[k]; });
+      if (con.length) { o('sn-lop sn-kh', '<h3>Combo, Thẻ năm và Sổ tay</h3><p>Mua nhiều gói một lần, dùng cho nhiều chặng.</p>'); con.forEach(function (k) { them(k, 'x'); }); }
+      g.textContent = ''; g.appendChild(ra);
+
+      var loc = document.createElement('div'); loc.className = 'sn-loc'; loc.setAttribute('role', 'group'); loc.setAttribute('aria-label', 'Lọc theo chặng nghề');
+      function chon(n) {
+        [].forEach.call(loc.children, function (b) { b.setAttribute('aria-pressed', String(b.dataset.n === n)); });
+        [].forEach.call(g.children, function (d) { d.classList.toggle('sn-an', !!n && d.dataset.ch !== undefined && d.dataset.ch !== n && d.dataset.ch !== '0'); });
+      }
+      [['', 'Tất cả']].concat(D.chang.concat([D.sau]).map(function (x) { return [String(x.so), 'Chặng ' + x.so + ' · ' + x.ten]; })).forEach(function (n) {
+        var b = document.createElement('button'); b.type = 'button'; b.dataset.n = n[0]; b.textContent = n[1]; b.addEventListener('click', function () { chon(n[0]); }); loc.appendChild(b);
+      });
+      g.parentNode.insertBefore(loc, g);
+      var n = new URLSearchParams(location.search).get('chang'); chon(/^[1-5]$/.test(n || '') ? n : '');
+      var form = document.getElementById('p-form'); if (form && g.querySelector('.pk.sel')) form.scrollIntoView({ block: 'center' });
+      var h = g.parentNode.querySelector('.sub'); if (h) h.textContent = 'Chọn chặng nghề của bạn, học Lý thuyết trước rồi tới Cầm tay chỉ việc. Bấm vào một gói để chọn.';
+    } catch (e) {}
+  }
+  var LOTRINH = @@LOTRINH@@;
   var q = {}, u = new URLSearchParams(location.search);
   u.forEach(function (v, k) { q[k] = v; });
   try { if (!q.ng && !q.src) q.ng = sessionStorage.getItem('ng') || ''; } catch (e) {}
@@ -51,6 +122,8 @@ a{color:#f5c400}[hidden]{display:none}
     goiSN('trang', q).then(function (r) {
       var dau = '<meta name="viewport" content="width=device-width, initial-scale=1"><link rel="icon" href="/static/favicon.png"><script>(' + cau + ')()</scr' + 'ipt>';
       var h = r.html.replace(/<head>/i, function (m) { return m + dau; });
+      var cuoi = h.toLowerCase().lastIndexOf('</body>'), sau = '<script>(' + xep + ')(' + JSON.stringify(LOTRINH).replace(/</g, '\\u003c') + ')</scr' + 'ipt>';
+      h = cuoi < 0 ? h + sau : h.slice(0, cuoi) + sau + h.slice(cuoi);
       document.open(); document.write(h); document.close();
       if (r.title) document.title = r.title;
     }).catch(function () { document.getElementById('cho').hidden = true; document.getElementById('loi').hidden = false; });
