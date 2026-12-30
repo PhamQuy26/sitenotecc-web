@@ -21,13 +21,6 @@
     1100
    ]
   },
-  "to-thep": {
-   "alt": "Tổ thép rải và buộc thép sàn, bó thép đặt trên giá",
-   "kt": [
-    1400,
-    933
-   ]
-  },
   "mong-tron": {
    "alt": "Thép lớp dưới của một móng tròn xếp tỏa ra từ lồng bu lông neo, kê trên con kê bê tông",
    "kt": [
@@ -35,32 +28,11 @@
     699
    ]
   },
-  "mong-tron-xong": {
-   "alt": "Toàn cảnh một móng tròn đã xong cốt thép và cốp pha, cần bơm đang chờ",
-   "kt": [
-    1400,
-    914
-   ]
-  },
   "do-dem": {
    "alt": "Đổ bê tông một móng khối lớn ban đêm với hai cần bơm",
    "kt": [
     1400,
     882
-   ]
-  },
-  "cau-ong-tru": {
-   "alt": "Một đốt trụ thép được cẩu dựng đứng trước nền mây",
-   "kt": [
-    956,
-    721
-   ]
-  },
-  "cau-dem": {
-   "alt": "Cẩu lắp cánh tua bin gió trong đêm",
-   "kt": [
-    720,
-    681
    ]
   },
   "kiem-thep-mong": {
@@ -77,34 +49,6 @@
     945
    ]
   },
-  "dao-ham": {
-   "alt": "Máy đào làm việc dưới sàn tầng hầm, cạnh cột chống",
-   "kt": [
-    1400,
-    966
-   ]
-  },
-  "xay-tuong": {
-   "alt": "Thợ xây tường gạch trên giàn giáo ở tầng mái",
-   "kt": [
-    1400,
-    945
-   ]
-  },
-  "lat-gach": {
-   "alt": "Thợ lát gạch trên mái",
-   "kt": [
-    1375,
-    1100
-   ]
-  },
-  "thu-tai": {
-   "alt": "Hệ chống được chất khối bê tông để thử tải",
-   "kt": [
-    1400,
-    1065
-   ]
-  },
   "phu-bat": {
    "alt": "Dầm lớn được phủ bạt sau khi đổ bê tông",
    "kt": [
@@ -117,27 +61,6 @@
    "kt": [
     1146,
     796
-   ]
-  },
-  "gat-san": {
-   "alt": "Thợ san bê tông trên sàn đang đổ dở",
-   "kt": [
-    1400,
-    885
-   ]
-  },
-  "tho-thep": {
-   "alt": "Thợ đưa một thanh thép dài vào vị trí trên sàn",
-   "kt": [
-    1400,
-    924
-   ]
-  },
-  "thep-bai": {
-   "alt": "Các bó thép cây xếp trên bãi, có bạt phủ",
-   "kt": [
-    986,
-    404
    ]
   },
   "cau-thap": {
@@ -175,31 +98,10 @@
     924
    ]
   },
-  "dau-coc": {
-   "alt": "Các đầu cọc lộ ra khi đào đất",
-   "kt": [
-    1400,
-    976
-   ]
-  },
-  "ky-su-san-mai": {
-   "alt": "Kỹ sư cầm tập hồ sơ đi kiểm tra trên sàn mái",
-   "kt": [
-    1400,
-    884
-   ]
-  },
   "di-kiem": {
    "alt": "Hai kỹ sư đi dọc mép hố đào có lan can khi mặt trời còn thấp",
    "kt": [
     1309,
-    1100
-   ]
-  },
-  "ha-cot": {
-   "alt": "Mặt sàn mới đổ có các ô thấp hơn phần sàn xung quanh",
-   "kt": [
-    1375,
     1100
    ]
   },
@@ -210,42 +112,147 @@
     895
    ]
   },
-  "thep-dem": {
-   "alt": "Một góc sàn thép và cột chờ trong đêm",
+  "nha-luoi-xanh": {
+   "alt": "Hai khối nhà cao tầng phủ lưới xanh, cẩu tháp bật đèn dưới trời giông",
    "kt": [
     1400,
-    966
+    915
+   ]
+  },
+  "mong-be": {
+   "alt": "Bên trong lồng thép móng bè dày dưới tầng hầm, một người đứng nhỏ bé giữa rừng thép",
+   "kt": [
+    1400,
+    945
+   ]
+  },
+  "to-thep-dam": {
+   "alt": "Tổ thép buộc thép dầm và sàn trên một mặt sàn rộng",
+   "kt": [
+    1400,
+    924
+   ]
+  },
+  "thep-ham": {
+   "alt": "Toàn cảnh sàn đáy tầng hầm đang lắp thép dưới ánh đèn, giữa các cột chống",
+   "kt": [
+    1400,
+    956
+   ]
+  },
+  "cau-tam": {
+   "alt": "Cẩu tháp đưa một mảng khung cốp pha lớn qua công trường dưới trời xanh",
+   "kt": [
+    1400,
+    956
+   ]
+  },
+  "mong-tu-tren": {
+   "alt": "Móng trụ điện gió nhìn từ trên cao, ba cần bơm đứng quanh, xa xa là đồng lúa và núi",
+   "kt": [
+    1400,
+    788
+   ]
+  },
+  "truoc-gio-do": {
+   "alt": "Ba cần bơm vươn lên quanh hố móng, tổ đội và kỹ sư tập trung trước giờ đổ bê tông",
+   "kt": [
+    1400,
+    693
+   ]
+  },
+  "cau-canh": {
+   "alt": "Cẩu lớn nâng cánh tua bin gió giữa nền trời nhiều mây",
+   "kt": [
+    1140,
+    706
+   ]
+  },
+  "khu-nha": {
+   "alt": "Khu nhà cao tầng đang hoàn thiện cảnh quan",
+   "kt": [
+    1400,
+    987
+   ]
+  },
+  "mat-troi-thap": {
+   "alt": "Cần bơm và các kỹ sư in bóng trên nền trời khi mặt trời còn thấp, phía xa là trụ điện gió",
+   "kt": [
+    1400,
+    930
+   ]
+  },
+  "may-giong": {
+   "alt": "Nhiều cẩu tháp trên các khối nhà dưới nền mây giông",
+   "kt": [
+    1400,
+    872
+   ]
+  },
+  "san-mong": {
+   "alt": "Mặt bê tông rộng vừa đổ, hai cần bơm và xe bồn ở phía xa",
+   "kt": [
+    1400,
+    935
+   ]
+  },
+  "van-chong": {
+   "alt": "Hệ thanh chống thép nhiều lớp trong một hố đào sâu",
+   "kt": [
+    1400,
+    1014
+   ]
+  },
+  "cau-vong": {
+   "alt": "Toàn cảnh công trường với cẩu tháp và cầu vồng sau mưa",
+   "kt": [
+    1400,
+    1008
+   ]
+  },
+  "gian-giao": {
+   "alt": "Khối nhà nhiều tầng đang thi công trong giàn giáo và lưới bao che",
+   "kt": [
+    1400,
+    1016
+   ]
+  },
+  "pha-dau-coc": {
+   "alt": "Máy phá đầu cọc khoan nhồi dưới tầng hầm",
+   "kt": [
+    1400,
+    975
    ]
   }
  },
  "bai": {
   "HP01-B01": [
-   "di-kiem",
+   "cau-vong",
    "Đi hết một vòng công trường mỗi sáng: việc của giám sát bắt đầu từ đây."
   ],
   "HP01-B02": [
-   "ky-su-san-mai",
-   "Mỗi vòng kiểm nên có hồ sơ trên tay, để cuối ngày còn nhớ đã xem gì."
+   "mat-troi-thap",
+   "Mặt trời còn thấp, người của ban chỉ huy đã ở hiện trường."
   ],
   "HP01-B03": [
-   "gat-san",
-   "Khối lượng ký nhận phải khớp với việc có thật ngoài sàn."
+   "san-mong",
+   "Khối lượng ký nhận phải khớp với việc có thật ngoài hiện trường."
   ],
   "HP01-B04": [
-   "hoan-thien",
-   "Trát, bả, sơn mặt ngoài: hỏi lại từng mảng còn thiếu gì rồi mới hứa ngày xong."
+   "truoc-gio-do",
+   "Trước giờ đổ một móng lớn, tổ đội và ban chỉ huy cùng có mặt."
   ],
   "HP01-B05": [
    "san-thep",
    "Trước khi rải thép, kiểm lại bản vẽ đang cầm có phải bản mới nhất không."
   ],
   "HP02-B01": [
-   "xay-tuong",
-   "Loại gạch, loại vữa phải tra ở cả bản vẽ lẫn chỉ dẫn kỹ thuật."
+   "gian-giao",
+   "Nhìn ngoài là một khối nhà. Phía sau từng cấu kiện là bản vẽ, chỉ dẫn kỹ thuật và biện pháp."
   ],
   "HP02-B02": [
-   "ha-cot",
-   "Sau khi đổ, các ô sàn thấp hơn hiện ra rất rõ. Trước khi đổ, chúng chỉ là một dòng ghi chú nhỏ."
+   "hoang-hon",
+   "Trên bản vẽ là vài ký hiệu. Ngoài sàn là hàng trăm thanh thép phải đặt đúng chỗ."
   ],
   "HP03-B01": [
    "he-chong",
@@ -256,40 +263,40 @@
    "Dẫn trục và cao độ bằng máy toàn đạc ngay trên sàn mới đổ."
   ],
   "HP05-B01": [
-   "dau-coc",
-   "Đầu cọc lộ ra khi đào đất."
+   "pha-dau-coc",
+   "Phá đầu cọc khoan nhồi: lúc này mới nhìn thấy cọc to đến đâu."
   ],
   "HP06-B01": [
-   "dao-ham",
-   "Đào đất dưới sàn tầng hầm: cao độ từng giai đoạn phải giữ đúng biện pháp."
+   "van-chong",
+   "Hố đào sâu với hệ thanh chống nhiều lớp."
   ],
   "HP07-B01": [
-   "thep-bai",
-   "Bãi thép: phân loại, kê cao và che phủ thì mới đếm được và ít hao."
+   "kiem-thep-mong",
+   "Ba kỹ sư kiểm thép móng trước khi mời nghiệm thu."
   ],
   "HP08-B01": [
    "cau-thap",
    "Nhiều khối nhà, mấy cẩu tháp, đội nào cũng cần cẩu."
   ],
   "HP09-B01": [
-   "lat-gach",
-   "Lát đại trà chỉ nên bắt đầu khi mẫu đã được duyệt."
+   "hoan-thien",
+   "Trát, bả, sơn mặt ngoài: mỗi lớp chỉ bắt đầu khi lớp trước đã đạt."
   ],
   "HP10-B01": [
-   "kiem-thep-mong",
-   "Đi kiểm thép trước khi đổ: con kê phải đủ và đúng chiều dày."
+   "mong-be",
+   "Bên trong lồng thép móng bè: đổ xong thì không ai kiểm lại được nữa."
   ],
   "HP11-B01": [
-   "tho-thep",
-   "Tổ thép vào việc được khi mặt bằng, thép và bản vẽ cùng sẵn sàng."
+   "may-giong",
+   "Mưa giông có thể tới bất cứ tuần nào, nên kế hoạch tuần phải có sẵn phương án."
   ],
   "HP12-B01": [
    "san-cap",
    "Thép, ống và cáp cùng nằm trong một sàn, nên thứ tự các đội phải rõ trước khi đổ."
   ],
   "HP12-B05": [
-   "hoang-hon",
-   "Cuối ngày trên sàn thép."
+   "khu-nha",
+   "Một khu nhà sắp xong: đi trọn một dự án đến lúc này là lúc nên ngồi tự đánh giá."
   ],
   "TCT-001": [
    "phu-bat",
@@ -304,8 +311,8 @@
    "Từng hàng con kê bê tông giữ khoảng hở giữa thép và lớp lót."
   ],
   "TCT-004": [
-   "thep-dem",
-   "Sàn thép dưới đèn thi công ban đêm."
+   "do-dem",
+   "Đổ bê tông móng ban đêm."
   ],
   "TCT-005": [
    "he-chong",
@@ -321,10 +328,10 @@
   ]
  },
  "chang": {
-  "1": "tho-thep",
-  "2": "kiem-thep-mong",
-  "3": "cau-thap",
-  "4": "mong-tron-xong",
-  "5": "cau-dem"
+  "1": "to-thep-dam",
+  "2": "thep-ham",
+  "3": "cau-tam",
+  "4": "mong-tu-tren",
+  "5": "khu-nha"
  }
 }

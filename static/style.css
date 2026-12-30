@@ -199,7 +199,8 @@ h3[id^=ly-thuyet],h3[id^=cam-tay]{font-size:1.3rem;color:var(--navy);scroll-marg
 .post .hai-lop{grid-template-columns:minmax(0,1fr)}
 @media(max-width:1100px){.chang{scroll-margin-top:126px}.lop-dau,h3[id^=ly-thuyet],h3[id^=cam-tay]{scroll-margin-top:130px}}
 /* ---- ảnh công trường ---- */
-.hero.lo-trinh{background-image:linear-gradient(90deg,rgba(13,37,64,.78),rgba(13,37,64,.25) 75%),linear-gradient(rgba(13,37,64,.1),rgba(13,37,64,.55)),url(anh/hoang-hon.jpg);background-size:cover;background-position:center 18%}
+.hero.lo-trinh{background-image:linear-gradient(90deg,rgba(13,37,64,.72),rgba(13,37,64,.12) 80%),linear-gradient(rgba(13,37,64,.05),rgba(13,37,64,.35)),url(anh/nha-luoi-xanh.jpg);background-size:cover;background-position:center 6%}
+@media(min-width:761px){.hero.lo-trinh{padding-top:64px}}
 .hero.lo-trinh .lead{color:#fff}
 .bac a{background:rgba(30,72,117,.92)}
 figure.anh{margin:1.6em 0}
@@ -235,4 +236,4 @@ dialog.xem-clip button{position:absolute;top:8px;right:8px;z-index:1;width:42px;
 @media(max-width:640px){.day-clip,.day-clip.lon{display:flex;overflow-x:auto;scroll-snap-type:x proximity;margin:0 -20px;padding:0 20px 8px;gap:12px}.day-clip .o-clip{flex:0 0 44%;scroll-snap-align:start;scroll-margin-left:20px}.day-clip.lon .o-clip{flex-basis:62%}}
 @media(min-width:1000px){.cards.nam-bai{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(min-width:1101px) and (max-width:1400px){header.top .wrap{gap:10px}header nav{gap:0}header nav a{padding:.4em .52em;font-size:.92rem}}
-@media(max-width:760px){.hero.lo-trinh{background-image:linear-gradient(rgba(13,37,64,.6),rgba(13,37,64,.7)),url(anh/hoang-hon-nho.jpg)}}
+@media(max-width:760px){.hero.lo-trinh{background-image:linear-gradient(rgba(13,37,64,.5),rgba(13,37,64,.45)),url(anh/nha-luoi-xanh-nho.jpg)}}
