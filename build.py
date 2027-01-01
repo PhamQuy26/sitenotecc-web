@@ -358,26 +358,31 @@ def ten_chang(x):
 GROUPS = [(ten_chang(x), [c for c in x['nen'] + x['them'] if c != 'HV']) for x in CHANG] + [('Dùng ở mọi chặng', LT['moi_chang'])]
 
 # Hai nhóm gói (anh chốt 26/12/2026): gói mã G… và XV là "Lý thuyết", gói mã C… là "Cầm tay chỉ việc".
-# Công tắc: content/nhom-goi.json, "bat": true. Khi tắt, hoặc chưa có gói C nào, trang không đổi gì.
+# Công tắc: content/nhom-goi.json, "bat": true. Khi tắt, hoặc chưa có gói C nào tới giờ mở ("mo" trong products.json), trang không đổi gì.
+# Gói C tự chuyển từ "Sắp mở" sang "Đang mở bán" ở lần dựng đầu tiên sau giờ mở. Chỉ thêm mã vào "cam_tay" khi anh đã duyệt gói đó.
 # "cam_tay": danh sách [tiêu đề nhóm con, [mã gói]], mã phải có trong products.json và ảnh xem thử static/xem-thu/<mã>-0N.jpg.
 NHOM = json.load(open(os.path.join(ROOT, 'content', 'nhom-goi.json'), encoding='utf-8'))
-MA_C = [c for _, codes in NHOM['cam_tay'] for c in codes] if NHOM['bat'] else []
+with open(os.path.join(ROOT, 'content', 'products.json'), encoding='utf-8') as _f:
+    _MO_C = {c: datetime.fromisoformat(p['mo']) for c, p in json.load(_f).items() if la_c(c)}
+MA_C = [c for _, codes in NHOM['cam_tay'] for c in codes if NOW >= _MO_C[c]] if NHOM['bat'] else []
 NHOM_C = [(t, cs) for t, cs in [(ten_chang(x), [c for c in MA_C if chang_cua(c) == x['so']]) for x in CHANG]
           + [('Dùng ở mọi chặng', [c for c in MA_C if not chang_cua(c)])] if cs]
 
 
 # Giới thiệu trước nhóm Cầm tay chỉ việc khi chưa bán (content/cam-tay-sap-mo.json).
-# Tự ẩn khi nhóm C bật bán thật (NHOM_C). "clip": [[tiêu đề, tên tệp trong static/clip, không đuôi]], chỉ thêm clip anh đã duyệt.
+# Gói đã mở bán (MA_C) tự rời danh sách sắp mở; trang video thử vẫn giữ để các bài đã đăng không bị liên kết hỏng. "clip": [[tiêu đề, tên tệp trong static/clip, không đuôi]], chỉ thêm clip anh đã duyệt.
 SAP_MO = json.load(open(os.path.join(ROOT, 'content', 'cam-tay-sap-mo.json'), encoding='utf-8'))
 CAM_TAY_URL = '/goi/cam-tay-chi-viec/'
+SAP_C = [g for g in SAP_MO['goi'] if g['ma'] not in MA_C] if SAP_MO['bat'] else []
+TT_C = {g['ma']: g for g in SAP_MO['goi']}
 
 
 def sap_mo_bat():
-    return SAP_MO['bat'] and not NHOM_C
+    return bool(SAP_C)
 
 
 def short_name(p):
-    return re.sub(r'^Gói C?\d+ – ', '', p['name'])
+    return re.sub(r'^(Gói|Cầm tay chỉ việc) C?\d+ – ', '', p['name'])
 
 
 def goi_path(p):
@@ -431,13 +436,12 @@ def hai_lop(x, P, h='h3'):
         them = (f'<details><summary>Học thêm theo việc đang làm ({len(x["them"])} gói)</summary><ul class="goi-ds">'
                 + ''.join(dong_goi(P[c]) for c in x['them']) + '</ul></details>')
     co = [c for c in MA_C if chang_cua(c) == x['so']]
-    if co:
-        ct = '<ul class="goi-ds">' + ''.join(dong_goi(P[c]) for c in co) + '</ul>'
+    sap = [g for g in SAP_C if chang_cua(g['ma']) == x['so']]
+    if co or sap:
+        ct = '<ul class="goi-ds">' + ''.join(dong_goi(P[c]) for c in co) + ''.join(dong_sap_mo(g) for g in sap) + '</ul>'
     else:
-        sap = [g for g in SAP_MO['goi'] if sap_mo_bat() and chang_cua(g['ma']) == x['so']]
-        ct = ('<ul class="goi-ds">' + ''.join(dong_sap_mo(g) for g in sap) + '</ul>' if sap else
-              '<p class="cho">Các gói thực hành của chặng này đang được biên soạn. Bạn học lớp Lý thuyết trước để có nền.</p>')
-    xem = f'<p class="cho"><a href="{CAM_TAY_URL}">Xem thử cách dạy Cầm tay chỉ việc ›</a></p>' if sap_mo_bat() else ''
+        ct = ('<p class="cho">Các gói thực hành của chặng này đang được biên soạn. Bạn học lớp Lý thuyết trước để có nền.</p>')
+    xem = f'<p class="cho"><a href="{CAM_TAY_URL}">Xem thử cách dạy Cầm tay chỉ việc ›</a></p>' if SAP_MO['bat'] else ''
     return f'''<div class="hai-lop">
 <div class="lop lt"><p class="lop-so">Lớp 1 · Học trước</p><{h}>Lý thuyết</{h}><p class="lop-mt">Hiểu việc: nguyên tắc, cách tính, lỗi hay gặp. Đây là nền cho lớp 2.</p>
 <ul class="goi-ds">{"".join(dong_goi(P[c]) for c in x["nen"])}</ul>{combo}{them}</div>
@@ -604,20 +608,24 @@ def sap_mo_the(goi=None):
         f'<a class="card" href="{CAM_TAY_URL}#{g["ma"].lower()}"><span class="kick">Cầm tay chỉ việc</span><b>{e(g["ten"])}</b>'
         f'<span class="sub">{g["video"]} video thực hành, khoảng {g["phut"]} phút, kèm trọn gói Lý thuyết cùng chủ đề</span>'
         f'<span><span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span></span>{sap_mo_tag()}</a>'
-        for g in goi or SAP_MO['goi']) + '</div>'
+        for g in goi or SAP_C) + '</div>'
 
 
 def build_cam_tay(P):
-    if not sap_mo_bat():
+    if not SAP_MO['bat']:
         return
     mo = datetime.fromisoformat(SAP_MO['mo'])
     cuoi = mo + timedelta(days=13)
     khoi = ''
     for g in SAP_MO['goi']:
         lt = P[g['ly_thuyet']]
+        dang = g['ma'] in MA_C
+        gia = (f'{price_html(P[g["ma"]])} {status_html(P[g["ma"]])}' if dang else
+               f'<span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span> {sap_mo_tag()}'
+               f'<small>Giá mở bán {vnd(g["gia_mo"])} trong 14 ngày đầu' + (f' (từ {dmy(mo)} đến {dmy(cuoi)})' if NOW < mo else '') + f', sau đó {vnd(g["gia"])}.</small>')
+        nut = f'<p><a class="btn" href="{SHOP}?p={g["ma"]}">Đăng ký gói này</a> <a href="{goi_path(P[g["ma"]])}">Xem danh sách bài ›</a></p>' if dang else ''
         khoi += f'''<section class="blk" id="{g["ma"].lower()}"><h2>{e(g["ten"])}</h2>
-<div class="buy"><span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span> {sap_mo_tag()}
-<small>Giá mở bán {vnd(g["gia_mo"])} trong 14 ngày đầu (từ {dmy(mo)} đến {dmy(cuoi)}), sau đó {vnd(g["gia"])}.</small></div>
+<div class="buy">{gia}</div>{nut}
 <p><b>Học xong, bạn tự làm được:</b></p><ul class="check">{"".join(f"<li>{e(x)}</li>" for x in g["lam_duoc"])}</ul>
 <p><b>Trong gói:</b> {g["video"]} video thực hành, khoảng {g["phut"]} phút. {e(g["kem"])}</p>
 <p>Kèm trọn <a href="{goi_path(lt)}">{e(lt["name"])}</a> của nhóm Lý thuyết ({len(lt["lessons"])} video, ebook và Excel).</p>
@@ -627,14 +635,15 @@ def build_cam_tay(P):
         clip = '<h2>Xem thử cách dạy</h2><p>Bốn đoạn ngắn, mỗi đoạn làm một việc cụ thể trên Excel hoặc Microsoft Project.</p><div class="clips">' + ''.join(
             f'<div><video controls playsinline preload="none" poster="/static/clip/{e(v)}.jpg" src="/static/clip/{e(v)}.mp4" aria-label="{e(t)}"></video><p class="cap">{e(t)}</p></div>'
             for t, v in SAP_MO['clip']) + '</div>'
-    ngay = f'07:00 ngày {dmy(mo)}' if NOW < mo else 'thời gian tới'
+    tinh = (f'Ba gói đầu tiên mở bán {"07:00 ngày " + dmy(mo) if NOW < mo else "thời gian tới"}. Hiện chưa nhận đăng ký.' if not MA_C else
+            'Các gói đã mở bán có nút Đăng ký ngay bên dưới.' + (' Gói ghi "Sắp mở" chưa nhận đăng ký.' if SAP_C else ''))
     page(CAM_TAY_URL, 'Cầm tay chỉ việc: học theo từng bước trên một công việc cụ thể',
          'Ba gói Cầm tay chỉ việc cho sinh viên và tân kỹ sư xây dựng: khối lượng và thanh toán, tiến độ trên MS Project, ngân sách và chi phí.',
          f'''<section class="wrap narrow post">
 <p class="crumb"><a href="/goi/">Các gói học</a> › Cầm tay chỉ việc</p>
 <h1>Cầm tay chỉ việc</h1>
 <p class="lead">{e(NHOM["mo_ta_cam_tay"])} Bạn mở máy và làm theo từng bước trong video.</p>
-<p>Ba gói đầu tiên mở bán {ngay}. Hiện chưa nhận đăng ký.</p>
+<p>{tinh}</p>
 {clip}{khoi}
 <p class="note">Hình trong video là màn hình dựng lại, giọng đọc do máy tạo (AI). Số liệu là ví dụ để học.</p>
 <p>Muốn học ngay phần nguyên tắc và cách tính? <a href="/goi/">Xem các gói Lý thuyết</a>.</p>
@@ -652,12 +661,14 @@ def build_goi(P):
         return out
 
     def so_ct(n):
-        c = [m for m in MA_C if chang_cua(m) == n] or [g for g in SAP_MO['goi'] if sap_mo_bat() and chang_cua(g['ma']) == n]
-        return f'<a href="#cam-tay-{n}">{len(c)} gói{"" if MA_C else " sắp mở"}</a>' if c else '<span class="cho">Đang biên soạn</span>'
+        c, s = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
+        chu = ', '.join(([f'{len(c)} gói'] if c else []) + ([f'{len(s)} gói sắp mở'] if s else []))
+        return f'<a href="#cam-tay-{n}">{chu}</a>' if chu else '<span class="cho">Đang biên soạn</span>'
 
     def ct_sap(n):
-        g = [g for g in SAP_MO['goi'] if chang_cua(g['ma']) == n]
-        return sap_mo_the(g) if g else '<p class="cho">Đang biên soạn. Bạn học các gói Lý thuyết của chặng này trước để có nền.</p>'
+        c, g = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
+        the = '<div class="cards">' + ''.join(goi_card(P[m]) for m in c) + '</div>' if c else ''
+        return the + (sap_mo_the(g) if g else '') if c or g else '<p class="cho">Đang biên soạn. Bạn học các gói Lý thuyết của chặng này trước để có nền.</p>'
 
     bang = ('<div class="cuon"><table class="hai-chieu"><thead><tr><th>Chặng nghề</th><th class="lt">Lớp 1 · Lý thuyết<small>Hiểu việc, làm nền</small></th>'
             '<th class="ct">Lớp 2 · Cầm tay chỉ việc<small>Tự làm được từng bước</small></th></tr></thead><tbody>'
@@ -668,12 +679,12 @@ def build_goi(P):
     ly_thuyet = (f'<section class="lop-dau lt" id="ly-thuyet"><p class="lop-so">Lớp 1 · Học trước</p><h2>{e(NHOM["ten_ly_thuyet"])}</h2>'
                  f'<p>{e(NHOM["mo_ta_ly_thuyet"])} Lớp này là nền cho Cầm tay chỉ việc.</p></section>' + khoi(GROUPS, 'ly-thuyet'))
     cam_tay = ''
-    if NHOM_C or sap_mo_bat():
+    if NHOM_C or SAP_MO['bat']:
         cam_tay = (f'<section class="lop-dau ct" id="cam-tay"><p class="lop-so">Lớp 2 · Học tiếp</p><h2>{e(NHOM["ten_cam_tay"])}</h2>'
                    f'<p>{e(NHOM["mo_ta_cam_tay"])} Mỗi gói kèm trọn gói Lý thuyết cùng chủ đề.'
-                   + (f' <a href="{CAM_TAY_URL}">Xem video thử ›</a>' if not NHOM_C else '') + '</p></section>'
-                   + (khoi(NHOM_C, 'cam-tay') if NHOM_C else ''.join(
-                       f'<h3 id="cam-tay-{x["so"]}">{e(ten_chang(x))}</h3>{ct_sap(x["so"])}' for x in CHANG)))
+                   + (f' <a href="{CAM_TAY_URL}">Xem video thử ›</a>' if SAP_MO['bat'] else '') + '</p></section>'
+                   + ''.join(f'<h3 id="cam-tay-{x["so"]}">{e(ten_chang(x))}</h3>{ct_sap(x["so"])}' for x in CHANG)
+                   + khoi([t for t in NHOM_C if t[0] == 'Dùng ở mọi chặng'], 'cam-tay'))
     sections = bang + ly_thuyet + cam_tay
     combos = [P[c] for c in ['FULL', 'COMBO3', 'COMBO10', 'COMBO17', 'FULL16', 'HV', 'SOTAY', 'STHV', 'STXV'] if c in P]
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{LT["combo_cho"].get(p["code"], "")}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
@@ -696,20 +707,32 @@ def build_goi(P):
             lessons = ''.join(f'<li>{e(x)}</li>' for x in p.get('lessons') or [])
             imgs = ''.join(f'<a href="/static/xem-thu/{c}-0{i}.jpg" target="_blank"><img src="/static/xem-thu/{c}-0{i}.jpg" alt="Trang {i} ebook {e(short_name(p))}" loading="lazy"></a>' for i in range(1, 6))
             n = len(p.get('lessons') or [])
+            tt, ct = TT_C.get(c) or {}, la_c(c)
+            gioi = (f'{n} video thực hành, mỗi video làm một việc cụ thể trên Excel. Kèm hướng dẫn PDF, tệp mẫu và trọn gói Lý thuyết cùng chủ đề.' if ct else
+                    f'{n} bài: mỗi bài có video giảng giải, ebook PDF và biểu mẫu Excel kèm theo.')
+            them = ''
+            if ct:
+                lt = P[nen_cua(c)]
+                them = ((f'<h2>Học xong, bạn tự làm được</h2><ul class="check">{"".join(f"<li>{e(x)}</li>" for x in tt["lam_duoc"])}</ul><p><b>Tài liệu kèm theo:</b> {e(tt["kem"])}</p>' if tt else '')
+                        + f'<p>Kèm trọn <a href="{goi_path(lt)}">{e(lt["name"])}</a> của nhóm Lý thuyết. Bạn đã mua gói đó? Khi đăng ký, nhập mã đơn cũ để chỉ trả phần thêm.</p>'
+                        '<p class="note">Hình trong video là màn hình dựng lại, giọng đọc do máy tạo (AI). Số liệu là ví dụ để học.</p>')
+                imgs = imgs.replace('alt="Trang ', 'alt="Hình ').replace(' ebook ', ' trong video ')
+            xem = ('<h2>Hình trong video</h2>' if ct else '<h2>Xem thử 5 trang đầu ebook</h2>')
+            mo_ta = f'{short_name(p)}: {gioi}' if ct else f'{short_name(p)}: {n} bài video, ebook PDF và biểu mẫu Excel cho kỹ sư xây dựng. Xem thử ebook và danh sách bài.'
             body = f'''<section class="wrap">
 <p class="crumb"><a href="/goi/">Các gói học</a> › {e(NHOM["ten_cam_tay"] if la_c(c) else NHOM["ten_ly_thuyet"])} › {e(title)}</p>
 <div class="goi-head">
 <div><h1>{e(p["name"])}</h1>
-<p class="lead">{n} bài: mỗi bài có video giảng giải, ebook PDF và biểu mẫu Excel kèm theo.</p>
+<p class="lead">{gioi}</p>
 <div class="buy">{price_html(p)} {status_html(p)}</div>
 <p><a class="btn" href="{SHOP}?p={c}">Đăng ký gói này</a></p>
 <p class="note">Còn phân vân? <a href="{SHOP}?p=HOI">Hỏi trước khi mua</a></p>
 <ul class="check small"><li>Xem video 12 tháng kể từ ngày mua</li><li>Ebook và Excel tải về giữ mãi</li><li>Tự động gửi qua Gmail sau khi chuyển khoản</li></ul></div>
-<img class="cover" src="/static/xem-thu/{c}-01.jpg" alt="Bìa ebook {e(short_name(p))}">
+<img class="cover" src="/static/xem-thu/{c}-01.jpg" alt="{"Hình trong video" if ct else "Bìa ebook"} {e(short_name(p))}">
 </div>
 <h2>Danh sách bài</h2>
-<ol class="lessons">{lessons}</ol>
-<h2>Xem thử 5 trang đầu ebook</h2>
+<ol class="lessons">{lessons}</ol>{them}
+{xem}
 <p class="note">Bấm vào ảnh để xem cỡ lớn.</p>
 <div class="pages">{imgs}</div>
 {gift_box("goi-" + c.lower(), "Chưa sẵn sàng mua? Nhận mẫu Biên bản nghiệm thu công việc miễn phí")}
@@ -717,7 +740,7 @@ def build_goi(P):
             ld = {'@context': 'https://schema.org', '@type': 'Course', 'name': p['name'], 'inLanguage': 'vi',
                   'description': f'{n} bài video, ebook PDF và biểu mẫu Excel cho kỹ sư xây dựng.',
                   'provider': {'@type': 'Organization', 'name': 'Site Note CC', 'sameAs': SITE}}
-            page(goi_path(p), p['name'], f'{short_name(p)}: {n} bài video, ebook PDF và biểu mẫu Excel cho kỹ sư xây dựng. Xem thử ebook và danh sách bài.', body, jsonld=ld, og_img=f'/static/xem-thu/{c}-01.jpg')
+            page(goi_path(p), p['name'], mo_ta, body, jsonld=ld, og_img=f'/static/xem-thu/{c}-01.jpg')
 
 
 TOOLS = [

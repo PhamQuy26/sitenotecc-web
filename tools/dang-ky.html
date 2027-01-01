@@ -83,7 +83,7 @@ a{color:#f5c400}[hidden]{display:none}
         o('', '<h3>Dùng ở mọi chặng</h3>' + dong(m), 0);
         D.moi.forEach(function (c) { them(c, 0); });
       }
-      var c = thu.filter(laC), tay = c.length ? [] : D.tay;
+      var c = thu.filter(laC), tay = D.tay.filter(function (t) { return !the[t.c]; });
       if (c.length || tay.length) {
         o('sn-lop sn-ct', '<b>Lớp 2 · Học tiếp</b><h3>Cầm tay chỉ việc</h3><p>Tự làm được: mở máy, làm theo từng bước trên một công việc cụ thể. Mỗi gói kèm trọn gói Lý thuyết cùng chủ đề.</p>');
         D.chang.forEach(function (x) {

@@ -994,5 +994,44 @@
    "HV",
    "XV"
   ]
+ },
+ "C2": {
+  "name": "Cầm tay chỉ việc 2 – Khối lượng & thanh toán",
+  "price": 699000,
+  "giaMo": 499000,
+  "mo": "2027-01-10T07:00:00+07:00",
+  "items": [
+   "C2",
+   "G2"
+  ],
+  "lessons": [
+   "Bóc bê tông cột, dầm, sàn",
+   "Bóc cốp pha cột, dầm, sàn",
+   "Bóc cốt thép cột, dầm, sàn",
+   "Lập hồ sơ thanh toán một kỳ",
+   "Lập bill một kỳ cho tổ đội",
+   "Đối chiếu bê tông và thép thực tế",
+   "Lập giá trị một phát sinh"
+  ]
+ },
+ "C13": {
+  "name": "Cầm tay chỉ việc 13 – Ngân sách & kiểm soát chi phí dự án",
+  "price": 1199000,
+  "giaMo": 999000,
+  "mo": "2027-01-10T07:00:00+07:00",
+  "items": [
+   "C13",
+   "G13"
+  ],
+  "lessons": [
+   "Lập bảng ngân sách và đọc khoảng thở",
+   "Giá của một tháng chậm tiến độ",
+   "Đặt hàng thép theo lũy kế",
+   "Tính lùi lịch mua sắm và ký hợp đồng",
+   "Thanh toán lũy kế cho đội thi công",
+   "Cập nhật ngân sách và dự báo lợi nhuận",
+   "Theo dõi phát sinh với chủ đầu tư",
+   "Tạm ứng, thu hồi và tiền thực nhận"
+  ]
  }
 }
