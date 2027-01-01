@@ -989,6 +989,30 @@
    "Chèn kín, chạy thử, phòng cháy và mười lỗi hay gặp"
   ]
  },
+ "G48": {
+  "name": "Gói 48 – Kỹ năng điều hành cho giám sát chính",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G48"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Sắp việc khi hiện trường luôn phát sinh",
+   "Từ hiện tượng đến nguyên nhân gốc",
+   "Lập kế hoạch và bám đến khi xong",
+   "Giao việc rõ: giao quyền tự quyết và kiểm người nhận đã hiểu",
+   "Ủy quyền mà không mất kiểm soát: hai mốc kiểm và bảng đếm việc",
+   "Phản hồi khi làm tốt và khi làm sai: nói việc, nói số, nói sớm",
+   "Nói chuyện khó: đi muộn, chống đối, che lỗi",
+   "Chủ trì cuộc họp 30 phút có kết quả: bảng ba cột và đồng hồ bốn khúc",
+   "Trình bày với chủ đầu tư và ban giám đốc: hai người nghe, hai bản",
+   "Giải quyết xung đột: khi tranh cãi nằm trên giấy và kéo dài giữa hai tổ chức",
+   "Đàm phán: ba con số viết trước, “được, nếu”, và chốt bằng giấy trong ngày",
+   "Tạo động lực khi không có quyền tăng lương: năm thứ nằm trong tay giám sát chính"
+  ]
+ },
  "COMBO17": {
   "name": "Combo 17 gói đợt 4 và 5 (Gói 26–42)",
   "price": 3990000,

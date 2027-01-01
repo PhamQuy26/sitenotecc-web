@@ -20,7 +20,7 @@
       "dich": "Lên chỉ huy phó",
       "viec": ["Điều phối nhiều tổ đội và thầu phụ", "Lập biện pháp, giữ chu kỳ tầng", "Kèm kỹ sư mới, họp giao ban"],
       "dat": ["Lập biện pháp một hạng mục và bảo vệ được trước tư vấn", "Chia cẩu, vận thăng, mặt bằng cho nhiều đội không chồng nhau", "Lập được ngân sách cho phần việc mình giữ"],
-      "nen": ["G5", "G7", "G8", "G11", "G10", "G24", "G30"], "them": ["G9", "G20", "G21", "G26", "G27", "G28", "G31", "G33", "G35", "G36", "G37", "G46"], "combo": []
+      "nen": ["G5", "G7", "G8", "G11", "G10", "G24", "G30"], "them": ["G9", "G20", "G21", "G26", "G27", "G28", "G31", "G33", "G35", "G36", "G37", "G46", "G48"], "combo": []
     },
     {
       "so": 4, "ten": "Chỉ huy phó", "nam": "khoảng 5 đến 7 năm", "cau": "Quyết bằng tiền, ngày và con người",
