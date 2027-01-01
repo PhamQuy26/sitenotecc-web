@@ -1033,5 +1033,19 @@
    "Theo dõi phát sinh với chủ đầu tư",
    "Tạm ứng, thu hồi và tiền thực nhận"
   ]
+ },
+ "C15": {
+  "name": "Cầm tay chỉ việc 15 – Tiến độ trên MS Project",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-10T07:00:00+07:00",
+  "items": [
+   "C15",
+   "G15"
+  ],
+  "lessons": [
+   "Lập bảng tiến độ 51 dòng trên Microsoft Project",
+   "Theo dõi tiến độ 51 dòng qua hai kỳ cập nhật"
+  ]
  }
 }

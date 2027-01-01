@@ -35,13 +35,13 @@
         "Đối chiếu bê tông, thép giữa bản vẽ và thực tế",
         "Tính giá một phát sinh"
       ],
-      "kem": "2 tài liệu PDF, bản vẽ ví dụ, 2 bộ Excel: một bộ trống để tự làm, một bộ đã điền để so lại."
+      "kem": "Hướng dẫn PDF 50 trang, bản vẽ ví dụ, 2 bộ Excel: một bộ trống để tự làm, một bộ đã điền để so lại."
     },
     {
       "ma": "C15",
       "ten": "Tiến độ trên MS Project",
-      "video": 3,
-      "phut": 30,
+      "video": 2,
+      "phut": 24,
       "ly_thuyet": "G15",
       "gia_mo": 699000,
       "gia": 899000,
@@ -51,8 +51,9 @@
         "Đọc ngày bàn giao dự báo và thử phương án lấy lại tiến độ",
         "Viết báo cáo tuần"
       ],
-      "kem": "2 tài liệu PDF, tệp tiến độ XML mở bằng Microsoft Project, biểu mẫu Excel.",
-      "luu_y": "Bạn cần có sẵn Microsoft Project trên máy tính; gói không kèm phần mềm."
+      "kem": "Hướng dẫn PDF 85 trang, 6 tệp tiến độ dạng XML để mở bằng Microsoft Project, 3 tệp biểu mẫu Excel.",
+      "luu_y": "Bạn cần có sẵn Microsoft Project trên máy tính; gói không kèm phần mềm.",
+      "phan_mem": "Microsoft Project"
     },
     {
       "ma": "C13",
@@ -68,7 +69,7 @@
         "Thanh toán đội, theo dõi tạm ứng",
         "Dự báo lợi nhuận, xử lý phát sinh"
       ],
-      "kem": "Tài liệu PDF, Excel 16 trang tính: bản trống và bản đã điền."
+      "kem": "Hướng dẫn PDF 77 trang, Excel 17 trang tính: bản trống và bản đã điền."
     }
   ]
 }

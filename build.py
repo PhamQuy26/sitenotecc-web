@@ -708,12 +708,12 @@ def build_goi(P):
             imgs = ''.join(f'<a href="/static/xem-thu/{c}-0{i}.jpg" target="_blank"><img src="/static/xem-thu/{c}-0{i}.jpg" alt="Trang {i} ebook {e(short_name(p))}" loading="lazy"></a>' for i in range(1, 6))
             n = len(p.get('lessons') or [])
             tt, ct = TT_C.get(c) or {}, la_c(c)
-            gioi = (f'{n} video thực hành, mỗi video làm một việc cụ thể trên Excel. Kèm hướng dẫn PDF, tệp mẫu và trọn gói Lý thuyết cùng chủ đề.' if ct else
+            gioi = (f'{n} video thực hành, mỗi video làm một việc cụ thể trên {tt.get("phan_mem", "Excel")}. Kèm hướng dẫn PDF, tệp mẫu và trọn gói Lý thuyết cùng chủ đề.' if ct else
                     f'{n} bài: mỗi bài có video giảng giải, ebook PDF và biểu mẫu Excel kèm theo.')
             them = ''
             if ct:
                 lt = P[nen_cua(c)]
-                them = ((f'<h2>Học xong, bạn tự làm được</h2><ul class="check">{"".join(f"<li>{e(x)}</li>" for x in tt["lam_duoc"])}</ul><p><b>Tài liệu kèm theo:</b> {e(tt["kem"])}</p>' if tt else '')
+                them = ((f'<h2>Học xong, bạn tự làm được</h2><ul class="check">{"".join(f"<li>{e(x)}</li>" for x in tt["lam_duoc"])}</ul><p><b>Tài liệu kèm theo:</b> {e(tt["kem"])}</p>' + (f'<p class="note">{e(tt["luu_y"])}</p>' if tt.get('luu_y') else '') if tt else '')
                         + f'<p>Kèm trọn <a href="{goi_path(lt)}">{e(lt["name"])}</a> của nhóm Lý thuyết. Bạn đã mua gói đó? Khi đăng ký, nhập mã đơn cũ để chỉ trả phần thêm.</p>'
                         '<p class="note">Hình trong video là màn hình dựng lại, giọng đọc do máy tạo (AI). Số liệu là ví dụ để học.</p>')
                 imgs = imgs.replace('alt="Trang ', 'alt="Hình ').replace(' ebook ', ' trong video ')
