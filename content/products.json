@@ -921,6 +921,74 @@
    "Lộ trình từ kỹ sư văn phòng lên chỉ huy phó"
   ]
  },
+ "G43": {
+  "name": "Gói 43 – Bản vẽ shop và phối hợp bộ môn",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G43"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Bản vẽ thiết kế thiếu gì mà phải có bản vẽ shop",
+   "Danh mục shop và kế hoạch trình duyệt theo tiến độ",
+   "Chồng bản vẽ ba bộ môn để tìm chỗ vênh",
+   "Shop kết cấu: định vị, cao độ, lỗ mở, chi tiết chờ",
+   "Shop cốt thép: khai triển, nối và thứ tự lắp tại nút dày thép",
+   "Shop xây tô: định vị tường, bổ trụ, lanh tô, ống âm tường",
+   "Shop ốp lát và cán nền: điểm bắt đầu, độ dốc, viên cắt",
+   "Shop trần: đèn, miệng gió, lỗ thăm, cao độ",
+   "Trình duyệt, trả lời góp ý và quản lý phiên bản",
+   "Đưa bản shop ra hiện trường"
+  ]
+ },
+ "G44": {
+  "name": "Gói 44 – Hoàn thiện nâng cao",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G44"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Kế hoạch hoàn thiện một tầng: việc nào trước, việc nào sau",
+   "Phòng mẫu và duyệt vật liệu",
+   "Trần thạch cao khung chìm",
+   "Vách thạch cao, vách ốp gỗ và ốp đá treo",
+   "Sơn nước ở mức nâng cao: phối hợp với thiết bị và ánh sáng",
+   "Cửa nhôm kính, cửa gỗ, cửa thép chống cháy và lan can",
+   "Mặt dựng kính 1: chi tiết chờ phải đúng từ lúc đổ sàn",
+   "Mặt dựng kính 2: lắp, chống cháy lan giữa tầng và thử nước",
+   "Sàn gỗ và nội thất gắn tường",
+   "Ranh giới giữa các thầu",
+   "Hoàn thiện và sửa lỗi mặt ngoài nhà cao tầng",
+   "Nghiệm thu, danh sách lỗi và giữ thành phẩm"
+  ]
+ },
+ "G46": {
+  "name": "Gói 46 – Phối hợp xây dựng và cơ điện",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G46"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Các hệ cơ điện nhìn bằng mắt người xây dựng",
+   "Ma trận trách nhiệm",
+   "Giai đoạn đầu dự án: điện nước tạm và mặt bằng",
+   "Phần thô: 13 bước và hai lần cơ điện phải vào",
+   "Hoàn thiện: 17 bước và năm điểm giao",
+   "Lỗ chờ và ống xuyên: kích thước, vị trí, ai được cho phép",
+   "Hành lang và trần: xếp lớp ống trên một mặt cắt",
+   "Trục kỹ thuật, phòng máy, bệ máy và đường đưa máy vào",
+   "Tiến độ chung và cuộc họp phối hợp",
+   "Chèn kín, chạy thử, phòng cháy và mười lỗi hay gặp"
+  ]
+ },
  "COMBO17": {
   "name": "Combo 17 gói đợt 4 và 5 (Gói 26–42)",
   "price": 3990000,

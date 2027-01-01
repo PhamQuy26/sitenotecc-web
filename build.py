@@ -708,7 +708,9 @@ def build_goi(P):
             imgs = ''.join(f'<a href="/static/xem-thu/{c}-0{i}.jpg" target="_blank"><img src="/static/xem-thu/{c}-0{i}.jpg" alt="Trang {i} ebook {e(short_name(p))}" loading="lazy"></a>' for i in range(1, 6))
             n = len(p.get('lessons') or [])
             tt, ct = TT_C.get(c) or {}, la_c(c)
+            kx = p.get('khong_excel'); tl = 'ebook PDF' if kx else 'ebook PDF và biểu mẫu Excel'
             gioi = (f'{n} video thực hành, mỗi video làm một việc cụ thể trên {tt.get("phan_mem", "Excel")}. Kèm hướng dẫn PDF, tệp mẫu và trọn gói Lý thuyết cùng chủ đề.' if ct else
+                    f'{n} bài: mỗi bài có video giảng giải, ebook PDF có hình vẽ và bảng tra. Gói này không có biểu mẫu Excel.' if kx else
                     f'{n} bài: mỗi bài có video giảng giải, ebook PDF và biểu mẫu Excel kèm theo.')
             them = ''
             if ct:
@@ -718,7 +720,7 @@ def build_goi(P):
                         '<p class="note">Hình trong video là màn hình dựng lại, giọng đọc do máy tạo (AI). Số liệu là ví dụ để học.</p>')
                 imgs = imgs.replace('alt="Trang ', 'alt="Hình ').replace(' ebook ', ' trong video ')
             xem = ('<h2>Hình trong video</h2>' if ct else '<h2>Xem thử 5 trang đầu ebook</h2>')
-            mo_ta = f'{short_name(p)}: {gioi}' if ct else f'{short_name(p)}: {n} bài video, ebook PDF và biểu mẫu Excel cho kỹ sư xây dựng. Xem thử ebook và danh sách bài.'
+            mo_ta = f'{short_name(p)}: {gioi}' if ct else f'{short_name(p)}: {n} bài video, {tl} cho kỹ sư xây dựng. Xem thử ebook và danh sách bài.'
             body = f'''<section class="wrap">
 <p class="crumb"><a href="/goi/">Các gói học</a> › {e(NHOM["ten_cam_tay"] if la_c(c) else NHOM["ten_ly_thuyet"])} › {e(title)}</p>
 <div class="goi-head">
@@ -727,7 +729,7 @@ def build_goi(P):
 <div class="buy">{price_html(p)} {status_html(p)}</div>
 <p><a class="btn" href="{SHOP}?p={c}">Đăng ký gói này</a></p>
 <p class="note">Còn phân vân? <a href="{SHOP}?p=HOI">Hỏi trước khi mua</a></p>
-<ul class="check small"><li>Xem video 12 tháng kể từ ngày mua</li><li>Ebook và Excel tải về giữ mãi</li><li>Tự động gửi qua Gmail sau khi chuyển khoản</li></ul></div>
+<ul class="check small"><li>Xem video 12 tháng kể từ ngày mua</li><li>{'Ebook' if kx else 'Ebook và Excel'} tải về giữ mãi</li><li>Tự động gửi qua Gmail sau khi chuyển khoản</li></ul></div>
 <img class="cover" src="/static/xem-thu/{c}-01.jpg" alt="{"Hình trong video" if ct else "Bìa ebook"} {e(short_name(p))}">
 </div>
 <h2>Danh sách bài</h2>
@@ -738,7 +740,7 @@ def build_goi(P):
 {gift_box("goi-" + c.lower(), "Chưa sẵn sàng mua? Nhận mẫu Biên bản nghiệm thu công việc miễn phí")}
 </section>'''
             ld = {'@context': 'https://schema.org', '@type': 'Course', 'name': p['name'], 'inLanguage': 'vi',
-                  'description': f'{n} bài video, ebook PDF và biểu mẫu Excel cho kỹ sư xây dựng.',
+                  'description': f'{n} bài video, {tl} cho kỹ sư xây dựng.',
                   'provider': {'@type': 'Organization', 'name': 'Site Note CC', 'sameAs': SITE}}
             page(goi_path(p), p['name'], mo_ta, body, jsonld=ld, og_img=f'/static/xem-thu/{c}-01.jpg')
 
