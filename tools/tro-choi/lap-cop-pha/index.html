@@ -622,7 +622,7 @@ function draw(){if(!G||!T)return;c.clearRect(0,0,W,H);bg();const P0=pieces();if(
   if(T.v==='P')P0.forEach(o=>{if(o.m==='ply'&&o.z[1]-o.z[0]<30&&o.z[0]>2900)o.al=.62});
   scene(c,T,P0);axes(c,T,W,H,13,'#1b4f8f');
   const s=G.hold&&G.hs;if(s&&s.s&&G.pos&&T.v===CAM[s.c][0]&&!G.zoom)ghost(s);
-  for(const f of fx){c.globalAlpha=clamp(f.l*2,0,1);c.strokeStyle=f.c;c.lineWidth=3;c.beginPath();c.arc(T.X(f.h),T.Y(f.v),8+(1-f.l)*46,0,7);c.stroke()}c.globalAlpha=1}
+  for(const f of fx){c.globalAlpha=clamp(f.l*2,0,1);c.strokeStyle=f.c;c.lineWidth=3;c.beginPath();c.arc(T.X(f.h),T.Y(f.v),8+Math.abs(1-f.l)*46,0,7);c.stroke()}c.globalAlpha=1}
 const hv=q=>T.v==='E'?[q.x,q.z]:[q.x,q.y];
 function read(s){const q=G.pos,a=[],r=v=>Math.round(v/5)*5;for(const k of s.ax){if(s.len&&s.len[0]===k){a.push((k==='x'?'Trục 1: từ ':'Trục A: từ ')+r(q[k]-s.len[1]/2)+' đến '+r(q[k]+s.len[1]/2))}else if(k==='z')a.push('Cao độ '+r(q.z));else if(k==='y')a.push('Cách trục A '+Math.abs(r(q.y))+(r(q.y)<0?' phía sau':''));else a.push('Cách trục 1 '+Math.abs(r(q.x))+(r(q.x)<0?' trái':r(q.x)>0?' phải':''))}return a}
 function ghost(s){const ps=s.mk(G.pos),pu=calm?.8:.72+Math.sin(time*5)*.12;scene(c,T,ps.map(o=>({...o,al:pu})));let[h,v]=hv(G.pos);const x=T.X(h),y=T.Y(v);
