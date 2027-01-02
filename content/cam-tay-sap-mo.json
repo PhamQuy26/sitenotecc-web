@@ -245,6 +245,57 @@
         "Tính tải cẩu, lập phiếu cho phép thả cẩu của gian đầu"
       ],
       "kem": "Hướng dẫn PDF 67 trang, 10 tệp Excel (bản trống và bản đã điền), bản vẽ PDF khổ A3 và DXF."
+    },
+    {
+      "ma": "C27",
+      "ten": "Thiết bị phần thân: cốp pha nhôm, bao che trượt, cần phân phối",
+      "video": 7,
+      "phut": 25,
+      "ly_thuyet": "G27",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Trả lời bộ câu hỏi của xưởng nhôm, lập phiếu tấm cho một ô sàn",
+        "Đo cao độ chân vách, biết điểm nào phải đục, điểm nào phải bù",
+        "Lắp một ô đúng thứ tự, đếm đủ chốt trước khi đổ",
+        "Đọc kết quả nén để quyết định giờ tháo, giữ đúng cây chống",
+        "Lập bảng kiểm nâng khung bao che và lắp cần phân phối bê tông"
+      ],
+      "kem": "Hướng dẫn PDF 87 trang, 14 tệp Excel (bản trống và bản đã điền), bản vẽ dạng DXF và PDF."
+    },
+    {
+      "ma": "C28",
+      "ten": "Ống khói, silo, tháp nước bằng cốp pha trượt",
+      "video": 6,
+      "phut": 25,
+      "ly_thuyet": "G28",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập bảng cao độ có việc và phiếu giao ca cho ca trượt",
+        "Tính tốc độ trượt ngày, đêm, trưa nóng, lập lịch xe gửi trạm trộn",
+        "Lập bảng thu côn, đo tám phương để biết chỗ phình, chỗ móp",
+        "Đo lệch tim mỗi ca, biết khi nào phải chỉnh và nâng kích nào",
+        "Soát phiếu 35 mục trước giờ trượt, xếp đúng trình tự làm bầu tháp nước"
+      ],
+      "kem": "Hướng dẫn PDF 90 trang, 12 tệp Excel: bản trống để tự làm, bản đã điền để so lại."
+    },
+    {
+      "ma": "C47",
+      "ten": "Tính toán biện pháp thi công",
+      "video": 6,
+      "phut": 24,
+      "ly_thuyet": "G47",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Tính cốp pha một ô sàn, một dầm từ tấm ván xuống tới cây chống",
+        "Tính khuôn cột, khuôn vách, ghi được tốc độ đổ tối đa lên phiếu treo",
+        "Kiểm phải giữ giáo mấy tầng, ngày nào được đổ, ngày nào được tháo",
+        "Tính sàn tiếp liệu, làm tấm biển tải thợ đọc là hiểu",
+        "Ghép bộ thuyết minh tám phần, tự soát trước khi trình"
+      ],
+      "kem": "Hướng dẫn PDF 85 trang, 12 tệp Excel (bản trống và bản đã điền), khuôn thuyết minh Word, bộ hồ sơ tập soát lỗi dạng PDF."
     }
   ]
 }

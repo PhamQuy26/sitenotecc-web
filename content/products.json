@@ -1378,5 +1378,60 @@
    "Tính một mối nối bu lông và đường hàn",
    "Dựng gian đầu, phiếu cho phép thả cẩu"
   ]
+ },
+ "C27": {
+  "name": "Cầm tay chỉ việc 27 – Thiết bị phần thân: cốp pha nhôm, bao che trượt, cần phân phối",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-14T07:00:00+07:00",
+  "items": [
+   "C27",
+   "G27"
+  ],
+  "lessons": [
+   "Trả lời bộ câu hỏi của xưởng trước khi sản xuất tấm",
+   "Đọc bản vẽ lắp, lập phiếu tấm cho một ô sàn",
+   "Đo cao độ chân vách và bắn mực trước khi dựng tấm nhôm",
+   "Lắp một ô: vách, dầm, sàn, và đếm chốt",
+   "Quyết định giờ tháo tấm, giữ đúng cây chống",
+   "Nâng khung bao che trượt",
+   "Lắp cần phân phối bê tông qua ba sàn"
+  ]
+ },
+ "C28": {
+  "name": "Cầm tay chỉ việc 28 – Ống khói, silo, tháp nước bằng cốp pha trượt",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-14T07:00:00+07:00",
+  "items": [
+   "C28",
+   "G28"
+  ],
+  "lessons": [
+   "Bảng \"cao độ có việc\" cho ca trượt",
+   "Tốc độ trượt và lịch cấp bê tông theo giờ",
+   "Bảng thu côn và thu tường",
+   "Đo và chỉnh lệch tim, xoay",
+   "Phiếu trước giờ trượt và khi phải dừng",
+   "Trình tự bầu tháp nước trên thân trượt"
+  ]
+ },
+ "C47": {
+  "name": "Cầm tay chỉ việc 47 – Tính toán biện pháp thi công",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-16T07:00:00+07:00",
+  "items": [
+   "C47",
+   "G47"
+  ],
+  "lessons": [
+   "Tính một ô sàn: ván, xà gồ, cây chống",
+   "Tính một dầm: đáy, thành, cột chống",
+   "Tính cột và vách theo tốc độ đổ",
+   "Chống lại nhiều tầng",
+   "Sàn tiếp liệu và biển tải",
+   "Ghép bộ thuyết minh, tự soát 12 câu"
+  ]
  }
 }
