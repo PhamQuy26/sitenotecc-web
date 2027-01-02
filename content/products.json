@@ -1323,5 +1323,60 @@
    "Họp 30 phút",
    "Chuẩn bị đàm phán phát sinh"
   ]
+ },
+ "C9": {
+  "name": "Cầm tay chỉ việc 9 – Cấu kiện đặc biệt",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-14T07:00:00+07:00",
+  "items": [
+   "C9",
+   "G9"
+  ],
+  "lessons": [
+   "Làm mát một đài móng dày bằng ống nước",
+   "Lập kế hoạch đổ đài móng có hố thang, hai lần đổ",
+   "Soát bảng tính cốp pha móng thang với bản vẽ",
+   "Mở đường xe bê tông trên sàn hầm",
+   "Nghiệm thu và xử lý đầu cọc",
+   "Khảo sát vết nứt và khuyết tật sau tháo cốp pha",
+   "Bê tông bọt chống nóng trên mái",
+   "Sàn thao tác và kiểm giếng thang"
+  ]
+ },
+ "C37": {
+  "name": "Cầm tay chỉ việc 37 – Gangform: cốp pha tấm lớn mặt ngoài nhà cao tầng",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-14T07:00:00+07:00",
+  "items": [
+   "C37",
+   "G37"
+  ],
+  "lessons": [
+   "Đọc mặt bằng chia tấm và tờ bản vẽ của một tấm",
+   "Nghiệm thu một tấm tại xưởng",
+   "Soát thuyết minh khớp với bản vẽ",
+   "Nâng một tấm lên tầng trên",
+   "Chuẩn bị trước bão",
+   "Tháo gangform ở tầng cuối"
+  ]
+ },
+ "C45": {
+  "name": "Cầm tay chỉ việc 45 – Kết cấu thép",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-16T07:00:00+07:00",
+  "items": [
+   "C45",
+   "G45"
+  ],
+  "lessons": [
+   "Đọc bản gia công, kê khối lượng nhà thép",
+   "Nghiệm thu bu lông neo một móng",
+   "Siết và kiểm một mối nối bu lông",
+   "Tính một mối nối bu lông và đường hàn",
+   "Dựng gian đầu, phiếu cho phép thả cẩu"
+  ]
  }
 }

@@ -194,6 +194,57 @@
         "Chuẩn bị giấy tờ và ba mức giá trước khi đàm phán phát sinh"
       ],
       "kem": "Hướng dẫn PDF 91 trang, 10 tệp Excel: bản trống để tự làm, bản đã điền để so lại."
+    },
+    {
+      "ma": "C9",
+      "ten": "Cấu kiện đặc biệt",
+      "video": 8,
+      "phut": 42,
+      "ly_thuyet": "G9",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Vẽ sơ đồ ống làm mát, lập sổ nhiệt tự báo đỏ cho một đài móng dày",
+        "Lập kế hoạch đổ đài móng có hố thang, biết phải làm gì khi hỏng một máy bơm",
+        "Soát bảng tính cốp pha và đường xe trên sàn hầm, gửi phiếu hỏi cho người lập",
+        "Phân loại từng đầu cọc, lập biên bản hiện trạng",
+        "Lập bản đồ và sổ theo dõi vết nứt sau khi tháo cốp pha"
+      ],
+      "kem": "Hướng dẫn PDF 145 trang, 16 tệp Excel (bản trống và bản đã điền), bản vẽ PDF khổ A3 và DXF."
+    },
+    {
+      "ma": "C37",
+      "ten": "Gangform: cốp pha tấm lớn mặt ngoài nhà cao tầng",
+      "video": 6,
+      "phut": 27,
+      "ly_thuyet": "G37",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập sổ tấm: tấm nào nặng bao nhiêu, cẩu có nâng nổi không",
+        "Vào xưởng nghiệm thu một tấm theo mười hai chỗ phải kiểm",
+        "Soát thuyết minh với bản vẽ của nhà cung cấp, gửi phiếu hỏi",
+        "Xét điều kiện và điền phiếu cho phép nâng một tấm",
+        "Lập kế hoạch chuẩn bị trước bão và phương án tháo ở tầng cuối"
+      ],
+      "kem": "Hướng dẫn PDF 139 trang, 12 tệp Excel (bản trống và bản đã điền), bản vẽ PDF khổ A3 và DXF."
+    },
+    {
+      "ma": "C45",
+      "ten": "Kết cấu thép",
+      "video": 5,
+      "phut": 15,
+      "ly_thuyet": "G45",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Kê khối lượng của một nhà thép từ bản gia công",
+        "Đo cụm bu lông neo, kết luận được đổ, được lắp cột hay phải giữ lại",
+        "Lập thứ tự siết và nhật ký kiểm một mối nối bu lông",
+        "Lập bảng tính lực từng hàng bu lông và đường hàn để đưa kỹ sư duyệt",
+        "Tính tải cẩu, lập phiếu cho phép thả cẩu của gian đầu"
+      ],
+      "kem": "Hướng dẫn PDF 67 trang, 10 tệp Excel (bản trống và bản đã điền), bản vẽ PDF khổ A3 và DXF."
     }
   ]
 }
