@@ -6,28 +6,32 @@
       "dich": "Tự lo trọn một công việc quen",
       "viec": ["Theo một tổ đội: thép, cốp pha, bê tông, hoàn thiện", "Đọc bản vẽ rồi đi kiểm tại chỗ", "Giữ an toàn cho mình và cho thợ"],
       "dat": ["Kiểm một ô sàn trước khi đổ mà không sót lỗi chính", "Ghi nhật ký ngày đủ người, máy, khối lượng, thời tiết", "Biết lúc nào phải dừng việc và báo ai"],
-      "nen": ["XV", "HV", "G17", "G18", "G19"], "them": [], "combo": ["COMBO3"]
+      "nen": ["XV", "HV", "G17", "G18", "G19"], "them": [], "combo": ["COMBO3"],
+      "full": {"lt": 899000, "mo_lt": "2027-01-09T07:00:00+07:00", "ct": 1490000, "them": []}
     },
     {
       "so": 2, "ten": "Giám sát", "nam": "khoảng 1,5 đến 3 năm", "cau": "Giữ trọn một phần việc, tự ký hồ sơ",
       "dich": "Lên giám sát chính",
       "viec": ["Lập kế hoạch tuần cho tổ đội", "Nghiệm thu, làm hồ sơ chất lượng", "Đo khối lượng, xác nhận thanh toán đội"],
       "dat": ["Đi nghiệm thu với tư vấn mà không phải làm lại lần hai", "Bóc khối lượng một tầng, giải thích được phần lệch", "Báo chậm trước khi chậm, kèm cách bù"],
-      "nen": ["G1", "G22", "G4", "G2", "G3", "G40"], "them": ["G15", "G29", "G32", "G38", "G39", "G41", "G43", "G44"], "combo": []
+      "nen": ["G1", "G22", "G4", "G2", "G3", "G40"], "them": ["G15", "G29", "G32", "G38", "G39", "G41", "G43", "G44", "G45"], "combo": [],
+      "full": {"lt": 2990000, "mo_lt": "2027-01-11T07:00:00+07:00", "ct": 5990000, "them": []}
     },
     {
       "so": 3, "ten": "Giám sát chính", "nam": "khoảng 3 đến 5 năm", "cau": "Giữ cả khu vực, nhiều đội cùng lúc",
       "dich": "Lên chỉ huy phó",
       "viec": ["Điều phối nhiều tổ đội và thầu phụ", "Lập biện pháp, giữ chu kỳ tầng", "Kèm kỹ sư mới, họp giao ban"],
       "dat": ["Lập biện pháp một hạng mục và bảo vệ được trước tư vấn", "Chia cẩu, vận thăng, mặt bằng cho nhiều đội không chồng nhau", "Lập được ngân sách cho phần việc mình giữ"],
-      "nen": ["G5", "G7", "G8", "G11", "G10", "G24", "G30"], "them": ["G9", "G20", "G21", "G26", "G27", "G28", "G31", "G33", "G35", "G36", "G37", "G46", "G47", "G48"], "combo": []
+      "nen": ["G5", "G7", "G8", "G11", "G10", "G24", "G30"], "them": ["G9", "G20", "G21", "G26", "G27", "G28", "G31", "G33", "G35", "G36", "G37", "G46", "G47", "G48"], "combo": [],
+      "full": {"lt": 4990000, "mo_lt": "2027-01-11T07:00:00+07:00", "ct": 8990000, "them": []}
     },
     {
       "so": 4, "ten": "Chỉ huy phó", "nam": "khoảng 5 đến 7 năm", "cau": "Quyết bằng tiền, ngày và con người",
       "dich": "Lên chỉ huy trưởng",
       "viec": ["Giữ ngân sách và dòng tiền công trường", "Hợp đồng, phát sinh, gia hạn", "Dựng và dẫn dắt ban chỉ huy"],
       "dat": ["Nói được một tháng chậm tốn bao nhiêu tiền", "Lập hồ sơ phát sinh đủ căn cứ, đúng hạn báo", "Có người thay được mình ở từng vị trí"],
-      "nen": ["G42", "G6", "G13", "G14", "G16", "G12"], "them": ["G23", "G34"], "combo": []
+      "nen": ["G42", "G6", "G13", "G14", "G16", "G12"], "them": ["G23", "G34"], "combo": [],
+      "full": {"lt": 3490000, "mo_lt": "2027-01-09T07:00:00+07:00", "ct": 6490000, "them": ["G25"]}
     }
   ],
   "sau": {

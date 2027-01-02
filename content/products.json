@@ -970,6 +970,28 @@
    "Nghiệm thu, danh sách lỗi và giữ thành phẩm"
   ]
  },
+ "G45": {
+  "name": "Gói 45 – Kết cấu thép",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G45"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Một nhà thép gồm những gì và lực đi đường nào",
+   "Đọc bản vẽ thép: từ bản bố trí đến bản gia công",
+   "Vật liệu: thép, que hàn, bu lông, sơn",
+   "Kiểm tra tại xưởng gia công",
+   "Bu lông neo: đặt, giữ và nghiệm thu trước khi đổ",
+   "Bu lông cường độ cao: siết đủ lực, không siết đủ đau tay",
+   "Hàn và kiểm tra không phá hủy",
+   "Tính nhanh một liên kết",
+   "Lắp dựng: chọn cẩu, trình tự và lúc nào được thả móc",
+   "An toàn trên cao, lợp mái, sơn chống cháy và hồ sơ hoàn thành"
+  ]
+ },
  "G46": {
   "name": "Gói 46 – Phối hợp xây dựng và cơ điện",
   "price": 499000,

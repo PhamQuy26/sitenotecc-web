@@ -69,6 +69,14 @@ a{color:#f5c400}[hidden]{display:none}
       document.head.appendChild(css);
       var cho = function (t, ch) { var d = document.createElement('div'); d.className = 'sn-cho'; d.dataset.ch = ch; d.innerHTML = '<h3>' + t.t + '</h3><div class="pr" style="font-weight:800;color:var(--or);font-size:20px">' + vnd(t.g) + ' <s style="color:var(--mut);font-size:14px;font-weight:400">' + vnd(t.cu) + '</s></div><p>' + t.v + ' video thực hành, kèm trọn gói Lý thuyết cùng chủ đề. ' + (t.mo > nay ? 'Mở ngày ' + t.n + '.' : 'Sắp mở.') + '</p>'; ra.appendChild(d); };
 
+      // Combo full của chặng: đang bán thì hiện thẻ của máy chủ, chưa mở thì hiện ô giới thiệu giá và ngày
+      var full = function (f, ch) {
+        if (the[f.c]) { them(f.c, ch); return; }
+        var d = document.createElement('div'); d.className = 'sn-cho'; d.dataset.ch = ch;
+        d.innerHTML = '<h3>' + f.ten + '</h3><div class="pr" style="font-weight:800;color:var(--or);font-size:20px">' + vnd(f.gia) + '</div><p>' + f.sub + '. Mua lẻ từng gói: ' + f.le + '.</p><p>' + f.nut.charAt(0).toUpperCase() + f.nut.slice(1) + '.</p>';
+        ra.appendChild(d);
+      };
+
       // Chặng 5 mới giới thiệu, chưa có gói
       function sau() { o('', '<h3>Chặng ' + D.sau.so + ' · ' + D.sau.ten + '</h3><p>' + D.sau.cau + ' (' + D.sau.nam + '). Sẽ giới thiệu sau.</p>', D.sau.so); }
       o('sn-lop sn-lt', '<b>Lớp 1 · Học trước</b><h3>Lý thuyết</h3><p>Hiểu việc: nguyên tắc, cách tính, sơ đồ và ví dụ. Đây là nền cho lớp Cầm tay chỉ việc.</p>');
@@ -76,6 +84,7 @@ a{color:#f5c400}[hidden]{display:none}
         var s = sap(x.ma);
         o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3><p>' + x.cau + ' (' + x.nam + ').</p>' + dong(s), x.so);
         x.ma.forEach(function (c) { them(c, x.so); });
+        full(x.full[0], x.so);
       });
       sau();
       var m = sap(D.moi);
@@ -90,6 +99,7 @@ a{color:#f5c400}[hidden]{display:none}
           var a = c.filter(function (k) { return x.ma.indexOf(nen(k)) >= 0; }), b = tay.filter(function (t) { return x.ma.indexOf(nen(t.c)) >= 0; });
           o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3>' + (a.length || b.length ? '' : '<p>Đang biên soạn. Bạn học lớp Lý thuyết của chặng này trước để có nền.</p>'), x.so);
           a.forEach(function (k) { them(k, x.so); }); b.forEach(function (t) { cho(t, x.so); });
+          full(x.full[1], x.so);
         });
         sau();
       }

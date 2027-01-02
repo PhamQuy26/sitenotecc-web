@@ -422,8 +422,47 @@ def dong_sap_mo(g):
             f'<span class="tag soon">{"Mở " + format(mo, "%d/%m") if NOW < mo else "Sắp mở"}</span></li>')
 
 
+def gia_luc(p, t):
+    """Giá áp dụng ở thời điểm t (cùng cách tính với priceOf_ của trang bán)."""
+    if p.get('presale') and t <= PRESALE_END:
+        return p['presale']
+    mo = p['mo_dt']
+    if (p.get('giaMo') or p.get('uuDai')) and mo and t < mo + timedelta(days=14):
+        return (p.get('giaMo') or p['price']) - (p.get('uuDai') or 0)
+    return p['price']
+
+
+# Combo full theo chặng: khai ở lo-trinh.json ("full"), phải khớp CHANG_GOI / FULL_CHANG trong Apps Script (mã L1–L4, T1–T4).
+FULL_CT_BAN = False  # True khi combo Cầm tay chỉ việc đã mở trên trang bán
+FULL_CT_DU_KIEN = '20/01'
+CHENH_CT = 400000  # giá niêm yết gói Cầm tay = Lý thuyết cùng số + 400k (anh duyệt 26/12)
+
+
+def full_chang(x, P):
+    """Hai combo full của một chặng: mã, số gói, giá, giá mua lẻ cộng lại, ngày mở."""
+    f = x['full']
+    ma = [c for c in x['nen'] + x['them'] if c != 'HV'] + f['them']
+    mo = datetime.fromisoformat(f['mo_lt'])
+    t = max(NOW, mo)
+    nay, niem = sum(gia_luc(P[c], t) for c in ma), sum(P[c]['price'] for c in ma)
+    chu = f'{len(ma)} gói' + (', gồm cả gói AI cho kỹ sư' if 'G25' in f['them'] else '') + (', không gồm Hội viên' if 'HV' in x['nen'] else '')
+    le = (f'{vnd(nay)} theo giá mở bán, ' if nay < niem else '') + f'{vnd(niem)} theo giá niêm yết'
+    return {'n': len(ma), 'ma': ma,
+            'lt': {'c': f'L{x["so"]}', 'ten': f'Full Lý thuyết chặng {x["so"]}', 'gia': f['lt'], 'le': le, 'mo': mo, 'ban': NOW >= mo,
+                   'nut': f'mở {mo:%d/%m}', 'sub': chu},
+            'ct': {'c': f'T{x["so"]}', 'ten': f'Full Cầm tay chỉ việc chặng {x["so"]}', 'gia': f['ct'],
+                   'le': f'{vnd(niem + CHENH_CT * len(ma))} theo giá niêm yết', 'ban': FULL_CT_BAN,
+                   'nut': f'mở khi đủ gói, dự kiến {FULL_CT_DU_KIEN}', 'sub': f'{len(ma)} gói, kèm {len(ma)} gói Lý thuyết cùng số'}}
+
+
+def full_dong(o):
+    nut = f'<a href="{SHOP}?p={o["c"]}">Đăng ký combo</a>' if o['ban'] else o['nut']
+    return f'<p class="combo"><b>{o["ten"]}</b> ({o["sub"]}): <b>{vnd(o["gia"])}</b> · {nut}<br><small>Mua lẻ từng gói: {o["le"]}</small></p>'
+
+
 def hai_lop(x, P, h='h3'):
     """Hai lớp gói của một chặng: Lý thuyết (nền) rồi Cầm tay chỉ việc."""
+    full = full_chang(x, P)
     combo = ''
     for c in x['combo']:
         p = P[c]
@@ -445,9 +484,9 @@ def hai_lop(x, P, h='h3'):
     xem = f'<p class="cho"><a href="{CAM_TAY_URL}">Xem thử cách dạy Cầm tay chỉ việc ›</a></p>' if SAP_MO['bat'] else ''
     return f'''<div class="hai-lop">
 <div class="lop lt"><p class="lop-so">Lớp 1 · Học trước</p><{h}>Lý thuyết</{h}><p class="lop-mt">Hiểu việc: nguyên tắc, cách tính, lỗi hay gặp. Đây là nền cho lớp 2.</p>
-<ul class="goi-ds">{"".join(dong_goi(P[c]) for c in x["nen"])}</ul>{combo}{them}</div>
+<ul class="goi-ds">{"".join(dong_goi(P[c]) for c in x["nen"])}</ul>{them}{full_dong(full["lt"])}{combo}</div>
 <div class="lop ct"><p class="lop-so">Lớp 2 · Học tiếp</p><{h}>Cầm tay chỉ việc</{h}><p class="lop-mt">Tự làm được: mở máy, làm từng bước theo video. Mỗi gói kèm trọn gói Lý thuyết cùng chủ đề.</p>
-{ct}{xem}</div>
+{ct}{full_dong(full["ct"])}{xem}</div>
 </div>'''
 
 
@@ -686,7 +725,14 @@ def build_goi(P):
                    + (f' <a href="{CAM_TAY_URL}">Xem video thử ›</a>' if SAP_MO['bat'] else '') + '</p></section>'
                    + ''.join(f'<h3 id="cam-tay-{x["so"]}">{e(ten_chang(x))}</h3>{ct_sap(x["so"])}' for x in CHANG)
                    + khoi([t for t in NHOM_C if t[0] == 'Dùng ở mọi chặng'], 'cam-tay'))
-    sections = bang + ly_thuyet + cam_tay
+    def o_full(o):
+        nut = f'<a href="{SHOP}?p={o["c"]}">Đăng ký</a>' if o['ban'] else o['nut'][0].upper() + o['nut'][1:]
+        return f'<td><b class="price">{vnd(o["gia"])}</b><small>{o["sub"]}</small><small>Mua lẻ: {o["le"]}</small><small>{nut}</small></td>'
+    ca_chang = ('<h2 id="ca-chang">Mua trọn một chặng</h2><p>Học hết các gói của một chặng thì mua combo rẻ hơn mua lẻ từng gói.</p>'
+                '<div class="cuon"><table class="hai-chieu ca-chang"><thead><tr><th>Chặng nghề</th><th class="lt">Full Lý thuyết</th><th class="ct">Full Cầm tay chỉ việc</th></tr></thead><tbody>'
+                + ''.join(f'<tr><td><b>{e(ten_chang(x))}</b></td>{o_full(full_chang(x, P)["lt"])}{o_full(full_chang(x, P)["ct"])}</tr>' for x in CHANG)
+                + '</tbody></table></div>')
+    sections = bang + ca_chang + ly_thuyet + cam_tay
     combos = [P[c] for c in ['COMBO3', 'STHV', 'STXV', 'SOTAY', 'HV'] if c in P]
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{LT["combo_cho"].get(p["code"], "")}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
     body = f'''<section class="wrap">
@@ -987,7 +1033,8 @@ def lo_trinh_dang_ky(P):
     """Dữ liệu để tools/dang-ky.html xếp các gói đang bán theo hai lớp và các chặng nghề."""
     mo = datetime.fromisoformat(SAP_MO['mo'])
     return {
-        'chang': [{'so': x['so'], 'ten': x['ten'], 'cau': x['cau'], 'nam': x['nam'], 'ma': x['nen'] + x['them'] + x['combo']} for x in CHANG],
+        'chang': [{'so': x['so'], 'ten': x['ten'], 'cau': x['cau'], 'nam': x['nam'], 'ma': x['nen'] + x['them'] + x['combo'],
+                   'full': [{k: o[k] for k in ('c', 'ten', 'gia', 'le', 'nut', 'sub')} for o in (full_chang(x, P)['lt'], full_chang(x, P)['ct'])]} for x in CHANG],
         'sau': {k: CHANG_SAU[k] for k in ('so', 'ten', 'cau', 'nam')},
         'moi': LT['moi_chang'],
         'le': ['SOTAY', 'STHV', 'STXV'],

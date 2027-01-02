@@ -185,6 +185,7 @@ footer .copy{display:block;margin-top:16px;color:#8fa3ba}
 h3[id^=ly-thuyet],h3[id^=cam-tay]{font-size:1.3rem;color:var(--navy);scroll-margin-top:80px;margin-top:1.4em}
 .chang-mt{margin:-.2em 0 .7em;color:var(--mut)}
 .hai-chieu small{display:block;font-weight:400;color:var(--mut)}
+.hai-chieu .price{font-size:1.02rem;white-space:nowrap}@media(max-width:600px){.ca-chang th,.ca-chang td{padding:8px 6px;overflow-wrap:anywhere}.ca-chang{table-layout:fixed;min-width:0!important;width:100%}.ca-chang th:first-child{width:21%}.ca-chang small{font-size:.76rem}}
 .hai-chieu th.lt{background:var(--lt-nen);border-top:4px solid var(--lt)}.hai-chieu th.ct{background:var(--ct-nen);border-top:4px solid var(--org)}
 .hai-chieu td{vertical-align:middle}.hai-chieu td a{font-weight:700}
 @media(max-width:860px){.hai-lop{grid-template-columns:minmax(0,1fr)}}
