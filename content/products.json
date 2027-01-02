@@ -989,6 +989,30 @@
    "Chèn kín, chạy thử, phòng cháy và mười lỗi hay gặp"
   ]
  },
+ "G47": {
+  "name": "Gói 47 – Tính toán biện pháp thi công",
+  "price": 499000,
+  "giaMo": 299000,
+  "mo": "2027-01-11T07:00:00+07:00",
+  "items": [
+   "G47"
+  ],
+  "khong_excel": true,
+  "lessons": [
+   "Tải trọng và ba câu hỏi của mọi bài tính",
+   "Cốp pha sàn: đi từ ván xuống cây chống",
+   "Cốp pha đáy dầm và thành dầm",
+   "Cốp pha cột và vách: áp lực bê tông tươi",
+   "Tường tầng hầm một mặt cốp pha và hệ chống xiên",
+   "Chống lại nhiều tầng",
+   "Sàn tiếp liệu",
+   "Móng và gông cẩu tháp: đọc phản lực, đi hết đường truyền lực",
+   "Đặt thiết bị nặng lên sàn: sàn có chịu được không",
+   "Kiểm tra dầm, sàn và thép tại mạch ngừng",
+   "Trình bày thuyết minh cho người duyệt đọc được",
+   "Bài tập tổng hợp: soát một thuyết minh có 10 lỗi"
+  ]
+ },
  "G48": {
   "name": "Gói 48 – Kỹ năng điều hành cho giám sát chính",
   "price": 499000,
