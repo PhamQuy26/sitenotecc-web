@@ -133,6 +133,7 @@
   ]
  },
  "FULL": {
+  "an": true,
   "name": "Trọn bộ 6 gói (Gói 1–6)",
   "price": 1290000,
   "presale": 990000,
@@ -421,6 +422,7 @@
   ]
  },
  "COMBO10": {
+  "an": true,
   "name": "Combo 10 gói đợt 2 (Gói 7–16)",
   "price": 2990000,
   "mo": "2027-01-09T07:00:00+07:00",
@@ -438,6 +440,7 @@
   ]
  },
  "FULL16": {
+  "an": true,
   "name": "Thẻ năm: xem cả 25 gói trong 12 tháng",
   "price": 4990000,
   "giaMo": 3990000,
@@ -1038,6 +1041,7 @@
   ]
  },
  "COMBO17": {
+  "an": true,
   "name": "Combo 17 gói đợt 4 và 5 (Gói 26–42)",
   "price": 3990000,
   "mo": "2027-01-09T07:00:00+07:00",

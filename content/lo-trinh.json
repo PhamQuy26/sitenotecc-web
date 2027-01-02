@@ -35,5 +35,5 @@
     "loi": "Chặng này sẽ được giới thiệu sau. Nếu bạn đang nhắm tới vị trí này, hãy học chắc các gói của chặng 4 trước."
   },
   "moi_chang": ["G25"],
-  "combo_cho": {"FULL": "2, 3, 4", "COMBO3": "1", "COMBO10": "2, 3, 4", "COMBO17": "2, 3, 4", "FULL16": "1, 2, 3, 4", "HV": "1, 2", "SOTAY": "1, 2", "STHV": "1, 2", "STXV": "1, 2"}
+  "combo_cho": {"COMBO3": "1", "HV": "1, 2", "SOTAY": "1, 2", "STHV": "1, 2", "STXV": "1, 2"}
 }

@@ -291,7 +291,8 @@ def render_blocks(blocks):
 
 # ---------------------------------------------------------------- data
 def load_products():
-    P = json.load(open(os.path.join(ROOT, 'content', 'products.json'), encoding='utf-8'))
+    # "an": true = đã dẹp, không hiện ở đâu trên web (giữ dòng để đối chiếu đơn cũ)
+    P = {k: v for k, v in json.load(open(os.path.join(ROOT, 'content', 'products.json'), encoding='utf-8')).items() if not v.get('an')}
     for k, v in MO_OVERRIDE.items():
         if k in P:
             P[k]['mo'] = v
@@ -686,14 +687,14 @@ def build_goi(P):
                    + ''.join(f'<h3 id="cam-tay-{x["so"]}">{e(ten_chang(x))}</h3>{ct_sap(x["so"])}' for x in CHANG)
                    + khoi([t for t in NHOM_C if t[0] == 'Dùng ở mọi chặng'], 'cam-tay'))
     sections = bang + ly_thuyet + cam_tay
-    combos = [P[c] for c in ['FULL', 'COMBO3', 'COMBO10', 'COMBO17', 'FULL16', 'HV', 'SOTAY', 'STHV', 'STXV'] if c in P]
+    combos = [P[c] for c in ['COMBO3', 'STHV', 'STXV', 'SOTAY', 'HV'] if c in P]
     rows = ''.join(f'<tr><td>{e(p["name"])}</td><td>{LT["combo_cho"].get(p["code"], "")}</td><td>{price_html(p)}</td><td>{status_html(p)}</td></tr>' for p in combos)
     body = f'''<section class="wrap">
 <h1>Các gói học</h1>
 <p class="lead">Có hai loại gói. Lý thuyết giúp bạn hiểu việc. Cầm tay chỉ việc giúp bạn tự làm ra được. Cả hai đều chia theo chặng nghề, nên bạn chỉ cần tìm đúng chặng của mình.</p>
 <p class="note">Chưa rõ mình ở chặng nào? <a href="/">Xem năm chặng của nghề</a>. Bấm vào từng gói để xem thử 5 trang đầu ebook và danh sách bài.</p>
 {sections}
-<h2>Combo, Thẻ năm và Hội viên</h2>
+<h2>Combo, Sổ tay và Hội viên</h2>
 <div class="cuon"><table class="price-table"><thead><tr><th>Sản phẩm</th><th>Chặng</th><th>Giá</th><th>Tình trạng</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="note">Giá và ngày mở bán trên trang đăng ký là chính xác nhất. Thanh toán bằng chuyển khoản QR, hệ thống tự xác nhận và gửi tài liệu qua Gmail. Xem <a href="/chinh-sach/">chính sách mua và xem</a>.</p>
 <p><a class="btn" href="{SHOP}">Đến trang đăng ký</a></p>

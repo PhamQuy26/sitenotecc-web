@@ -94,7 +94,7 @@ a{color:#f5c400}[hidden]{display:none}
         sau();
       }
       var con = thu.filter(function (k) { return !xong[k]; });
-      if (con.length) { o('sn-lop sn-kh', '<h3>Combo, Thẻ năm và Sổ tay</h3><p>Mua nhiều gói một lần, dùng cho nhiều chặng.</p>'); con.forEach(function (k) { them(k, 'x'); }); }
+      if (con.length) { o('sn-lop sn-kh', '<h3>Sổ tay và combo</h3><p>Dùng cho nhiều chặng.</p>'); con.forEach(function (k) { them(k, 'x'); }); }
       g.textContent = ''; g.appendChild(ra);
 
       var loc = document.createElement('div'); loc.className = 'sn-loc'; loc.setAttribute('role', 'group'); loc.setAttribute('aria-label', 'Lọc theo chặng nghề');
