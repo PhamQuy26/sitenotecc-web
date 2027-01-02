@@ -848,6 +848,12 @@ GAMES = [
      'mo_ta': '4 màn đọc bản vẽ rồi tự tay lắp cốt thép cột, vách, dầm, sàn, đúng trình tự ngoài công trường.'},
     {'path': '/tro-choi/lap-cop-pha/', 'img': 'og-game.png', 'ten': 'Lắp cốp pha',
      'mo_ta': '2 màn lên khuôn cột, dầm, sàn: cốp pha ván với giàn Ringlock, rồi cốp pha nhôm.'},
+    {'path': '/tro-choi/xay-trat/', 'img': 'og-game.png', 'ten': 'Xây trát tường',
+     'mo_ta': '2 màn xây tường gạch ống có cửa và lanh tô, rồi ghém mốc, trát hai lớp, gõ tìm chỗ bộp.'},
+    {'path': '/tro-choi/chong-tham/', 'img': 'og-game.png', 'ten': 'Chống thấm',
+     'mo_ta': '2 màn chống thấm cổ ống, sàn vệ sinh, mái, rồi dò nguồn và sửa ba chỗ đang thấm.'},
+    {'path': '/tro-choi/op-lat/', 'img': 'og-game.png', 'ten': 'Ốp lát đúng kỹ thuật',
+     'mo_ta': '2 màn chia gạch, ốp lát phòng vệ sinh và phòng khách, gõ tìm viên bộp trước khi bàn giao.'},
 ]
 
 
@@ -859,7 +865,7 @@ def game_cards():
 
 def build_games():
     page('/tro-choi/tat-ca/', 'Trò chơi cho kỹ sư xây dựng',
-         'Năm game miễn phí cho kỹ sư xây dựng: một đời kỹ sư, an toàn công trường, phong thủy nhà ở, lắp cốt thép và cốp pha. Chơi ngay trên điện thoại.',
+         'Tám game miễn phí cho kỹ sư xây dựng: một đời kỹ sư, an toàn, phong thủy, cốt thép, cốp pha, xây trát, chống thấm và ốp lát. Chơi ngay trên điện thoại.',
          f'''<section class="wrap"><h1>Trò chơi</h1>
 <p class="lead">Học nghề bằng cách chơi. Miễn phí, chơi ngay trên điện thoại, không cần đăng ký.</p>
 {game_cards()}{gift_box("tro-choi")}</section>''', og_img='/tro-choi/og-game.png')
