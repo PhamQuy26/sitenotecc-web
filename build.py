@@ -638,8 +638,13 @@ def goi_card(p):
             f'{" · " + str(n) + " bài" if n else ""}</span><b>{e(short_name(p))}</b>{status_html(p)}</div></a>')
 
 
-def sap_mo_tag(co_ngay=True):
-    mo = datetime.fromisoformat(SAP_MO['mo'])
+def ngay_mo_c(ma=None):
+    """Ngày mở của một gói Cầm tay: lấy theo products.json, không có thì theo ngày chung."""
+    return _MO_C.get(ma) or datetime.fromisoformat(SAP_MO['mo'])
+
+
+def sap_mo_tag(co_ngay=True, ma=None):
+    mo = ngay_mo_c(ma)
     return f'<span class="tag soon">Sắp mở{" " + dmy(mo) if co_ngay and NOW < mo else " bán"}</span>'
 
 
@@ -647,7 +652,7 @@ def sap_mo_the(goi=None):
     return '<div class="cards">' + ''.join(
         f'<a class="card" href="{CAM_TAY_URL}#{g["ma"].lower()}"><span class="kick">Cầm tay chỉ việc</span><b>{e(g["ten"])}</b>'
         f'<span class="sub">{g["video"]} video thực hành, khoảng {g["phut"]} phút, kèm trọn gói Lý thuyết cùng chủ đề</span>'
-        f'<span><span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span></span>{sap_mo_tag()}</a>'
+        f'<span><span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span></span>{sap_mo_tag(ma=g["ma"])}</a>'
         for g in goi or SAP_C) + '</div>'
 
 
@@ -655,30 +660,30 @@ def build_cam_tay(P):
     if not SAP_MO['bat']:
         return
     mo = datetime.fromisoformat(SAP_MO['mo'])
-    cuoi = mo + timedelta(days=13)
     khoi = ''
-    for g in SAP_MO['goi']:
+    for g in sorted(SAP_MO['goi'], key=lambda g: ngay_mo_c(g['ma'])):
+        mo_g = ngay_mo_c(g['ma'])
         lt = P[g['ly_thuyet']]
         dang = g['ma'] in MA_C
         gia = (f'{price_html(P[g["ma"]])} {status_html(P[g["ma"]])}' if dang else
-               f'<span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span> {sap_mo_tag()}'
-               f'<small>Giá mở bán {vnd(g["gia_mo"])} trong 14 ngày đầu' + (f' (từ {dmy(mo)} đến {dmy(cuoi)})' if NOW < mo else '') + f', sau đó {vnd(g["gia"])}.</small>')
+               f'<span class="price">{vnd(g["gia_mo"])}</span> <span class="was">{vnd(g["gia"])}</span> {sap_mo_tag(ma=g["ma"])}'
+               f'<small>Giá mở bán {vnd(g["gia_mo"])} trong 14 ngày đầu' + (f' (từ {dmy(mo_g)} đến {dmy(mo_g + timedelta(days=13))})' if NOW < mo_g else '') + f', sau đó {vnd(g["gia"])}.</small>')
         nut = f'<p><a class="btn" href="{SHOP}?p={g["ma"]}">Đăng ký gói này</a> <a href="{goi_path(P[g["ma"]])}">Xem danh sách bài ›</a></p>' if dang else ''
         khoi += f'''<section class="blk" id="{g["ma"].lower()}"><h2>{e(g["ten"])}</h2>
 <div class="buy">{gia}</div>{nut}
 <p><b>Học xong, bạn tự làm được:</b></p><ul class="check">{"".join(f"<li>{e(x)}</li>" for x in g["lam_duoc"])}</ul>
 <p><b>Trong gói:</b> {g["video"]} video thực hành, khoảng {g["phut"]} phút. {e(g["kem"])}</p>
-<p>Kèm trọn <a href="{goi_path(lt)}">{e(lt["name"])}</a> của nhóm Lý thuyết ({len(lt["lessons"])} video, ebook và Excel).</p>
+<p>Kèm trọn <a href="{goi_path(lt)}">{e(lt["name"])}</a> của nhóm Lý thuyết ({len(lt["lessons"])} video, {"ebook" if lt.get("khong_excel") else "ebook và Excel"}).</p>
 {f'<p class="note">{e(g["luu_y"])}</p>' if g.get("luu_y") else ""}</section>'''
     clip = ''
     if SAP_MO['clip']:
         clip = '<h2>Xem thử cách dạy</h2><p>Bốn đoạn ngắn, mỗi đoạn làm một việc cụ thể trên Excel hoặc Microsoft Project.</p><div class="clips">' + ''.join(
             f'<div><video controls playsinline preload="none" poster="/static/clip/{e(v)}.jpg" src="/static/clip/{e(v)}.mp4" aria-label="{e(t)}"></video><p class="cap">{e(t)}</p></div>'
             for t, v in SAP_MO['clip']) + '</div>'
-    tinh = (f'Ba gói đầu tiên mở bán {"07:00 ngày " + dmy(mo) if NOW < mo else "thời gian tới"}. Hiện chưa nhận đăng ký.' if not MA_C else
+    tinh = (f'Các gói đầu tiên mở bán {"07:00 ngày " + dmy(mo) if NOW < mo else "thời gian tới"}. Hiện chưa nhận đăng ký.' if not MA_C else
             'Các gói đã mở bán có nút Đăng ký ngay bên dưới.' + (' Gói ghi "Sắp mở" chưa nhận đăng ký.' if SAP_C else ''))
     page(CAM_TAY_URL, 'Cầm tay chỉ việc: học theo từng bước trên một công việc cụ thể',
-         'Ba gói Cầm tay chỉ việc cho sinh viên và tân kỹ sư xây dựng: khối lượng và thanh toán, tiến độ trên MS Project, ngân sách và chi phí.',
+         'Các gói Cầm tay chỉ việc cho sinh viên và tân kỹ sư xây dựng: khối lượng, tiến độ trên MS Project, chi phí, BIM, bản vẽ shop, hoàn thiện, AI.',
          f'''<section class="wrap narrow post">
 <p class="crumb"><a href="/goi/">Các gói học</a> › Cầm tay chỉ việc</p>
 <h1>Cầm tay chỉ việc</h1>
@@ -687,7 +692,7 @@ def build_cam_tay(P):
 {clip}{khoi}
 <p class="note">Hình trong video là màn hình dựng lại, giọng đọc do máy tạo (AI). Số liệu là ví dụ để học.</p>
 <p>Muốn học ngay phần nguyên tắc và cách tính? <a href="/goi/">Xem các gói Lý thuyết</a>.</p>
-<p class="note">Có câu hỏi về ba gói này? <a href="{SHOP}?p=HOI">Hỏi tại đây</a></p>
+<p class="note">Có câu hỏi về các gói này? <a href="{SHOP}?p=HOI">Hỏi tại đây</a></p>
 {gift_box("cam-tay-chi-viec")}</section>''')
 
 

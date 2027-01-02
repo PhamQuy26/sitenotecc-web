@@ -1189,5 +1189,139 @@
    "Lập bảng tiến độ 51 dòng trên Microsoft Project",
    "Theo dõi tiến độ 51 dòng qua hai kỳ cập nhật"
   ]
+ },
+ "C12": {
+  "name": "Cầm tay chỉ việc 12 – BIM cho kỹ sư thi công",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-12T07:00:00+07:00",
+  "items": [
+   "C12",
+   "G12"
+  ],
+  "lessons": [
+   "Tìm ba chỗ khó thi công trên mô hình",
+   "Rút kế hoạch triển khai BIM còn một trang",
+   "Chia mô hình và đặt tên file cho cả tòa nhà",
+   "Bốn ngăn hồ sơ và bảy điểm kiểm trước khi chia sẻ",
+   "Lọc điểm xung đột và chốt trong một buổi họp",
+   "Soát bản vẽ lỗ chờ với mô hình, lập yêu cầu làm rõ",
+   "Ghép cây thép 11,7 m và tô màu tiến độ theo khu",
+   "Làm tờ trình tự lắp bằng sáu khung hình cho tổ đội"
+  ]
+ },
+ "C25": {
+  "name": "Cầm tay chỉ việc 25 – AI cho kỹ sư xây dựng",
+  "price": 1399000,
+  "giaMo": 1199000,
+  "mo": "2027-01-12T07:00:00+07:00",
+  "items": [
+   "C25",
+   "G25"
+  ],
+  "lessons": [
+   "Xếp 12 việc trong tuần: giao AI hay tự làm",
+   "Cài công cụ AI an toàn và tính có đáng trả tiền",
+   "Che 11 chỗ lộ tên trước khi đưa cho AI",
+   "Viết lại một câu lệnh yếu thành lệnh dùng được",
+   "Hỏi chỉ dẫn kỹ thuật, lập danh mục kiểm tra có số trang",
+   "Bắt lỗi AI đọc nhầm bản vẽ, soát bảng thống kê thép",
+   "Tìm bốn lỗi giấu trong bảng Excel",
+   "Biến 10 phút chép lời thành biên bản một trang",
+   "Tính khối lượng một sàn, thử lại bằng ba cách",
+   "Tra một quy định tới tận văn bản gốc",
+   "Giao AI lập báo cáo tuần từ một thư mục",
+   "Dựng trợ lý riêng cho ban chỉ huy",
+   "Thử công cụ đếm khối lượng trên một tầng đã chốt số",
+   "30 ngày đưa AI vào việc, đo số giờ bớt được"
+  ]
+ },
+ "C43": {
+  "name": "Cầm tay chỉ việc 43 – Bản vẽ shop và phối hợp bộ môn",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-12T07:00:00+07:00",
+  "items": [
+   "C43",
+   "G43"
+  ],
+  "lessons": [
+   "Chồng ba bản vẽ, lập danh sách chỗ vênh",
+   "Mặt bằng lỗ mở và chi tiết chờ",
+   "Khai triển thép một dầm tại nút",
+   "Chia gạch phòng vệ sinh",
+   "Mặt bằng trần một căn",
+   "Theo dõi trình duyệt và phiên bản"
+  ]
+ },
+ "C44": {
+  "name": "Cầm tay chỉ việc 44 – Hoàn thiện nâng cao",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-12T07:00:00+07:00",
+  "items": [
+   "C44",
+   "G44"
+  ],
+  "lessons": [
+   "Kế hoạch hoàn thiện một tầng",
+   "Vật tư trần và vách một phòng",
+   "Đo ô chờ, quyết định đặt cửa",
+   "Nghiệm thu trần trước khi đóng tấm",
+   "Bảng ranh giới các thầu",
+   "Đi kiểm một căn"
+  ]
+ },
+ "C46": {
+  "name": "Cầm tay chỉ việc 46 – Phối hợp xây dựng và cơ điện",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-12T07:00:00+07:00",
+  "items": [
+   "C46",
+   "G46"
+  ],
+  "lessons": [
+   "Ma trận trách nhiệm",
+   "Kiểm lỗ chờ một tầng",
+   "Xếp ống trên mặt cắt hành lang",
+   "Ghép tiến độ chung",
+   "Kiểm trước khi chạy thử"
+  ]
+ },
+ "C26": {
+  "name": "Cầm tay chỉ việc 26 – Sàn cáp dự ứng lực: từ lắp cáp đến bơm vữa",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-14T07:00:00+07:00",
+  "items": [
+   "C26",
+   "G26"
+  ],
+  "lessons": [
+   "Vạch đường cáp, lập phiếu con kê",
+   "Soát một biện pháp cáp",
+   "Nghiệm thu đường cáp trước khi đổ",
+   "Kéo cáp và ghi phiếu kéo",
+   "Trộn thử và bơm vữa một khu",
+   "Gom bộ hồ sơ sàn cáp của một ô sàn"
+  ]
+ },
+ "C48": {
+  "name": "Cầm tay chỉ việc 48 – Kỹ năng điều hành cho giám sát chính",
+  "price": 899000,
+  "giaMo": 699000,
+  "mo": "2027-01-16T07:00:00+07:00",
+  "items": [
+   "C48",
+   "G48"
+  ],
+  "lessons": [
+   "Bảng việc tuần",
+   "Phiếu giao việc",
+   "Nguyên nhân gốc một lần chậm",
+   "Họp 30 phút",
+   "Chuẩn bị đàm phán phát sinh"
+  ]
  }
 }

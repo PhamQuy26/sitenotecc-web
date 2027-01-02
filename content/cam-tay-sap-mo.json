@@ -70,6 +70,130 @@
         "Dự báo lợi nhuận, xử lý phát sinh"
       ],
       "kem": "Hướng dẫn PDF 77 trang, Excel 17 trang tính: bản trống và bản đã điền."
+    },
+    {
+      "ma": "C12",
+      "ten": "BIM cho kỹ sư thi công",
+      "video": 8,
+      "phut": 28,
+      "ly_thuyet": "G12",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Tìm chỗ khó thi công trên mô hình ba chiều, không cần biết dựng hình",
+        "Rút kế hoạch triển khai BIM còn một trang",
+        "Chia mô hình, đặt tên file, kiểm bảy điểm trước khi chia sẻ",
+        "Lọc báo cáo xung đột và chốt từng việc trong một buổi họp",
+        "So bản vẽ lỗ chờ với mô hình, lập yêu cầu làm rõ"
+      ],
+      "kem": "Hướng dẫn PDF 120 trang, 23 tệp Excel, mô hình xem ngay bằng trình duyệt, tệp IFC và DXF để tập.",
+      "phan_mem": "mô hình và Excel"
+    },
+    {
+      "ma": "C25",
+      "ten": "AI cho kỹ sư xây dựng",
+      "video": 14,
+      "phut": 37,
+      "ly_thuyet": "G25",
+      "gia_mo": 1199000,
+      "gia": 1399000,
+      "lam_duoc": [
+        "Chọn việc nào giao cho AI, việc nào phải tự làm",
+        "Che tên, số liệu nhạy cảm trước khi đưa tài liệu cho AI",
+        "Viết câu lệnh năm phần dùng được ngay",
+        "Bắt lỗi AI đọc nhầm bản vẽ, soát bảng khối lượng trước khi ký",
+        "Giao AI lập biên bản họp, báo cáo tuần rồi kiểm lại kết quả"
+      ],
+      "kem": "Hướng dẫn PDF 195 trang, 39 tệp Excel, câu lệnh mẫu, hồ sơ hai tuần ví dụ để tập.",
+      "luu_y": "Giá công cụ AI và quy định trong bài tính tới 01/01/2027. Gói không kèm tài khoản công cụ AI.",
+      "phan_mem": "công cụ AI và Excel"
+    },
+    {
+      "ma": "C43",
+      "ten": "Bản vẽ shop và phối hợp bộ môn",
+      "video": 6,
+      "phut": 32,
+      "ly_thuyet": "G43",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Chồng ba bản vẽ, lập danh sách chỗ không khớp",
+        "Vẽ mặt bằng lỗ mở và chi tiết chờ của một tầng",
+        "Khai triển thép một dầm ba nhịp, lập bảng cắt",
+        "Chia gạch phòng vệ sinh, bố trí trần một căn hộ",
+        "Theo dõi hồ sơ trình duyệt, không để bản cũ ở công trường"
+      ],
+      "kem": "Hướng dẫn PDF 128 trang, 12 tệp Excel, 21 bản vẽ DXF, bản vẽ PDF khổ A3.",
+      "luu_y": "Bạn cần phần mềm mở được tệp DXF, ví dụ AutoCAD; gói không kèm phần mềm.",
+      "phan_mem": "bản vẽ và Excel"
+    },
+    {
+      "ma": "C44",
+      "ten": "Hoàn thiện nâng cao",
+      "video": 6,
+      "phut": 22,
+      "ly_thuyet": "G44",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập lịch hoàn thiện một tầng cho từng đội",
+        "Tính vật tư trần và vách thạch cao một phòng",
+        "Đo ô chờ, quyết định đặt cửa được hay phải sửa",
+        "Nghiệm thu trần trước khi đóng tấm",
+        "Lập bảng ranh giới các thầu, đi kiểm một căn hộ"
+      ],
+      "kem": "Hướng dẫn PDF 99 trang, 12 tệp Excel: bản trống để tự làm, bản đã điền để so lại."
+    },
+    {
+      "ma": "C46",
+      "ten": "Phối hợp xây dựng và cơ điện",
+      "video": 5,
+      "phut": 15,
+      "ly_thuyet": "G46",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập ma trận trách nhiệm giữa xây dựng và cơ điện",
+        "Kiểm lỗ chờ một tầng trước khi đổ bê tông",
+        "Xếp ống trên mặt cắt hành lang",
+        "Ghép tiến độ chung có năm điểm khóa",
+        "Kiểm đủ điều kiện trước khi chạy thử"
+      ],
+      "kem": "Hướng dẫn PDF 95 trang, 10 tệp Excel: bản trống để tự làm, bản đã điền để so lại."
+    },
+    {
+      "ma": "C26",
+      "ten": "Sàn cáp dự ứng lực: từ lắp cáp đến bơm vữa",
+      "video": 6,
+      "phut": 18,
+      "ly_thuyet": "G26",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Lập phiếu con kê, đo và kết luận từng con kê đạt hay phải chỉnh",
+        "Soát biện pháp cáp, lập phiếu hỏi lại nhà thầu",
+        "Nghiệm thu đường cáp theo mười điểm trước khi đổ",
+        "Ghi phiếu kéo từng tao, biết bó nào được cắt đuôi",
+        "Ghi nhật ký bơm vữa, gom bộ hồ sơ sàn cáp bảy mục"
+      ],
+      "kem": "Hướng dẫn PDF 94 trang, 12 tệp Excel (bản trống và bản đã điền), bản vẽ tập đọc dạng DXF và PDF, phiếu in mang ra công trường."
+    },
+    {
+      "ma": "C48",
+      "ten": "Kỹ năng điều hành cho giám sát chính",
+      "video": 5,
+      "phut": 16,
+      "ly_thuyet": "G48",
+      "gia_mo": 699000,
+      "gia": 899000,
+      "lam_duoc": [
+        "Xếp việc cả tuần vào một tờ giấy, biết việc nào giao cho người khác",
+        "Viết phiếu giao việc để đội làm đúng ngay lần đầu",
+        "Gọi tên từng ngày bị chậm, có giấy đi kèm",
+        "Điều hành một buổi họp 30 phút, chốt việc có tên, có ngày",
+        "Chuẩn bị giấy tờ và ba mức giá trước khi đàm phán phát sinh"
+      ],
+      "kem": "Hướng dẫn PDF 91 trang, 10 tệp Excel: bản trống để tự làm, bản đã điền để so lại."
     }
   ]
 }
