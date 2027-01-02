@@ -980,7 +980,6 @@ def build_static_pages(P, arts, nghe):
          f'''<section class="wrap narrow post">
 <h1>Về Site Note CC</h1>
 <p class="lead">“Site note” là cuốn sổ ghi chép ở công trường. Site Note CC gom những ghi chép đó thành bài học ngắn cho người mới vào nghề.</p>
-{anh("di-kiem", dau=True)}
 <h2>Chúng tôi là ai</h2>
 <p>Site Note CC do một nhóm quản lý dự án xây dựng dân dụng và công nghiệp biên soạn. Chúng tôi có hàng chục năm kinh nghiệm và đang làm việc tại những doanh nghiệp xây dựng thuộc nhóm đầu của Việt Nam, đi qua nhà cao tầng, tầng hầm sâu và nhà máy công nghiệp quy mô lớn.</p>
 <p>Nội dung lấy từ việc thật: biện pháp thi công, hồ sơ nghiệm thu, cách tính khối lượng, cách chạy tiến độ, những lỗi hay gặp và cách tránh. Đó là những điều chúng tôi ước mình được ai đó chỉ cho từ năm đầu đi làm.</p>
