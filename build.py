@@ -84,7 +84,7 @@ def page(path, title, desc, body, *, jsonld=None, og_img='/static/og.png', extra
 <meta property="og:image" content="{SITE}{og_img}">
 <meta name="theme-color" content="#13345a">
 <link rel="icon" href="/static/favicon.png">
-<link rel="stylesheet" href="/static/style.css?v=11">
+<link rel="stylesheet" href="/static/style.css?v=12">
 <script src="/static/dem.js?v=4" defer></script>
 {ld}{extra_head}
 </head>
@@ -438,6 +438,27 @@ FULL_CT_DU_KIEN = '20/01'
 CHENH_CT = 400000  # giá niêm yết gói Cầm tay = Lý thuyết cùng số + 400k (anh duyệt 26/12)
 
 
+SO_BAI_C = json.load(open(os.path.join(ROOT, 'content', 'cam-tay-so-bai.json'), encoding='utf-8'))
+
+
+def ma_cam_tay(g):
+    """Mã gói Cầm tay chỉ việc cùng số với gói Lý thuyết: G2 -> C2, XV -> CXV."""
+    return 'CXV' if g == 'XV' else 'C' + g[1:]
+
+
+def so_bai(c, P):
+    """Số bài của một gói: đếm danh sách bài thật; gói Cầm tay chưa nạp thì lấy content/cam-tay-so-bai.json."""
+    return len(P[c]['lessons']) if c in P and P[c].get('lessons') else SO_BAI_C[c]
+
+
+def kho_chang(x, P):
+    """Hàng hóa của một chặng theo hai lớp: {lt|ct: (số gói, số bài, số gói đang bán)}."""
+    lt = [c for c in x['nen'] + x['them'] if c != 'HV']
+    ct = [ma_cam_tay(c) for c in lt]
+    return {k: (len(ds), sum(so_bai(c, P) for c in ds), sum(1 for c in ds if (c in MA_C if la_c(c) else not P[c]['mo_dt'] or NOW >= P[c]['mo_dt'])))
+            for k, ds in (('lt', lt), ('ct', ct))}
+
+
 def full_chang(x, P):
     """Hai combo full của một chặng: mã, số gói, giá, giá mua lẻ cộng lại, ngày mở."""
     f = x['full']
@@ -445,14 +466,15 @@ def full_chang(x, P):
     mo = datetime.fromisoformat(f['mo_lt'])
     t = max(NOW, mo)
     nay, niem = sum(gia_luc(P[c], t) for c in ma), sum(P[c]['price'] for c in ma)
-    chu = f'{len(ma)} gói' + (', gồm cả gói AI cho kỹ sư' if 'G25' in ma else '') + (', không gồm Hội viên' if 'HV' in x['nen'] else '')
+    bai = sum(so_bai(c, P) for c in ma)
+    chu = f'{len(ma)} gói, {bai} bài' + (', gồm cả gói AI cho kỹ sư' if 'G25' in ma else '') + (', không gồm Hội viên' if 'HV' in x['nen'] else '')
     le = (f'{vnd(nay)} theo giá mở bán, ' if nay < niem else '') + f'{vnd(niem)} theo giá niêm yết'
     return {'n': len(ma), 'ma': ma,
             'lt': {'c': f'L{x["so"]}', 'ten': f'Full Lý thuyết chặng {x["so"]}', 'gia': f['lt'], 'le': le, 'mo': mo, 'ban': NOW >= mo,
                    'nut': f'mở {mo:%d/%m}', 'sub': chu},
             'ct': {'c': f'T{x["so"]}', 'ten': f'Full Cầm tay chỉ việc chặng {x["so"]}', 'gia': f['ct'],
                    'le': f'{vnd(niem + CHENH_CT * len(ma))} theo giá niêm yết', 'ban': FULL_CT_BAN,
-                   'nut': f'mở khi đủ gói, dự kiến {FULL_CT_DU_KIEN}', 'sub': f'{len(ma)} gói, kèm {len(ma)} gói Lý thuyết cùng số'}}
+                   'nut': f'mở khi đủ gói, dự kiến {FULL_CT_DU_KIEN}', 'sub': f'{len(ma)} gói, {sum(so_bai(ma_cam_tay(c), P) for c in ma)} bài thực hành, kèm {len(ma)} gói Lý thuyết cùng chủ đề'}}
 
 
 def full_dong(o):
@@ -705,21 +727,29 @@ def build_goi(P):
                     + '<div class="cards">' + ''.join(goi_card(P[c]) for c in codes) + '</div>')
         return out
 
-    def so_ct(n):
-        c, s = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
-        chu = ', '.join(([f'{len(c)} gói'] if c else []) + ([f'{len(s)} gói sắp mở'] if s else []))
-        return f'<a href="#cam-tay-{n}">{chu}</a>' if chu else '<span class="cho">Sắp mở</span>'
+    kho = {x['so']: kho_chang(x, P) for x in CHANG}
+    tong = {k: tuple(sum(v[k][i] for v in kho.values()) for i in range(3)) for k in ('lt', 'ct')}
+
+    def o_kho(n, bai, ban, neo=None):
+        so = f'{n} gói · {bai} bài'
+        tt = (f'<span class="k-ban">Đang bán {ban} gói</span>' if ban else '') + (f'<span class="k-sap">Sắp mở {n - ban} gói</span>' if n > ban else '')
+        return f'<td>{f"""<a href="#{neo}">{so}</a>""" if neo else f"<b>{so}</b>"}<small>{tt}</small></td>'
 
     def ct_sap(n):
         c, g = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
         the = '<div class="cards">' + ''.join(goi_card(P[m]) for m in c) + '</div>' if c else ''
-        return the + (sap_mo_the(g) if g else '') if c or g else '<p class="cho">Sắp mở. Bạn học các gói Lý thuyết của chặng này trước để có nền.</p>'
+        x = next(x for x in CHANG if x['so'] == n)
+        cho = [m for m in map(ma_cam_tay, (k for k in x['nen'] + x['them'] if k != 'HV')) if m not in c and m not in [s['ma'] for s in g]]
+        cho = (f'<details class="sap-ds"{"" if c or g else " open"}><summary>Sắp mở {"thêm " if c or g else ""}{len(cho)} gói, {sum(so_bai(m, P) for m in cho)} bài</summary><ul>'
+               + ''.join(f'<li>{e(short_name(P[nen_cua(m)]))} <span>{so_bai(m, P)} bài</span></li>' for m in cho) + '</ul></details>') if cho else ''
+        return the + (sap_mo_the(g) if g else '') + cho
 
-    bang = ('<div class="cuon"><table class="hai-chieu"><thead><tr><th>Chặng nghề</th><th class="lt">Lớp 1 · Lý thuyết<small>Hiểu việc, làm nền</small></th>'
+    bang = ('<div class="cuon"><table class="hai-chieu kho"><thead><tr><th>Chặng nghề</th><th class="lt">Lớp 1 · Lý thuyết<small>Hiểu việc, làm nền</small></th>'
             '<th class="ct">Lớp 2 · Cầm tay chỉ việc<small>Tự làm được từng bước</small></th></tr></thead><tbody>'
             + ''.join(f'<tr><td><b>{e(ten_chang(x))}</b><small>{x["nam"]}</small></td>'
-                      f'<td><a href="#ly-thuyet-{x["so"]}">{len([c for c in x["nen"] + x["them"] if c != "HV"])} gói</a></td><td>{so_ct(x["so"])}</td></tr>' for x in CHANG)
+                      + o_kho(*kho[x['so']]['lt'], f'ly-thuyet-{x["so"]}') + o_kho(*kho[x['so']]['ct'], f'cam-tay-{x["so"]}') + '</tr>' for x in CHANG)
             + f'<tr><td><b>{e(ten_chang(CHANG_SAU))}</b><small>{CHANG_SAU["nam"]}</small></td><td colspan="2"><span class="cho">Sẽ giới thiệu sau</span></td></tr>'
+            + f'<tr class="tong"><td><b>Tổng cộng</b><small>{tong["lt"][0] + tong["ct"][0]} gói · {tong["lt"][1] + tong["ct"][1]} bài</small></td>{o_kho(*tong["lt"])}{o_kho(*tong["ct"])}</tr>'
             + '</tbody></table></div>')
     ly_thuyet = (f'<section class="lop-dau lt" id="ly-thuyet"><p class="lop-so">Lớp 1 · Học trước</p><h2>{e(NHOM["ten_ly_thuyet"])}</h2>'
                  f'<p>{e(NHOM["mo_ta_ly_thuyet"])} Lớp này là nền cho Cầm tay chỉ việc.</p></section>' + khoi(GROUPS, 'ly-thuyet'))
@@ -743,6 +773,7 @@ def build_goi(P):
     body = f'''<section class="wrap">
 <h1>Các gói học</h1>
 <p class="lead">Có hai loại gói. Lý thuyết giúp bạn hiểu việc. Cầm tay chỉ việc giúp bạn tự làm ra được. Cả hai đều chia theo chặng nghề, nên bạn chỉ cần tìm đúng chặng của mình.</p>
+<p class="kho-tong"><b>Tất cả {tong["lt"][0] + tong["ct"][0]} gói, {tong["lt"][1] + tong["ct"][1]} bài:</b> {tong["lt"][0]} gói Lý thuyết ({tong["lt"][1]} bài) và {tong["ct"][0]} gói Cầm tay chỉ việc ({tong["ct"][1]} bài). Hiện đang bán {tong["lt"][2] + tong["ct"][2]} gói, các gói còn lại sắp mở. Gói Hội viên 60 bài và Sổ tay 60 bài là sản phẩm riêng, không tính vào số này.</p>
 <p class="note">Chưa rõ mình ở chặng nào? <a href="/">Xem năm chặng của nghề</a>. Bấm vào từng gói để xem thử 5 trang đầu ebook và danh sách bài.</p>
 {sections}
 <h2>Combo, Sổ tay và Hội viên</h2>

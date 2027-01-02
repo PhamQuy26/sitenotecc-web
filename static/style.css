@@ -238,3 +238,8 @@ dialog.xem-clip button{position:absolute;top:8px;right:8px;z-index:1;width:42px;
 @media(min-width:1000px){.cards.nam-bai{grid-template-columns:repeat(5,minmax(0,1fr))}}
 @media(min-width:1101px) and (max-width:1400px){header.top .wrap{gap:10px}header nav{gap:0}header nav a{padding:.4em .52em;font-size:.92rem}}
 @media(max-width:760px){.hero.lo-trinh{background-image:linear-gradient(rgba(13,37,64,.5),rgba(13,37,64,.45)),url(anh/nha-luoi-xanh-nho.jpg)}}
+
+.kho-tong{background:var(--lt-nen);border-left:4px solid var(--lt);padding:12px 14px;border-radius:8px}
+.kho{width:100%}.kho small span{display:block}.kho .k-ban{color:#14713a;font-weight:700}.kho .tong td{background:#f4f6fa;border-top:3px solid var(--navy)}
+@media(max-width:600px){.kho{table-layout:fixed;min-width:0!important}.kho th,.kho td{padding:8px 7px;overflow-wrap:anywhere}.kho th:first-child{width:30%}.kho small{font-size:.8rem}}
+.sap-ds{margin:.6em 0 1.2em;background:#fff;border-radius:10px;padding:10px 14px}.sap-ds summary{font-weight:700;cursor:pointer}.sap-ds ul{margin:.6em 0 0;padding-left:1.1em;columns:2 280px}.sap-ds li{margin:.3em 0;break-inside:avoid}.sap-ds li span{color:var(--mut);white-space:nowrap}
