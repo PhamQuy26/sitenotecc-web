@@ -356,7 +356,7 @@ def ten_chang(x):
     return f'Chặng {x["so"]} · {x["ten"]}'
 
 
-GROUPS = [(ten_chang(x), [c for c in x['nen'] + x['them'] if c != 'HV']) for x in CHANG] + [('Dùng ở mọi chặng', LT['moi_chang'])]
+GROUPS = [(ten_chang(x), [c for c in x['nen'] + x['them'] if c != 'HV']) for x in CHANG] + ([('Dùng ở mọi chặng', LT['moi_chang'])] if LT['moi_chang'] else [])
 
 # Hai nhóm gói (anh chốt 26/12/2026): gói mã G… và XV là "Lý thuyết", gói mã C… là "Cầm tay chỉ việc".
 # Công tắc: content/nhom-goi.json, "bat": true. Khi tắt, hoặc chưa có gói C nào tới giờ mở ("mo" trong products.json), trang không đổi gì.
@@ -416,7 +416,7 @@ def dong_goi(p):
 
 
 def dong_sap_mo(g):
-    mo = datetime.fromisoformat(SAP_MO['mo'])
+    mo = ngay_mo_c(g['ma'])
     return (f'<li><div><a href="{CAM_TAY_URL}#{g["ma"].lower()}">{e(g["ten"])}</a>'
             f'<span>{g["video"]} video thực hành · <b>{vnd(g["gia_mo"])}</b> <s>{vnd(g["gia"])}</s></span></div>'
             f'<span class="tag soon">{"Mở " + format(mo, "%d/%m") if NOW < mo else "Sắp mở"}</span></li>')
@@ -445,7 +445,7 @@ def full_chang(x, P):
     mo = datetime.fromisoformat(f['mo_lt'])
     t = max(NOW, mo)
     nay, niem = sum(gia_luc(P[c], t) for c in ma), sum(P[c]['price'] for c in ma)
-    chu = f'{len(ma)} gói' + (', gồm cả gói AI cho kỹ sư' if 'G25' in f['them'] else '') + (', không gồm Hội viên' if 'HV' in x['nen'] else '')
+    chu = f'{len(ma)} gói' + (', gồm cả gói AI cho kỹ sư' if 'G25' in ma else '') + (', không gồm Hội viên' if 'HV' in x['nen'] else '')
     le = (f'{vnd(nay)} theo giá mở bán, ' if nay < niem else '') + f'{vnd(niem)} theo giá niêm yết'
     return {'n': len(ma), 'ma': ma,
             'lt': {'c': f'L{x["so"]}', 'ten': f'Full Lý thuyết chặng {x["so"]}', 'gia': f['lt'], 'le': le, 'mo': mo, 'ban': NOW >= mo,
@@ -480,7 +480,7 @@ def hai_lop(x, P, h='h3'):
     if co or sap:
         ct = '<ul class="goi-ds">' + ''.join(dong_goi(P[c]) for c in co) + ''.join(dong_sap_mo(g) for g in sap) + '</ul>'
     else:
-        ct = ('<p class="cho">Các gói thực hành của chặng này đang được biên soạn. Bạn học lớp Lý thuyết trước để có nền.</p>')
+        ct = ('<p class="cho">Các gói Cầm tay chỉ việc của chặng này sắp mở. Bạn học lớp Lý thuyết trước để có nền.</p>')
     xem = f'<p class="cho"><a href="{CAM_TAY_URL}">Xem thử cách dạy Cầm tay chỉ việc ›</a></p>' if SAP_MO['bat'] else ''
     return f'''<div class="hai-lop">
 <div class="lop lt"><p class="lop-so">Lớp 1 · Học trước</p><{h}>Lý thuyết</{h}><p class="lop-mt">Hiểu việc: nguyên tắc, cách tính, lỗi hay gặp. Đây là nền cho lớp 2.</p>
@@ -708,12 +708,12 @@ def build_goi(P):
     def so_ct(n):
         c, s = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
         chu = ', '.join(([f'{len(c)} gói'] if c else []) + ([f'{len(s)} gói sắp mở'] if s else []))
-        return f'<a href="#cam-tay-{n}">{chu}</a>' if chu else '<span class="cho">Đang biên soạn</span>'
+        return f'<a href="#cam-tay-{n}">{chu}</a>' if chu else '<span class="cho">Sắp mở</span>'
 
     def ct_sap(n):
         c, g = [m for m in MA_C if chang_cua(m) == n], [g for g in SAP_C if chang_cua(g['ma']) == n]
         the = '<div class="cards">' + ''.join(goi_card(P[m]) for m in c) + '</div>' if c else ''
-        return the + (sap_mo_the(g) if g else '') if c or g else '<p class="cho">Đang biên soạn. Bạn học các gói Lý thuyết của chặng này trước để có nền.</p>'
+        return the + (sap_mo_the(g) if g else '') if c or g else '<p class="cho">Sắp mở. Bạn học các gói Lý thuyết của chặng này trước để có nền.</p>'
 
     bang = ('<div class="cuon"><table class="hai-chieu"><thead><tr><th>Chặng nghề</th><th class="lt">Lớp 1 · Lý thuyết<small>Hiểu việc, làm nền</small></th>'
             '<th class="ct">Lớp 2 · Cầm tay chỉ việc<small>Tự làm được từng bước</small></th></tr></thead><tbody>'
@@ -1036,7 +1036,6 @@ def build_mau():
 
 def lo_trinh_dang_ky(P):
     """Dữ liệu để tools/dang-ky.html xếp các gói đang bán theo hai lớp và các chặng nghề."""
-    mo = datetime.fromisoformat(SAP_MO['mo'])
     return {
         'chang': [{'so': x['so'], 'ten': x['ten'], 'cau': x['cau'], 'nam': x['nam'], 'ma': x['nen'] + x['them'] + x['combo'],
                    'full': [{k: o[k] for k in ('c', 'ten', 'gia', 'le', 'nut', 'sub')} for o in (full_chang(x, P)['lt'], full_chang(x, P)['ct'])]} for x in CHANG],
@@ -1045,7 +1044,7 @@ def lo_trinh_dang_ky(P):
         'le': ['SOTAY', 'STHV', 'STXV'],
         'sap': [{'c': c, 't': short_name(p), 'mo': int(p['mo_dt'].timestamp() * 1000), 'n': f'{p["mo_dt"]:%d/%m}'}
                 for c, p in P.items() if p['mo_dt'] and re.match(r'^(G\d+|XV|C\d+|CXV)$', c)],
-        'tay': [{'c': g['ma'], 't': g['ten'], 'v': g['video'], 'g': g['gia_mo'], 'cu': g['gia'], 'mo': int(mo.timestamp() * 1000), 'n': f'{mo:%d/%m}'}
+        'tay': [{'c': g['ma'], 't': g['ten'], 'v': g['video'], 'g': g['gia_mo'], 'cu': g['gia'], 'mo': int(ngay_mo_c(g['ma']).timestamp() * 1000), 'n': f'{ngay_mo_c(g["ma"]):%d/%m}'}
                 for g in SAP_MO['goi']] if SAP_MO['bat'] else [],
     }
 

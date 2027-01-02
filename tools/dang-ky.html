@@ -97,7 +97,7 @@ a{color:#f5c400}[hidden]{display:none}
         o('sn-lop sn-ct', '<b>Lớp 2 · Học tiếp</b><h3>Cầm tay chỉ việc</h3><p>Tự làm được: mở máy, làm theo từng bước trên một công việc cụ thể. Mỗi gói kèm trọn gói Lý thuyết cùng chủ đề.</p>');
         D.chang.forEach(function (x) {
           var a = c.filter(function (k) { return x.ma.indexOf(nen(k)) >= 0; }), b = tay.filter(function (t) { return x.ma.indexOf(nen(t.c)) >= 0; });
-          o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3>' + (a.length || b.length ? '' : '<p>Đang biên soạn. Bạn học lớp Lý thuyết của chặng này trước để có nền.</p>'), x.so);
+          o('', '<h3>Chặng ' + x.so + ' · ' + x.ten + '</h3>' + (a.length || b.length ? '' : '<p>Sắp mở. Bạn học lớp Lý thuyết của chặng này trước để có nền.</p>'), x.so);
           a.forEach(function (k) { them(k, x.so); }); b.forEach(function (t) { cho(t, x.so); });
           full(x.full[1], x.so);
         });
